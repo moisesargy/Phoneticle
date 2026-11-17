@@ -88,6 +88,26 @@ Classic; Daily/Author store the expanded array (see any entry in
    `PUZZLE_STYLE_GUIDE.md`** in the same session.
 6. No repeats. No duplicate answers across any mode.
 
+## Screenshot feedback loop (how the owner works)
+
+The owner plays daily on their phone and sends a screenshot of any
+puzzle that's wrong, usually with a one-line complaint. For each one:
+
+1. Find the puzzle (search the answer in `puzzles-archive.json`,
+   `puzzles.json`, `author-puzzles-archive.json` and `CLASSIC_LEVELS`
+   in `index.html`) and compare the data to the screenshot. If the
+   screen differs from the data, the bug is in the app code, not the
+   puzzle.
+2. Fix it: replace the bad clues (or the answer) following the style
+   guide, in every file that holds the puzzle. Don't touch owner-written
+   Author's Puzzle clues without asking (rule 3).
+3. Work out *why* it was wrong as a general rule, add that rule to
+   `PUZZLE_STYLE_GUIDE.md`, and log the case under "Lessons from player
+   reports". Then check the rest of the content for the same mistake
+   and fix those too.
+4. Run `node tools/audit_all.js` (0 problems), commit, push, and reply
+   briefly: what was wrong, what changed, which rule was added.
+
 ## Tools (run from the repo root)
 
 - `node tools/audit_all.js` — audits every puzzle in all three modes

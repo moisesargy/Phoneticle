@@ -1476,49 +1476,6 @@
     return dist > 0 && dist <= maxDist;
   }
 
-  function normWordUpper(s){
-    return String(s || "").toUpperCase().replace(/[^A-Z]/g, "");
-  }
-
-  // Safety net for "struck" clues: common, unambiguous antonym pairs used to
-  // auto-correct the model when it mislabels a clue's opposite (e.g. crossing
-  // out PUSH but giving a sound that isn't PULL).
-  const ANTONYM_PAIRS = [
-    ["UP","DOWN"],["HOT","COLD"],["PUSH","PULL"],["IN","OUT"],["ON","OFF"],
-    ["BIG","SMALL"],["FAST","SLOW"],["DAY","NIGHT"],["TRUE","FALSE"],["WET","DRY"],
-    ["OPEN","CLOSED"],["BUY","SELL"],["LOVE","HATE"],["HIGH","LOW"],["BLACK","WHITE"],
-    ["BOY","GIRL"],["MAN","WOMAN"],["YES","NO"],["LEFT","RIGHT"],["EARLY","LATE"],
-    ["HAPPY","SAD"],["FULL","EMPTY"],["RICH","POOR"],["OLD","NEW"],
-    ["STRONG","WEAK"],["LIGHT","DARK"],["LOUD","QUIET"],["NEAR","FAR"],["HARD","SOFT"],
-    ["THICK","THIN"],["WIDE","NARROW"],["DEEP","SHALLOW"],["CLEAN","DIRTY"],["SAFE","DANGEROUS"],
-    ["CHEAP","EXPENSIVE"],["EASY","DIFFICULT"],["BEGIN","END"],["START","STOP"],
-    ["LAUGH","CRY"],["AWAKE","ASLEEP"],["ALIVE","DEAD"],["BEFORE","AFTER"],["FIRST","LAST"],
-    ["TOP","BOTTOM"],["FRONT","BACK"],["INSIDE","OUTSIDE"],["MORE","LESS"],["ALWAYS","NEVER"],
-    ["SAME","DIFFERENT"],["GOOD","BAD"],["BEST","WORST"],["ME","YOU"],["HERE","THERE"],
-    ["ABOVE","BELOW"],["OVER","UNDER"],["ENTER","EXIT"],["ASK","ANSWER"],["BORROW","LEND"],
-    ["BUILD","DESTROY"],["FOUND","LOST"],["GIVE","TAKE"],["RAISE","LOWER"],["REMEMBER","FORGET"],
-    ["SIT","STAND"],["SPEAK","LISTEN"],["FRIEND","ENEMY"],["WAR","PEACE"],["SHARP","DULL"],
-    ["SMOOTH","ROUGH"],["SWEET","SOUR"],["TALL","SHORT"],["WORK","REST"],["INTERESTED","BORED"],
-    ["WIN","LOSE"],["ACCEPT","REJECT"],["ARRIVE","DEPART"],["ATTACK","DEFEND"],["INCREASE","DECREASE"]
-  ];
-  const ANTONYM_MAP = (function(){
-    const map = new Map();
-    // First occurrence wins; any later pair that tries to redefine an
-    // already-mapped word (an ambiguous antonym, e.g. OLD -> both NEW and
-    // YOUNG) is dropped with a warning instead of silently overwriting it —
-    // a silent overwrite here previously flipped a correct puzzle answer.
-    ANTONYM_PAIRS.forEach(function(pair){
-      [[pair[0], pair[1]], [pair[1], pair[0]]].forEach(function(kv){
-        if (map.has(kv[0]) && map.get(kv[0]) !== kv[1]) {
-          console.warn("ANTONYM_PAIRS ambiguous entry ignored:", kv[0], "already ->", map.get(kv[0]), "(tried ->", kv[1] + ")");
-          return;
-        }
-        map.set(kv[0], kv[1]);
-      });
-    });
-    return map;
-  })();
-
   function capitalize(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
 
   function badgeHtml(difficulty){
@@ -1606,29 +1563,11 @@
     return buildLevelHints(n, "Give me a hint", "Category: " + (puzzle.category || "?"));
   }
 
-  // Deterministic guardrail: if a "struck" clue's word is one we have a known,
-  // real antonym for, force the sound to that antonym — this is what catches
-  // errors like crossing out PUSH but labeling the sound CORN. Applied both
-  // to classic levels (see INIT below) and to whatever puzzles.json contains,
-  // as defense in depth even though generate-puzzles.js already applies it
-  // before writing the file.
-  function fixStruckClueAntonyms(puzzle){
-    if (!Array.isArray(puzzle.clues)) return;
-    puzzle.clues.forEach(function(clue){
-      if (!clue || clue.type !== "struck") return;
-      const knownOpposite = ANTONYM_MAP.get(normWordUpper(clue.content));
-      if (knownOpposite && normWordUpper(clue.sound) !== knownOpposite) {
-        clue.sound = knownOpposite;
-      }
-    });
-  }
-
   function normalizeSinglePuzzle(parsed, expectedDifficulty){
     if (!parsed || !parsed.answer || !Array.isArray(parsed.clues) || !parsed.clues.length) {
       throw new Error("puzzles.json is missing a valid \"" + expectedDifficulty + "\" puzzle.");
     }
     parsed.difficulty = expectedDifficulty;
-    fixStruckClueAntonyms(parsed);
     if (!Array.isArray(parsed.hints) || !parsed.hints.length) {
       parsed.hints = defaultHintsFor(parsed);
     }
@@ -2652,10 +2591,6 @@
   /* =========================================================
      INIT
   ========================================================= */
-
-  // Safety net: force any classic-level "struck" clue to its real antonym
-  // in case a future edit introduces a mismatch (see fixStruckClueAntonyms).
-  CLASSIC_LEVELS.forEach(function(level){ fixStruckClueAntonyms(level); });
 
   render();
 })();

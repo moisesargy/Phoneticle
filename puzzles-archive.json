@@ -1000,8 +1000,8 @@
         "difficulty": "hard",
         "clues": [
           {
-            "type": "struck",
-            "content": "SAD",
+            "type": "text",
+            "content": "Brand of trash bags and plastic wrap",
             "sound": "GLAD"
           },
           {
@@ -1010,9 +1010,9 @@
             "sound": "EE"
           },
           {
-            "type": "text",
-            "content": "Finished dinner",
-            "sound": "ATE"
+            "type": "emoji",
+            "content": "8️⃣",
+            "sound": "EIGHT"
           },
           {
             "type": "text",

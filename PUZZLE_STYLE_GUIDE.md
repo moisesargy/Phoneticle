@@ -87,6 +87,22 @@ answer over forcing a fragment that has no real clue.
   "big" fragments (e.g. "KRIS" for Chris, "DEZ" for Mendes) — not
   genuine wordplay, just a shortcut.
 
+## Lessons from player reports
+
+The owner plays every day and sends screenshots of bad puzzles. Each
+fix adds a line here: what was wrong, and the general rule it taught.
+Check new puzzles against this list.
+
+- **Gladiator (Daily):** SAD crossed out with sound GLAD. The
+  opposite of SAD isn't clearly GLAD, and the app's old antonym
+  "auto-correct" changed the shown sound to HAPPY, which made the
+  puzzle wrong. "Finished dinner" for ATE was too vague. Lessons: a
+  struck word needs one obvious opposite; text clues must be anchored
+  to one word; never let code rewrite a clue's sound. Fixed with GLAD
+  -> "Brand of trash bags and plastic wrap", ATE -> 8️⃣. The same
+  auto-correct had also turned Classic Flamingo's STOP -> GO into
+  START; removing it fixed that too.
+
 ## Answer selection
 
 - Don't use "thin" name answers. A real person/character name is
@@ -106,7 +122,15 @@ answer over forcing a fragment that has no real clue.
 - No duplicate clue (same type + content) within one puzzle.
 - No duplicate answer across Classic Mode and the Daily archive, or
   within the Daily archive.
-- Struck clues need a genuine dictionary antonym pair.
+- Struck clues need a genuine dictionary antonym pair, **and the
+  crossed-out word must have exactly one obvious opposite, which is the
+  sound.** SAD -> GLAD fails: a player says HAPPY first. Good: OUT -> IN,
+  STOP -> GO, HOT -> COLD. The app shows the `sound` exactly as written;
+  nothing corrects it at runtime, so a wrong sound shows up wrong.
+- **Text clues must point to one exact word.** "Finished dinner" could
+  be ATE, DONE, FULL or ATE DINNER. Anchor it (a fill-in-the-blank, a
+  named reference, a word with no synonym) or use a homophone emoji
+  instead: 8️⃣ for ATE, 👁️ for I, 🐝 for BE.
 - Every clue's `sound` must concatenate correctly with the others to
   actually reconstruct the answer's real pronunciation. Never pad
   with an extra sound that doesn't belong just to hit the clue-count
