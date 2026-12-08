@@ -1,25 +1,25 @@
 {
-  "date": "2026-11-17",
-  "generatedAt": "2026-11-17T13:56:42.251Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T16:03:15.866Z",
   "easy": {
-    "answer": "Butterfly",
-    "category": "Animal",
+    "answer": "Dandelion",
+    "category": "Plant",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "big",
-        "content": "B",
-        "sound": "BEE"
+        "type": "text",
+        "content": "Author Brown of The Da Vinci Code",
+        "sound": "DAN"
       },
       {
-        "type": "text",
-        "content": "Complete: ___ nonsense",
-        "sound": "UTTER"
+        "type": "big",
+        "content": "D",
+        "sound": "DEE"
       },
       {
         "type": "emoji",
-        "content": "🪰",
-        "sound": "FLY"
+        "content": "🦁",
+        "sound": "LION"
       }
     ],
     "hints": [
@@ -38,7 +38,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's a colorful insect that starts life as a caterpillar."
+        "text": "It's a yellow weed that turns into a puffball you blow on."
       },
       {
         "label": "Reveal all sounds",
@@ -47,29 +47,24 @@
     ]
   },
   "medium": {
-    "answer": "Oklahoma",
-    "category": "Place",
+    "answer": "Instagram",
+    "category": "Brand",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "emoji",
-        "content": "🌳",
-        "sound": "OAK"
+        "type": "struck",
+        "content": "OUT",
+        "sound": "IN"
       },
       {
         "type": "text",
-        "content": "City of Angels, for short",
-        "sound": "LA"
+        "content": "Where actors perform",
+        "sound": "STAGE"
       },
       {
         "type": "emoji",
-        "content": "🏠",
-        "sound": "HOME"
-      },
-      {
-        "type": "big",
-        "content": "A",
-        "sound": "A"
+        "content": "🐏",
+        "sound": "RAM"
       }
     ],
     "hints": [
@@ -86,13 +81,9 @@
         "ci": 2
       },
       {
-        "label": "Reveal clue 4 sound",
-        "ci": 3
-      },
-      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the U.S. state with Tulsa and Oklahoma City, known for the musical named after it."
+        "text": "It's a photo-sharing social media app."
       },
       {
         "label": "Reveal all sounds",
@@ -101,29 +92,29 @@
     ]
   },
   "hard": {
-    "answer": "Justin Timberlake",
-    "category": "Celebrity",
+    "answer": "Cleopatra",
+    "category": "Historical Figure",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "Fair and honest, like a ___ judge",
-        "sound": "JUST"
+        "content": "A soft, moldable earth used in pottery",
+        "sound": "CLAY"
       },
       {
-        "type": "struck",
-        "content": "OUT",
-        "sound": "IN"
-      },
-      {
-        "type": "text",
-        "content": "What lumberjacks yell",
-        "sound": "TIMBER"
+        "type": "big",
+        "content": "O",
+        "sound": "OH"
       },
       {
         "type": "text",
-        "content": "Calm body of freshwater",
-        "sound": "LAKE"
+        "content": "Gentle tap on the back",
+        "sound": "PAT"
+      },
+      {
+        "type": "text",
+        "content": "Cheer for your team: \"___!\"",
+        "sound": "RAH"
       }
     ],
     "hints": [
@@ -146,7 +137,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the singer who brought 'SexyBack' and left NSYNC."
+        "text": "It's the last pharaoh of ancient Egypt."
       },
       {
         "label": "Reveal all sounds",
