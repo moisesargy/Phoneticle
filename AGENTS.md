@@ -112,9 +112,9 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
 ## Tools (run from the repo root)
 
 - `node tools/check_puzzles.js` — the QC checker: sound match against
-  CMUdict pronunciations (`tools/pronunciations.json`), real-word tiles,
-  letter names, no answer words in tiles, approved opposites and emoji
-  (`tools/qc_lists.js`), specific categories, duplicates, daily set
+  CMUdict pronunciations (`tools/pronunciations.json`), tile sounds,
+  letters, no answer words in tiles, opposites and emoji (warnings,
+  judged in context; `tools/qc_lists.js`), categories, duplicates, daily set
   shape. **Must print 0 errors before any puzzle change is pushed.** New
   words need pronunciations: `node tools/update_pronunciations.mjs
   <path to cmu-pronouncing-dictionary/index.js>` (install that package

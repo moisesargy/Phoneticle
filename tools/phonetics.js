@@ -14,6 +14,13 @@ const LETTER_NAMES = {
   X: ['EH K S'], Y: ['W AY'], Z: ['Z IY']
 };
 
+// The plain sound a letter makes inside a word (S in "Cheetos", T in
+// "Whiteboard"). Owner puzzles use big letters both ways.
+const LETTER_SOUNDS = {
+  B: 'B', C: 'K', D: 'D', F: 'F', G: 'G', H: 'HH', J: 'JH', K: 'K', L: 'L', M: 'M', N: 'N',
+  P: 'P', Q: 'K', R: 'R', S: 'S', T: 'T', V: 'V', W: 'W', X: 'K S', Y: 'Y', Z: 'Z'
+};
+
 const VOWELS = new Set(['AA','AE','AH','AO','AW','AY','EH','ER','EY','IH','IY','OW','OY','UH','UW']);
 const REDUCED = new Set(['AH','IH','UH','ER']);
 const VOICING = [['P','B'],['T','D'],['K','G'],['F','V'],['S','Z'],['TH','DH'],['CH','JH'],['SH','ZH']];
@@ -30,7 +37,8 @@ function lookup(w) { const e = DICT[w.toLowerCase()]; return e ? e.map(split) : 
 function soundVariants(clue) {
   const s = String(clue.sound).trim();
   if (clue.type === 'big' && /^[A-Za-z]$/.test(clue.content) && s.toUpperCase() === clue.content.toUpperCase()) {
-    return LETTER_NAMES[s.toUpperCase()].map(split);
+    const L = s.toUpperCase();
+    return LETTER_NAMES[L].concat(LETTER_SOUNDS[L] ? [LETTER_SOUNDS[L]] : []).map(split);
   }
   let out = [[]];
   for (const w of words(s)) {

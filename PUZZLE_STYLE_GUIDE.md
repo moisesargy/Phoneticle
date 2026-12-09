@@ -42,6 +42,35 @@ be asked to update it.
   with a redundant confirmation, e.g. "To use your eyes, like the
   letter C" — the second half adds nothing; cut to "To use your eyes."
 
+## The real test: does it get the player to the answer?
+
+The owner's rule, stated Dec 2026: a tile doesn't have to be a real
+word. It only has to get the player to the sound, and the sounds have
+to get the player to the answer. "Famous extinct bird, but backwards"
+-> ODOD is a great clue even though ODOD isn't a word. Judge every
+clue by reading the puzzle as a player would, out loud, with the
+category in mind. Don't "fix" a puzzle that works just because it
+breaks a mechanical rule.
+
+How the owner's puzzles work (from reading all of Classic and
+Author's Puzzle). Write new puzzles the same way:
+
+- **A big letter stands for its sound in the word**, not always its
+  name: [T] in WHY+T+BORED (Whiteboard), [S] in CHI+TOE+S (Cheetos)
+  and in YOU+NIGHT+ED+S+TATES, [Z] in MOW+Z+ART (Mozart). [A] is
+  often "uh".
+- **Wordplay instructions are welcome:** "but backwards" (ODOD), an
+  acronym with one letter highlighted (GOAT -> ALL), a picture whose
+  name sounds right (a Sherlock picture -> HOLMES for "homes").
+- **Names and pop culture are the fun, not a flaw:** Aaron Burr,
+  Barney's friend Fred, Aubrey Graham (Drake), Eren from Attack on
+  Titan, Ken, Mel Gibson, Ed Sheeran, Tate's cookies.
+- **Clues can share a theme:** Game of Thrones is all football (a
+  punt muff, 🏈 for THROWN), so 🏈 reads as "thrown" there.
+- **Close is enough:** CONNECT+A+CUT, BEE+TOE+OVEN, CAMEL+E+ON and
+  VAULT+A+MORE (Rowling's own silent T) all land on the answer when
+  said quickly.
+
 ## The golden rule
 
 **Every clue must be something an ordinary player can read once and
@@ -134,6 +163,15 @@ Check new puzzles against this list.
     must be specific.
   - Antelope: "antalope" was rejected. The game now accepts phonetic
     spellings of the answer (same sound, a few letters off).
+- **Over-correction (Dec 2026).** That pass applied the rules too
+  mechanically and replaced or rewrote Classic puzzles that worked
+  (Mozart, Whiteboard, Beethoven, Chameleon, Volcano, United States,
+  Cheetos, Celebration, Voldemort, Alfredo, Connecticut and others).
+  They were restored, keeping only the fixes for the specific problems
+  the owner had reported (Cheetos' "pronounced chee" -> "Tai ___",
+  Celebration's SHUN and category). Lesson: understand what a puzzle is
+  going for before changing it, and judge it by whether it gets the
+  player to the answer.
 
 ## Answer selection
 
@@ -193,13 +231,15 @@ SOUND
    still reads right aloud goes in `tools/sound_reviewed.json` (tied to
    the exact tiles, so any edit re-checks it).
 2. Stress and vowel sounds match closely (FLAME is not "flam").
-3. **(auto)** A big-letter tile sounds like the letter's name (S =
-   "ess", so it can't be a plural S). A can also be "uh".
+3. **(auto)** A big-letter tile sounds like the letter: its name or
+   its plain sound (S as in Cheetos). A can also be "uh".
 4. The answer has one common pronunciation.
 
 TILES
-5. **(auto)** Every tile is a real dictionary word or a letter. No made-up
-   spellings like THUH or VOL.
+5. Every tile gets the player to its sound. It does **not** have to be
+   a dictionary word (ODOD, VOL, TATES are fine) as long as the clue
+   leads there. Add how it's said to `tools/pronunciations.json` so
+   the sound check can run.
 6. **(auto)** No tile repeats a word of the answer.
 7. **(auto)** Tile count fits the difficulty (easy 3, medium 3–4, hard 4+).
 
@@ -208,18 +248,19 @@ CLUES
    ONLY; "___ you asked!" can only be GLAD.
 9. **(auto, partly)** No clue names or hints at the answer.
 10. **(auto)** No clue explains its own pronunciation.
-11. **(auto, partly)** No brand, magazine or niche pop trivia unless the
-    category needs it.
+11. **(auto, warning)** Pop-culture references are fine (the owner
+    uses them a lot); just make sure most players would know them.
 12. Spelling, grammar and quote marks are correct.
 
 OPPOSITES
-13. **(auto)** A true, common antonym from the approved list in
-    `tools/qc_lists.js`.
+13. **(auto, warning)** A true, common antonym. Pairs outside the list
+    in `tools/qc_lists.js` are flagged to check in context.
 14. **(auto)** It resolves to exactly the word the sound needs.
 
 EMOJI
-15. **(auto)** Maps to one obvious word (approved list in
-    `tools/qc_lists.js`) and renders on iOS, Android and the web.
+15. **(auto, warning)** Maps to one obvious word *in this puzzle's
+    context* and renders on iOS, Android and the web. Emoji outside
+    the list in `tools/qc_lists.js` are flagged to check.
 16. No near-duplicate emoji confusion (dash vs wind, sprout vs grass).
 
 ANSWER

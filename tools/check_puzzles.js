@@ -3,6 +3,11 @@
 // Run: node tools/check_puzzles.js        (exit code 1 if any error)
 //      node tools/check_puzzles.js --all  (also print warnings)
 //
+// The test for every tile is "does it get a player to the sound?", not
+// "is it a dictionary word". So errors are kept for things that are wrong
+// whatever the context (sounds that don't add up, a tile that IS an answer
+// word, a wrong opposite, vague categories); judgment calls (emoji, opposites
+// not in the list, brand clues) are warnings to read in context.
 // Author's Puzzle entries are owner-written: their problems are reported as
 // warnings for the owner to decide on, never auto-fixed.
 const fs = require('fs');
@@ -18,8 +23,6 @@ const SOUND_LIMIT = 0.9;
 // Puzzles a person read aloud and accepted despite a high automatic score
 // (usually a dictionary quirk). Keyed by answer + tile sounds, so any edit
 // to the puzzle drops the exemption.
-// Classic puzzles the owner wrote; like Author's Puzzle entries, report only.
-const OWNER_WRITTEN = ['Game of Thrones', 'Catcher in the Rye'];
 const REVIEWED = JSON.parse(fs.readFileSync(path.join(__dirname, 'sound_reviewed.json'), 'utf8'));
 
 const PRONOUNCE_HINT = /pronounced|say it out loud|sounds like|rhymes? with|spelled|spelling/i;
@@ -38,7 +41,7 @@ function letterNameOk(c) {
   if (L === 'A' && BIG_A.includes(s)) return true;
   const want = LETTER_NAMES[L];
   if (!want) return false;
-  if (s === L) return true;
+  if (s === L || s === L + L) return true;
   const prons = lookup(s.toLowerCase());
   return !!prons && prons.some(p => want.includes(p.join(' ')));
 }
@@ -50,15 +53,13 @@ function check(entry, all) {
 
   // SOUND (1-3)
   const m = soundMatch(p);
-  if (m.cost === null) errors.push('no pronunciation for: ' + [...new Set(m.missing)].join(', ') + ' (not a real word? if it is, add it to tools/pronunciations.json)');
+  if (m.cost === null) errors.push('no pronunciation for: ' + [...new Set(m.missing)].join(', ') + ' (a tile needn\'t be a real word, but add how it is said to tools/pronunciations.json so the sound check can run)');
   else if (m.cost > SOUND_LIMIT && !(REVIEWED[key(p)] >= m.cost)) errors.push('sounds don\'t match the answer (cost ' + m.cost + '): answer "' + m.answer + '" vs tiles "' + m.tiles + '"');
 
   p.clues.forEach((c, i) => {
     const n = 'clue ' + (i + 1) + ' (' + c.type + ' "' + c.content + '" -> ' + c.sound + ')';
     const content = String(c.content);
-    // TILES (5): real words only
-    words(c.sound).forEach(w => { if (!lookup(w) && !(c.type === 'big')) errors.push(n + ': "' + w + '" is not a dictionary word'); });
-    if (c.type === 'big' && !letterNameOk(c)) errors.push(n + ': a letter tile must sound like the letter\'s name');
+    if (c.type === 'big' && !letterNameOk(c)) errors.push(n + ': a letter tile must sound like the letter (its name or its plain sound)');
     // TILES (6) / CLUES (9): no answer words
     if (answerWords.includes(norm(c.sound))) errors.push(n + ': tile repeats the answer\'s own word "' + c.sound + '"');
     if (c.type === 'text') {
@@ -66,19 +67,19 @@ function check(entry, all) {
       answerWords.filter(w => w.length > 2 && !STOPWORDS.includes(w) && cw.includes(w)).forEach(w => errors.push(n + ': clue text contains the answer word "' + w + '"'));
       // CLUES (10, 11)
       if (PRONOUNCE_HINT.test(content)) errors.push(n + ': clue explains its own pronunciation');
-      if (TRIVIA.test(content)) errors.push(n + ': clue relies on brand/magazine trivia');
+      if (TRIVIA.test(content)) warnings.push(n + ': brand/magazine clue; fine only if most players know it');
     }
     // OPPOSITES (13, 14)
     if (c.type === 'struck') {
       const want = ANTONYMS[norm(content)];
-      if (!want) errors.push(n + ': "' + content + '" is not in the approved opposites list (tools/qc_lists.js); add it only if it has ONE obvious opposite');
+      if (!want) warnings.push(n + ': "' + content + '" isn\'t in the opposites list (tools/qc_lists.js); check a player gets ' + c.sound + ' from it');
       else if (norm(want) !== norm(c.sound)) errors.push(n + ': the obvious opposite of ' + content + ' is ' + want + ', not ' + c.sound);
     }
     // EMOJI (15, 16)
     if (c.type === 'emoji') {
-      if (EMOJI_AMBIGUOUS[content]) errors.push(n + ': ambiguous emoji, ' + EMOJI_AMBIGUOUS[content]);
-      else if (!EMOJI_WORDS[content]) errors.push(n + ': emoji not in the approved list (tools/qc_lists.js)');
-      else if (!EMOJI_WORDS[content].map(norm).includes(norm(c.sound))) errors.push(n + ': ' + content + ' reads as ' + EMOJI_WORDS[content].join('/') + ', not ' + c.sound);
+      if (EMOJI_AMBIGUOUS[content]) warnings.push(n + ': ambiguous emoji, ' + EMOJI_AMBIGUOUS[content]);
+      else if (!EMOJI_WORDS[content]) warnings.push(n + ': emoji not in the list (tools/qc_lists.js); check a player reads it as ' + c.sound);
+      else if (!EMOJI_WORDS[content].map(norm).includes(norm(c.sound))) warnings.push(n + ': ' + content + ' reads as ' + EMOJI_WORDS[content].join('/') + ', not ' + c.sound);
     }
   });
   // ANSWER (18)
@@ -103,7 +104,7 @@ function main() {
   };
   all.forEach(entry => {
     let { errors, warnings } = check(entry, all);
-    if (entry.author || OWNER_WRITTEN.includes(entry.p.answer)) { warnings = errors.map(e => 'owner-written, ask before changing: ' + e).concat(warnings); errors = []; }
+    if (entry.author) { warnings = errors.map(e => 'owner-written, ask before changing: ' + e).concat(warnings); errors = []; }
     nErr += errors.length; nWarn += warnings.length;
     report(entry.where, entry.p.answer, errors, warnings);
   });
