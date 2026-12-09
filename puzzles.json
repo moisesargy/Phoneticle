@@ -58,13 +58,13 @@
       },
       {
         "type": "text",
-        "content": "Where actors perform",
-        "sound": "STAGE"
+        "content": "Male deer with antlers",
+        "sound": "STAG"
       },
       {
-        "type": "emoji",
-        "content": "🐏",
-        "sound": "RAM"
+        "type": "text",
+        "content": "Small unit of weight",
+        "sound": "GRAM"
       }
     ],
     "hints": [
@@ -92,29 +92,29 @@
     ]
   },
   "hard": {
-    "answer": "Cleopatra",
+    "answer": "Julius Caesar",
     "category": "Historical Figure",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "A soft, moldable earth used in pottery",
-        "sound": "CLAY"
+        "content": "Diamond or ruby",
+        "sound": "JEWEL"
       },
       {
-        "type": "big",
-        "content": "O",
-        "sound": "OH"
-      },
-      {
-        "type": "text",
-        "content": "Gentle tap on the back",
-        "sound": "PAT"
+        "type": "struck",
+        "content": "THEM",
+        "sound": "US"
       },
       {
         "type": "text",
-        "content": "Cheer for your team: \"___!\"",
-        "sound": "RAH"
+        "content": "Grab hold of suddenly",
+        "sound": "SEIZE"
+      },
+      {
+        "type": "struck",
+        "content": "HIM",
+        "sound": "HER"
       }
     ],
     "hints": [
@@ -137,7 +137,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the last pharaoh of ancient Egypt."
+        "text": "It's the Roman leader stabbed on the Ides of March."
       },
       {
         "label": "Reveal all sounds",

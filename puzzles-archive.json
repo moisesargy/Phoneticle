@@ -7,14 +7,14 @@
         "difficulty": "easy",
         "clues": [
           {
-            "type": "big",
-            "content": "B",
-            "sound": "BEE"
+            "type": "text",
+            "content": "Your rear end, informally",
+            "sound": "BUTT"
           },
           {
-            "type": "text",
-            "content": "Complete: ___ nonsense",
-            "sound": "UTTER"
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
           },
           {
             "type": "emoji",
@@ -52,8 +52,8 @@
         "difficulty": "medium",
         "clues": [
           {
-            "type": "emoji",
-            "content": "🌳",
+            "type": "text",
+            "content": "Tree that grows from an acorn",
             "sound": "OAK"
           },
           {
@@ -62,8 +62,8 @@
             "sound": "LA"
           },
           {
-            "type": "emoji",
-            "content": "🏠",
+            "type": "struck",
+            "content": "AWAY",
             "sound": "HOME"
           },
           {
@@ -101,29 +101,29 @@
         ]
       },
       "hard": {
-        "answer": "Justin Timberlake",
-        "category": "Celebrity",
+        "answer": "Winston Churchill",
+        "category": "Historical Figure",
         "difficulty": "hard",
         "clues": [
           {
-            "type": "text",
-            "content": "Fair and honest, like a ___ judge",
-            "sound": "JUST"
-          },
-          {
             "type": "struck",
-            "content": "OUT",
-            "sound": "IN"
+            "content": "LOSE",
+            "sound": "WIN"
           },
           {
             "type": "text",
-            "content": "What lumberjacks yell",
-            "sound": "TIMBER"
+            "content": "Knock out, daze",
+            "sound": "STUN"
+          },
+          {
+            "type": "emoji",
+            "content": "⛪",
+            "sound": "CHURCH"
           },
           {
             "type": "text",
-            "content": "Calm body of freshwater",
-            "sound": "LAKE"
+            "content": "Jack and Jill went up the ___",
+            "sound": "HILL"
           }
         ],
         "hints": [
@@ -146,7 +146,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the singer who brought 'SexyBack' and left NSYNC."
+            "text": "It's Britain's prime minister during World War II."
           },
           {
             "label": "Reveal all sounds",
@@ -212,19 +212,14 @@
             "sound": "GOLD"
           },
           {
-            "type": "emoji",
-            "content": "👁️",
-            "sound": "EYE"
-          },
-          {
-            "type": "emoji",
-            "content": "🔒",
-            "sound": "LOCK"
-          },
-          {
             "type": "big",
-            "content": "S",
-            "sound": "S"
+            "content": "E",
+            "sound": "EE"
+          },
+          {
+            "type": "text",
+            "content": "Smoked salmon on a bagel",
+            "sound": "LOX"
           }
         ],
         "hints": [
@@ -239,10 +234,6 @@
           {
             "label": "Reveal clue 3 sound",
             "ci": 2
-          },
-          {
-            "label": "Reveal clue 4 sound",
-            "ci": 3
           },
           {
             "label": "Give me a hint",
@@ -548,29 +539,29 @@
         ]
       },
       "hard": {
-        "answer": "SpongeBob SquarePants",
-        "category": "Cartoon",
+        "answer": "Pinocchio",
+        "category": "Character",
         "difficulty": "hard",
         "clues": [
           {
-            "type": "emoji",
-            "content": "🧽",
-            "sound": "SPONGE"
+            "type": "text",
+            "content": "Bowling ___",
+            "sound": "PIN"
           },
           {
             "type": "text",
-            "content": "Haircut that ends at your chin",
-            "sound": "BOB"
+            "content": "Hardwood tree that drops acorns",
+            "sound": "OAK"
           },
           {
             "type": "emoji",
-            "content": "🟦",
-            "sound": "SQUARE"
+            "content": "🔑",
+            "sound": "KEY"
           },
           {
             "type": "emoji",
-            "content": "👖",
-            "sound": "PANTS"
+            "content": "⭕",
+            "sound": "OH"
           }
         ],
         "hints": [
@@ -593,7 +584,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's a cheerful cartoon sponge who lives in a pineapple under the sea."
+            "text": "It's the wooden puppet whose nose grows when he lies."
           },
           {
             "label": "Reveal all sounds",
@@ -649,24 +640,24 @@
         ]
       },
       "medium": {
-        "answer": "Matilda",
+        "answer": "Titanic",
         "category": "Movie",
         "difficulty": "medium",
         "clues": [
           {
-            "type": "text",
-            "content": "Welcome ___ at the door",
-            "sound": "MAT"
-          },
-          {
-            "type": "struck",
-            "content": "WELL",
-            "sound": "ILL"
+            "type": "emoji",
+            "content": "👔",
+            "sound": "TIE"
           },
           {
             "type": "text",
-            "content": "Russian word for yes",
-            "sound": "DA"
+            "content": "Sun-kissed skin color",
+            "sound": "TAN"
+          },
+          {
+            "type": "text",
+            "content": "A small cut or chip",
+            "sound": "NICK"
           }
         ],
         "hints": [
@@ -685,7 +676,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the story of a girl with telekinetic powers and a terrible headmistress."
+            "text": "It's the 1997 movie about a doomed ocean liner."
           },
           {
             "label": "Reveal all sounds",
@@ -714,8 +705,8 @@
             "sound": "WILL"
           },
           {
-            "type": "emoji",
-            "content": "🍠",
+            "type": "text",
+            "content": "Sweet potatoes at Thanksgiving",
             "sound": "YAMS"
           }
         ],
@@ -755,8 +746,8 @@
         "difficulty": "easy",
         "clues": [
           {
-            "type": "emoji",
-            "content": "🌱",
+            "type": "text",
+            "content": "Lawn covering you mow",
             "sound": "GRASS"
           },
           {
@@ -911,8 +902,8 @@
             "sound": "HER"
           },
           {
-            "type": "emoji",
-            "content": "🌿",
+            "type": "text",
+            "content": "Place where coins are made",
             "sound": "MINT"
           }
         ],
@@ -946,8 +937,8 @@
         "difficulty": "medium",
         "clues": [
           {
-            "type": "emoji",
-            "content": "😡",
+            "type": "text",
+            "content": "Hopping ___",
             "sound": "MAD"
           },
           {
@@ -1001,7 +992,7 @@
         "clues": [
           {
             "type": "text",
-            "content": "Brand of trash bags and plastic wrap",
+            "content": "\"___ you asked!\"",
             "sound": "GLAD"
           },
           {
@@ -1016,8 +1007,8 @@
           },
           {
             "type": "text",
-            "content": "Ripped apart",
-            "sound": "TORE"
+            "content": "Paddle for a rowboat",
+            "sound": "OAR"
           }
         ],
         "hints": [
@@ -1197,24 +1188,24 @@
     },
     {
       "easy": {
-        "answer": "Ariel",
-        "category": "Character",
+        "answer": "Catalog",
+        "category": "Object",
         "difficulty": "easy",
         "clues": [
           {
             "type": "emoji",
-            "content": "💨",
-            "sound": "AIR"
+            "content": "🐱",
+            "sound": "CAT"
           },
           {
             "type": "big",
-            "content": "E",
-            "sound": "EE"
+            "content": "A",
+            "sound": "A"
           },
           {
-            "type": "text",
-            "content": "Fashion magazine with a girl's name",
-            "sound": "ELLE"
+            "type": "emoji",
+            "content": "🪵",
+            "sound": "LOG"
           }
         ],
         "hints": [
@@ -1233,7 +1224,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the red-haired mermaid from a Disney movie."
+            "text": "It's a booklet of products you can order from."
           },
           {
             "label": "Reveal all sounds",
@@ -1242,29 +1233,24 @@
         ]
       },
       "medium": {
-        "answer": "Hot Air Balloon",
-        "category": "Object",
+        "answer": "Barbecue",
+        "category": "Food",
         "difficulty": "medium",
         "clues": [
           {
-            "type": "struck",
-            "content": "COLD",
-            "sound": "HOT"
-          },
-          {
-            "type": "emoji",
-            "content": "💨",
-            "sound": "AIR"
-          },
-          {
-            "type": "emoji",
-            "content": "⚽",
-            "sound": "BALL"
-          },
-          {
             "type": "text",
-            "content": "Bird with a haunting call",
-            "sound": "LOON"
+            "content": "Place to order a drink",
+            "sound": "BAR"
+          },
+          {
+            "type": "emoji",
+            "content": "🐝",
+            "sound": "BEE"
+          },
+          {
+            "type": "big",
+            "content": "Q",
+            "sound": "Q"
           }
         ],
         "hints": [
@@ -1281,13 +1267,9 @@
             "ci": 2
           },
           {
-            "label": "Reveal clue 4 sound",
-            "ci": 3
-          },
-          {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's a giant fabric bag filled with heated air that carries a basket into the sky."
+            "text": "It's cooking meat outdoors over a grill."
           },
           {
             "label": "Reveal all sounds",
@@ -1302,7 +1284,7 @@
         "clues": [
           {
             "type": "text",
-            "content": "Merely",
+            "content": "Fair and honest, like a ___ cause",
             "sound": "JUST"
           },
           {
@@ -1352,24 +1334,24 @@
     },
     {
       "easy": {
-        "answer": "Ice Cream",
-        "category": "Food",
+        "answer": "Dragonfly",
+        "category": "Animal",
         "difficulty": "easy",
         "clues": [
           {
-            "type": "emoji",
-            "content": "👁️",
-            "sound": "EYE"
-          },
-          {
-            "type": "big",
-            "content": "S",
-            "sound": "S"
-          },
-          {
             "type": "text",
-            "content": "Coffee additive",
-            "sound": "CREAM"
+            "content": "Pull something heavy along the ground",
+            "sound": "DRAG"
+          },
+          {
+            "type": "struck",
+            "content": "OFF",
+            "sound": "ON"
+          },
+          {
+            "type": "emoji",
+            "content": "🪰",
+            "sound": "FLY"
           }
         ],
         "hints": [
@@ -1388,7 +1370,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's a frozen treat served in a cone."
+            "text": "It's an insect with four see-through wings that darts over ponds."
           },
           {
             "label": "Reveal all sounds",
@@ -1397,24 +1379,24 @@
         ]
       },
       "medium": {
-        "answer": "Cantaloupe",
+        "answer": "Tortilla",
         "category": "Food",
         "difficulty": "medium",
         "clues": [
           {
+            "type": "text",
+            "content": "Ripped apart",
+            "sound": "TORE"
+          },
+          {
             "type": "emoji",
-            "content": "🥫",
-            "sound": "CAN"
+            "content": "🍵",
+            "sound": "TEA"
           },
           {
             "type": "big",
             "content": "A",
-            "sound": "UH"
-          },
-          {
-            "type": "text",
-            "content": "Run with long, easy strides",
-            "sound": "LOPE"
+            "sound": "A"
           }
         ],
         "hints": [
@@ -1433,7 +1415,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's an orange-fleshed melon with a netted rind."
+            "text": "It's a thin, round flatbread used for tacos and burritos."
           },
           {
             "label": "Reveal all sounds",
@@ -1442,29 +1424,29 @@
         ]
       },
       "hard": {
-        "answer": "Britney Spears",
-        "category": "Celebrity",
+        "answer": "Napoleon",
+        "category": "Historical Figure",
         "difficulty": "hard",
         "clues": [
           {
-            "type": "emoji",
-            "content": "🇬🇧",
-            "sound": "BRIT"
-          },
-          {
-            "type": "emoji",
-            "content": "🦵",
-            "sound": "KNEE"
+            "type": "text",
+            "content": "Short afternoon sleep",
+            "sound": "NAP"
           },
           {
             "type": "text",
-            "content": "Pointed throwing weapon",
-            "sound": "SPEAR"
+            "content": "North ___, where Santa lives",
+            "sound": "POLE"
           },
           {
             "type": "big",
-            "content": "S",
-            "sound": "S"
+            "content": "E",
+            "sound": "EE"
+          },
+          {
+            "type": "struck",
+            "content": "OFF",
+            "sound": "ON"
           }
         ],
         "hints": [
@@ -1487,7 +1469,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the pop star behind '...Baby One More Time'."
+            "text": "It's the French emperor defeated at Waterloo."
           },
           {
             "label": "Reveal all sounds",
@@ -1543,29 +1525,24 @@
         ]
       },
       "medium": {
-        "answer": "Enchilada",
-        "category": "Food",
+        "answer": "Porcupine",
+        "category": "Animal",
         "difficulty": "medium",
         "clues": [
           {
-            "type": "big",
-            "content": "N",
-            "sound": "EN"
+            "type": "text",
+            "content": "Meat from a pig",
+            "sound": "PORK"
           },
           {
-            "type": "emoji",
-            "content": "🌶️",
-            "sound": "CHILI"
+            "type": "struck",
+            "content": "ME",
+            "sound": "YOU"
           },
           {
             "type": "text",
-            "content": "Los Angeles, for short",
-            "sound": "LA"
-          },
-          {
-            "type": "text",
-            "content": "Russian word for yes",
-            "sound": "DA"
+            "content": "Evergreen tree with needles",
+            "sound": "PINE"
           }
         ],
         "hints": [
@@ -1582,13 +1559,9 @@
             "ci": 2
           },
           {
-            "label": "Reveal clue 4 sound",
-            "ci": 3
-          },
-          {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's a rolled-up tortilla covered in chili sauce and cheese."
+            "text": "It's an animal covered in sharp quills."
           },
           {
             "label": "Reveal all sounds",
@@ -1617,8 +1590,8 @@
             "sound": "CART"
           },
           {
-            "type": "emoji",
-            "content": "🦵",
+            "type": "text",
+            "content": "Joint in the middle of your leg",
             "sound": "KNEE"
           }
         ],
@@ -1653,24 +1626,24 @@
     },
     {
       "easy": {
-        "answer": "Doghouse",
+        "answer": "Antenna",
         "category": "Object",
         "difficulty": "easy",
         "clues": [
           {
             "type": "emoji",
-            "content": "🐶",
-            "sound": "DOG"
+            "content": "🐜",
+            "sound": "ANT"
           },
           {
-            "type": "text",
-            "content": "Question: \"___ are you?\"",
-            "sound": "HOW"
+            "type": "emoji",
+            "content": "🔟",
+            "sound": "TEN"
           },
           {
             "type": "big",
-            "content": "S",
-            "sound": "S"
+            "content": "A",
+            "sound": "A"
           }
         ],
         "hints": [
@@ -1689,7 +1662,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's a small shelter built for a pet outside."
+            "text": "It's the rod that picks up radio or TV signals, or a bug's feeler."
           },
           {
             "label": "Reveal all sounds",
@@ -1698,24 +1671,24 @@
         ]
       },
       "medium": {
-        "answer": "Bruno Mars",
-        "category": "Celebrity",
+        "answer": "Indiana",
+        "category": "U.S. State",
         "difficulty": "medium",
         "clues": [
           {
-            "type": "text",
-            "content": "Make coffee",
-            "sound": "BREW"
-          },
-          {
             "type": "struck",
-            "content": "YES",
-            "sound": "NO"
+            "content": "OUT",
+            "sound": "IN"
+          },
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "DEE"
           },
           {
             "type": "text",
-            "content": "The red planet",
-            "sound": "MARS"
+            "content": "Elsa's sister in Frozen",
+            "sound": "ANNA"
           }
         ],
         "hints": [
@@ -1734,7 +1707,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the singer behind 'Uptown Funk' and 'Locked Out of Heaven.'"
+            "text": "It's the Midwest U.S. state home to the Indy 500."
           },
           {
             "label": "Reveal all sounds",
@@ -1743,29 +1716,29 @@
         ]
       },
       "hard": {
-        "answer": "Sherlock Holmes",
-        "category": "Character",
+        "answer": "Tiramisu",
+        "category": "Food",
         "difficulty": "hard",
         "clues": [
           {
             "type": "text",
-            "content": "Give half to a friend",
-            "sound": "SHARE"
-          },
-          {
-            "type": "text",
-            "content": "Door securer that takes a key",
-            "sound": "LOCK"
-          },
-          {
-            "type": "emoji",
-            "content": "🏠",
-            "sound": "HOME"
+            "content": "Drop from a crying eye",
+            "sound": "TEAR"
           },
           {
             "type": "big",
-            "content": "S",
-            "sound": "S"
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "struck",
+            "content": "YOU",
+            "sound": "ME"
+          },
+          {
+            "type": "text",
+            "content": "Take someone to court",
+            "sound": "SUE"
           }
         ],
         "hints": [
@@ -1788,7 +1761,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the famous detective who lives at 221B Baker Street."
+            "text": "It's an Italian dessert of coffee-soaked ladyfingers and cream."
           },
           {
             "label": "Reveal all sounds",
@@ -1849,8 +1822,8 @@
         "difficulty": "medium",
         "clues": [
           {
-            "type": "emoji",
-            "content": "😡",
+            "type": "text",
+            "content": "___ as a hatter",
             "sound": "MAD"
           },
           {
@@ -1894,8 +1867,8 @@
         "difficulty": "hard",
         "clues": [
           {
-            "type": "emoji",
-            "content": "🏀",
+            "type": "text",
+            "content": "Slam ___ in basketball",
             "sound": "DUNK"
           },
           {
@@ -1950,8 +1923,8 @@
         "difficulty": "easy",
         "clues": [
           {
-            "type": "emoji",
-            "content": "🪵",
+            "type": "text",
+            "content": "What trees are made of",
             "sound": "WOOD"
           },
           {
@@ -1990,24 +1963,24 @@
         ]
       },
       "medium": {
-        "answer": "Eiffel Tower",
-        "category": "Landmark",
+        "answer": "Singapore",
+        "category": "Country",
         "difficulty": "medium",
         "clues": [
           {
-            "type": "emoji",
-            "content": "👁️",
-            "sound": "EYE"
+            "type": "text",
+            "content": "Belt out a tune",
+            "sound": "SING"
           },
           {
-            "type": "struck",
-            "content": "EMPTY",
-            "sound": "FULL"
+            "type": "big",
+            "content": "A",
+            "sound": "A"
           },
           {
-            "type": "emoji",
-            "content": "🗼",
-            "sound": "TOWER"
+            "type": "text",
+            "content": "Fill a glass from a jug",
+            "sound": "POUR"
           }
         ],
         "hints": [
@@ -2026,7 +1999,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the iron landmark in Paris."
+            "text": "It's a tiny, wealthy island city-country in Southeast Asia."
           },
           {
             "label": "Reveal all sounds",
@@ -2055,8 +2028,8 @@
             "sound": "JACK"
           },
           {
-            "type": "emoji",
-            "content": "👦",
+            "type": "text",
+            "content": "Father and ___",
             "sound": "SON"
           }
         ],
@@ -2091,24 +2064,24 @@
     },
     {
       "easy": {
-        "answer": "Beehive",
-        "category": "Object",
+        "answer": "Icicle",
+        "category": "Weather",
         "difficulty": "easy",
         "clues": [
           {
             "type": "emoji",
-            "content": "🐝",
-            "sound": "BEE"
+            "content": "👁️",
+            "sound": "EYE"
           },
           {
             "type": "text",
-            "content": "Elevated, tall",
-            "sound": "HIGH"
+            "content": "Too ___ to go to school",
+            "sound": "SICK"
           },
           {
             "type": "big",
-            "content": "V",
-            "sound": "VEE"
+            "content": "L",
+            "sound": "EL"
           }
         ],
         "hints": [
@@ -2127,7 +2100,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's where honeybees live and make honey."
+            "text": "It's a hanging spike of frozen water."
           },
           {
             "label": "Reveal all sounds",
@@ -2136,10 +2109,15 @@
         ]
       },
       "medium": {
-        "answer": "Elton John",
-        "category": "Celebrity",
+        "answer": "Lionel Messi",
+        "category": "Athlete",
         "difficulty": "medium",
         "clues": [
+          {
+            "type": "emoji",
+            "content": "🦁",
+            "sound": "LION"
+          },
           {
             "type": "big",
             "content": "L",
@@ -2147,13 +2125,8 @@
           },
           {
             "type": "text",
-            "content": "A big weight: a ___ of bricks",
-            "sound": "TON"
-          },
-          {
-            "type": "text",
-            "content": "Toilet: \"go to the ___\"",
-            "sound": "JOHN"
+            "content": "Untidy, all over the place",
+            "sound": "MESSY"
           }
         ],
         "hints": [
@@ -2172,7 +2145,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the singer of 'Rocket Man' and 'Your Song.'"
+            "text": "It's the Argentine soccer star who won the 2022 World Cup."
           },
           {
             "label": "Reveal all sounds",
@@ -2242,8 +2215,8 @@
         "difficulty": "easy",
         "clues": [
           {
-            "type": "emoji",
-            "content": "☁️",
+            "type": "text",
+            "content": "Blue overhead on a sunny day",
             "sound": "SKY"
           },
           {
@@ -2333,8 +2306,8 @@
         "clues": [
           {
             "type": "text",
-            "content": "Diary writer ___ Frank",
-            "sound": "ANNE"
+            "content": "\"___ apple a day\"",
+            "sound": "AN"
           },
           {
             "type": "emoji",
@@ -2443,8 +2416,8 @@
             "sound": "OH"
           },
           {
-            "type": "emoji",
-            "content": "🦵",
+            "type": "text",
+            "content": "Joint in the middle of your leg",
             "sound": "KNEE"
           }
         ],
@@ -2488,8 +2461,8 @@
             "sound": "EE"
           },
           {
-            "type": "emoji",
-            "content": "⛳",
+            "type": "text",
+            "content": "Golf score for an average hole",
             "sound": "PAR"
           },
           {
@@ -2529,24 +2502,24 @@
     },
     {
       "easy": {
-        "answer": "Toy Story",
-        "category": "Movie",
+        "answer": "Paradise",
+        "category": "Place",
         "difficulty": "easy",
         "clues": [
           {
             "type": "emoji",
-            "content": "🧸",
-            "sound": "TOY"
-          },
-          {
-            "type": "text",
-            "content": "Shop where you buy things",
-            "sound": "STORE"
+            "content": "🍐",
+            "sound": "PEAR"
           },
           {
             "type": "big",
-            "content": "E",
-            "sound": "EE"
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "emoji",
+            "content": "🎲",
+            "sound": "DICE"
           }
         ],
         "hints": [
@@ -2565,7 +2538,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the Pixar movie where Woody and Buzz come alive."
+            "text": "It's a perfect, heavenly place."
           },
           {
             "label": "Reveal all sounds",
@@ -2619,29 +2592,29 @@
         ]
       },
       "hard": {
-        "answer": "Great Wall of China",
-        "category": "Landmark",
+        "answer": "Mariah Carey",
+        "category": "Celebrity",
         "difficulty": "hard",
         "clues": [
           {
-            "type": "struck",
-            "content": "TERRIBLE",
-            "sound": "GREAT"
+            "type": "text",
+            "content": "Mother, informally",
+            "sound": "MA"
           },
           {
-            "type": "emoji",
-            "content": "🧱",
-            "sound": "WALL"
+            "type": "text",
+            "content": "Grain in some dark breads",
+            "sound": "RYE"
           },
           {
-            "type": "struck",
-            "content": "ON",
-            "sound": "OFF"
+            "type": "big",
+            "content": "A",
+            "sound": "A"
           },
           {
-            "type": "emoji",
-            "content": "🇨🇳",
-            "sound": "CHINA"
+            "type": "text",
+            "content": "Hold and take along",
+            "sound": "CARRY"
           }
         ],
         "hints": [
@@ -2664,7 +2637,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the enormous ancient fortification stretching across northern China."
+            "text": "It's the singer of \"All I Want for Christmas Is You.\""
           },
           {
             "label": "Reveal all sounds",
@@ -2789,8 +2762,8 @@
             "sound": "GUN"
           },
           {
-            "type": "struck",
-            "content": "PAID",
+            "type": "emoji",
+            "content": "🆓",
             "sound": "FREE"
           },
           {
@@ -2830,24 +2803,24 @@
     },
     {
       "easy": {
-        "answer": "Rainbow",
-        "category": "Nature",
+        "answer": "Cabinet",
+        "category": "Furniture",
         "difficulty": "easy",
         "clues": [
           {
             "type": "text",
-            "content": "A narrow beam of light",
-            "sound": "RAY"
+            "content": "Yellow taxi",
+            "sound": "CAB"
           },
           {
-            "type": "big",
-            "content": "N",
-            "sound": "EN"
+            "type": "struck",
+            "content": "OUT",
+            "sound": "IN"
           },
           {
-            "type": "emoji",
-            "content": "🎀",
-            "sound": "BOW"
+            "type": "text",
+            "content": "Tag, you're ___!",
+            "sound": "IT"
           }
         ],
         "hints": [
@@ -2866,7 +2839,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It appears in the sky when sun and rain mix."
+            "text": "It's a cupboard with doors, often in a kitchen."
           },
           {
             "label": "Reveal all sounds",
@@ -2929,24 +2902,24 @@
         ]
       },
       "hard": {
-        "answer": "Pennsylvania",
-        "category": "Place",
+        "answer": "Jambalaya",
+        "category": "Food",
         "difficulty": "hard",
         "clues": [
           {
+            "type": "text",
+            "content": "Strawberry spread for toast",
+            "sound": "JAM"
+          },
+          {
             "type": "emoji",
-            "content": "🖊️",
-            "sound": "PEN"
+            "content": "⚽",
+            "sound": "BALL"
           },
           {
             "type": "text",
-            "content": "Window ledge",
-            "sound": "SILL"
-          },
-          {
-            "type": "text",
-            "content": "Too proud of your looks",
-            "sound": "VAIN"
+            "content": "A fib",
+            "sound": "LIE"
           },
           {
             "type": "big",
@@ -2974,7 +2947,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the U.S. state home to Philadelphia and the Liberty Bell."
+            "text": "It's a spicy Louisiana rice dish with sausage and shrimp."
           },
           {
             "label": "Reveal all sounds",
@@ -3041,13 +3014,13 @@
           },
           {
             "type": "text",
-            "content": "Where actors perform",
-            "sound": "STAGE"
+            "content": "Male deer with antlers",
+            "sound": "STAG"
           },
           {
-            "type": "emoji",
-            "content": "🐏",
-            "sound": "RAM"
+            "type": "text",
+            "content": "Small unit of weight",
+            "sound": "GRAM"
           }
         ],
         "hints": [
@@ -3075,29 +3048,29 @@
         ]
       },
       "hard": {
-        "answer": "Cleopatra",
+        "answer": "Julius Caesar",
         "category": "Historical Figure",
         "difficulty": "hard",
         "clues": [
           {
             "type": "text",
-            "content": "A soft, moldable earth used in pottery",
-            "sound": "CLAY"
+            "content": "Diamond or ruby",
+            "sound": "JEWEL"
           },
           {
-            "type": "big",
-            "content": "O",
-            "sound": "OH"
-          },
-          {
-            "type": "text",
-            "content": "Gentle tap on the back",
-            "sound": "PAT"
+            "type": "struck",
+            "content": "THEM",
+            "sound": "US"
           },
           {
             "type": "text",
-            "content": "Cheer for your team: \"___!\"",
-            "sound": "RAH"
+            "content": "Grab hold of suddenly",
+            "sound": "SEIZE"
+          },
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
           }
         ],
         "hints": [
@@ -3120,7 +3093,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the last pharaoh of ancient Egypt."
+            "text": "It's the Roman leader stabbed on the Ides of March."
           },
           {
             "label": "Reveal all sounds",

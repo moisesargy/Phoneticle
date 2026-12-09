@@ -798,7 +798,7 @@
       clues: [
         { type: "text", content: "Put down gently", sound: "LAY" },
         { type: "big", content: "D", sound: "DEE" },
-        { type: "emoji", content: "🐞", sound: "BUG" }
+        { type: "emoji", content: "🐛", sound: "BUG" }
       ],
       hints: buildLevelHints(3, "Give me a hint", "It's a small red beetle with black spots.")
     },
@@ -820,8 +820,8 @@
       category: "Food",
       difficulty: "medium",
       clues: [
-        { type: "acronym", content: "GOAT", highlight: 2, sound: "ALL" },
-        { type: "text", content: "Barney's best friend on The Flintstones", sound: "FRED" },
+        { type: "text", content: "Former vice president ___ Gore", sound: "AL" },
+        { type: "text", content: "Worn and unraveling at the edges", sound: "FRAYED" },
         { type: "big", content: "O", sound: "OH" }
       ],
       hints: buildLevelHints(3, "Give me a hint", "It's a creamy white pasta sauce made with butter and parmesan.")
@@ -856,7 +856,7 @@
       category: "Animal",
       difficulty: "medium",
       clues: [
-        { type: "text", content: "Burning part of a candle", sound: "FLAME" },
+        { type: "text", content: "A defect or imperfection", sound: "FLAW" },
         { type: "text", content: "Chinese dynasty famous for vases", sound: "MING" },
         { type: "struck", content: "STOP", sound: "GO" }
       ],
@@ -892,7 +892,7 @@
       category: "U.S. State",
       difficulty: "hard",
       clues: [
-        { type: "emoji", content: "💨", sound: "AIR" },
+        { type: "text", content: "Hot ___ balloon", sound: "AIR" },
         { type: "emoji", content: "👁️", sound: "EYE" },
         { type: "text", content: "A no-parking ___", sound: "ZONE" },
         { type: "big", content: "A", sound: "A" }
@@ -941,35 +941,36 @@
       category: "U.S. State",
       difficulty: "medium",
       clues: [
-        { type: "text", content: "To join things together", sound: "CONNECT" },
+        { type: "struck", content: "PRO", sound: "CON" },
+        { type: "text", content: "Fishing ___", sound: "NET" },
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Slice with scissors", sound: "CUT" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a small U.S. state in New England, home to Yale University.")
+      hints: buildLevelHints(4, "Give me a hint", "It's a small U.S. state in New England, home to Yale University.")
     },
     {
       level: 21,
-      answer: "Mozart",
-      category: "Celebrity",
+      answer: "Pentagon",
+      category: "Shape",
       difficulty: "medium",
       clues: [
-        { type: "text", content: "Cut the grass", sound: "MOW" },
-        { type: "big", content: "Z", sound: "Z" },
-        { type: "emoji", content: "🎨", sound: "ART" }
+        { type: "emoji", content: "🖊️", sound: "PEN" },
+        { type: "text", content: "Playground chasing game", sound: "TAG" },
+        { type: "struck", content: "OFF", sound: "ON" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the Austrian child-prodigy composer who wrote symphonies as a kid.")
+      hints: buildLevelHints(3, "Give me a hint", "It's a shape with five sides.")
     },
     {
       level: 22,
-      answer: "Whiteboard",
-      category: "Object",
+      answer: "Panama",
+      category: "Country",
       difficulty: "easy",
       clues: [
-        { type: "text", content: "Who what when where ___ the missing W", sound: "WHY" },
-        { type: "big", content: "T", sound: "T" },
-        { type: "struck", content: "INTERESTED", sound: "BORED" }
+        { type: "text", content: "Frying ___", sound: "PAN" },
+        { type: "big", content: "A", sound: "A" },
+        { type: "text", content: "Pa's partner", sound: "MA" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's something you write on with a dry-erase marker.")
+      hints: buildLevelHints(3, "Give me a hint", "It's the Central American country famous for its canal.")
     },
     {
       level: 23,
@@ -988,14 +989,13 @@
       level: 24,
       answer: "Asparagus",
       category: "Food",
-      difficulty: "hard",
+      difficulty: "medium",
       clues: [
-        { type: "emoji", content: "🐍", sound: "ASP" },
-        { type: "emoji", content: "💨", sound: "AIR" },
         { type: "big", content: "A", sound: "A" },
+        { type: "text", content: "Captain Jack ___, Johnny Depp's pirate", sound: "SPARROW" },
         { type: "text", content: "Cinderella's chubby mouse friend", sound: "GUS" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's a long green vegetable known for what it does to the smell of your urine.")
+      hints: buildLevelHints(3, "Give me a hint", "It's a long green vegetable known for what it does to the smell of your urine.")
     },
     {
       level: 25,
@@ -1003,8 +1003,8 @@
       category: "Object",
       difficulty: "easy",
       clues: [
-        { type: "emoji", content: "👋", sound: "BYE" },
-        { type: "emoji", content: "🤒", sound: "SICK" },
+        { type: "struck", content: "HI", sound: "BYE" },
+        { type: "text", content: "Home ___ with the flu", sound: "SICK" },
         { type: "big", content: "L", sound: "EL" }
       ],
       hints: buildLevelHints(3, "Give me a hint", "It's a two-wheeled ride you pedal.")
@@ -1024,12 +1024,12 @@
     {
       level: 27,
       answer: "Bibliophile",
-      category: "Word",
+      category: "Type of Person",
       difficulty: "easy",
       clues: [
         { type: "text", content: "Baby's mealtime neckwear", sound: "BIB" },
-        { type: "text", content: "Zodiac sign of the lion", sound: "LEO" },
-        { type: "emoji", content: "📁", sound: "FILE" }
+        { type: "emoji", content: "♌", sound: "LEO" },
+        { type: "text", content: "Nail ___", sound: "FILE" }
       ],
       hints: buildLevelHints(3, "Give me a hint", "It's a word for someone who loves and collects books.")
     },
@@ -1059,16 +1059,15 @@
     },
     {
       level: 30,
-      answer: "Celebration",
-      category: "Word",
+      answer: "Toronto",
+      category: "City",
       difficulty: "medium",
       clues: [
-        { type: "text", content: "To exchange something for money", sound: "SELL" },
-        { type: "big", content: "A", sound: "A" },
-        { type: "text", content: "The loud sound a donkey makes", sound: "BRAY" },
-        { type: "struck", content: "WELCOME", sound: "SHUN" }
+        { type: "text", content: "Ripped, as in \"I ___ my jeans\"", sound: "TORE" },
+        { type: "struck", content: "OFF", sound: "ON" },
+        { type: "text", content: "Digit on your foot", sound: "TOE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's what you do at a party to mark something wonderful happening.")
+      hints: buildLevelHints(3, "Give me a hint", "It's Canada's biggest city.")
     },
     {
       level: 31,
@@ -1159,20 +1158,20 @@
     },
     {
       level: 38,
-      answer: "Beethoven",
-      category: "Celebrity",
+      answer: "Karaoke",
+      category: "Activity",
       difficulty: "medium",
       clues: [
-        { type: "emoji", content: "🐝", sound: "BEE" },
-        { type: "text", content: "Digit on your foot", sound: "TOE" },
-        { type: "text", content: "Kitchen appliance for baking", sound: "OVEN" }
+        { type: "text", content: "Lug, tote", sound: "CARRY" },
+        { type: "emoji", content: "⭕", sound: "OH" },
+        { type: "emoji", content: "🔑", sound: "KEY" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the deaf German composer famous for his Fifth Symphony.")
+      hints: buildLevelHints(3, "Give me a hint", "It's singing along to music with the lyrics on a screen.")
     },
     {
       level: 39,
       answer: "Investigate",
-      category: "Word",
+      category: "Detective Work",
       difficulty: "medium",
       clues: [
         { type: "struck", content: "OUT", sound: "IN" },
@@ -1209,27 +1208,27 @@
     },
     {
       level: 42,
-      answer: "Voldemort",
-      category: "Character",
+      answer: "Piano",
+      category: "Instrument",
       difficulty: "medium",
       clues: [
-        { type: "text", content: "Where banks keep the money", sound: "VAULT" },
-        { type: "big", content: "A", sound: "A" },
-        { type: "struck", content: "LESS", sound: "MORE" }
+        { type: "emoji", content: "🫛", sound: "PEA" },
+        { type: "text", content: "\"I ate ___ orange\"", sound: "AN" },
+        { type: "emoji", content: "⭕", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the snake-faced dark wizard who must not be named.")
+      hints: buildLevelHints(3, "Give me a hint", "It's a big keyboard instrument with black and white keys.")
     },
     {
       level: 43,
-      answer: "Chameleon",
+      answer: "Scorpion",
       category: "Animal",
       difficulty: "medium",
       clues: [
-        { type: "emoji", content: "🐫", sound: "CAMEL" },
-        { type: "big", content: "E", sound: "EE" },
+        { type: "text", content: "Points in a game", sound: "SCORE" },
+        { type: "emoji", content: "🫛", sound: "PEA" },
         { type: "struck", content: "OFF", sound: "ON" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a lizard famous for changing colors to match its surroundings.")
+      hints: buildLevelHints(3, "Give me a hint", "It's a desert creature with pincers and a stinging tail.")
     },
     {
       level: 44,
@@ -1238,22 +1237,22 @@
       difficulty: "easy",
       clues: [
         { type: "text", content: "Soda, in some regions", sound: "POP" },
-        { type: "struck", content: "HEALTHY", sound: "SICK" },
+        { type: "text", content: "Feeling ___ to your stomach", sound: "SICK" },
         { type: "big", content: "L", sound: "EL" }
       ],
       hints: buildLevelHints(3, "Give me a hint", "It's a frozen fruity treat on a stick, perfect for summer.")
     },
     {
       level: 45,
-      answer: "Volcano",
-      category: "Landform",
+      answer: "Buffalo",
+      category: "Animal",
       difficulty: "medium",
       clues: [
-        { type: "emoji", content: "🔊", sound: "VOL" },
-        { type: "emoji", content: "🥫", sound: "CAN" },
-        { type: "big", content: "O", sound: "OH" }
+        { type: "text", content: "Muscular and in shape", sound: "BUFF" },
+        { type: "big", content: "A", sound: "A" },
+        { type: "struck", content: "HIGH", sound: "LOW" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a mountain that can erupt with lava.")
+      hints: buildLevelHints(3, "Give me a hint", "It's a huge, shaggy animal that roams the plains.")
     },
     {
       level: 46,
@@ -1294,29 +1293,28 @@
     },
     {
       level: 49,
-      answer: "United States",
-      category: "Country",
+      answer: "Alligator",
+      category: "Animal",
       difficulty: "hard",
       clues: [
-        { type: "struck", content: "ME", sound: "YOU" },
-        { type: "struck", content: "DAY", sound: "NIGHT" },
-        { type: "text", content: "___ Sheeran, famous ginger singer", sound: "ED" },
-        { type: "big", content: "S", sound: "S" },
-        { type: "text", content: "Cookie brand in a green bag", sound: "TATES" }
+        { type: "text", content: "Weird ___ Yankovic", sound: "AL" },
+        { type: "emoji", content: "🦵", sound: "LEG" },
+        { type: "emoji", content: "8️⃣", sound: "EIGHT" },
+        { type: "text", content: "Paddle for a rowboat", sound: "OAR" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "It's a country in North America made up of 50 of these.")
+      hints: buildLevelHints(4, "Give me a hint", "It's a big, toothy reptile found in Florida swamps.")
     },
     {
       level: 50,
-      answer: "Cheetos",
-      category: "Brand",
+      answer: "Spotify",
+      category: "App",
       difficulty: "easy",
       clues: [
-        { type: "text", content: "Life-energy concept in Chinese philosophy, pronounced \"chee\"", sound: "CHI" },
-        { type: "text", content: "A digit on your foot, unlike a finger", sound: "TOE" },
-        { type: "big", content: "S", sound: "S" }
+        { type: "text", content: "Small mark or stain", sound: "SPOT" },
+        { type: "text", content: "\"What ___ it rains?\"", sound: "IF" },
+        { type: "emoji", content: "👁️", sound: "EYE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a brand of crunchy, cheesy orange snacks.")
+      hints: buildLevelHints(3, "Give me a hint", "It's the green music-streaming app.")
     },
     {
       level: 51,
@@ -1324,9 +1322,9 @@
       category: "Object",
       difficulty: "medium",
       clues: [
-        { type: "text", content: "Opposite of ask", sound: "TELL" },
+        { type: "text", content: "Show and ___", sound: "TELL" },
         { type: "big", content: "A", sound: "A" },
-        { type: "text", content: "Mouthwash brand", sound: "SCOPE" }
+        { type: "text", content: "The ___ of the project", sound: "SCOPE" }
       ],
       hints: buildLevelHints(3, "Give me a hint", "It's the instrument astronomers use to see distant stars and planets.")
     },
@@ -1337,8 +1335,8 @@
       difficulty: "medium",
       clues: [
         { type: "emoji", content: "🍐", sound: "PEAR" },
-        { type: "text", content: "What Playa Bowls serves, say it out loud", sound: "AH-SI" },
-        { type: "big", content: "T", sound: "T" }
+        { type: "big", content: "A", sound: "A" },
+        { type: "text", content: "Vision, one of the five senses", sound: "SIGHT" }
       ],
       hints: buildLevelHints(3, "Give me a hint", "It's an Oscar-winning South Korean film about class divide.")
     },
@@ -1361,7 +1359,7 @@
       category: "Celebrity",
       difficulty: "medium",
       clues: [
-        { type: "emoji", content: "🧘", sound: "ZEN" },
+        { type: "text", content: "Calm and peaceful, like a monk", sound: "ZEN" },
         { type: "struck", content: "NIGHT", sound: "DAY" },
         { type: "big", content: "A", sound: "A" }
       ],
@@ -1465,6 +1463,31 @@
       }
     }
     return dp[n];
+  }
+
+  // Rough sound-alike key: spelling variants that are said the same way
+  // ("antalope", "kantaloop") share a key with the real answer.
+  function phoneticKey(s){
+    s = String(s || "").toLowerCase().replace(/[^a-z]/g, "")
+      .replace(/ph/g, "f").replace(/ck/g, "k").replace(/q/g, "k").replace(/x/g, "ks")
+      .replace(/c(?=[eiy]|ae)/g, "s").replace(/c/g, "k").replace(/z/g, "s")
+      .replace(/^kn/, "n").replace(/^wr/, "r").replace(/wh/g, "w").replace(/gh/g, "")
+      .replace(/(.)\1+/g, "$1");
+    if (!s) return "";
+    return (s[0] + s.slice(1).replace(/[aeiouyhw]/g, "")).replace(/(.)\1+/g, "$1");
+  }
+
+  // A phonetic spelling of the answer (same sound key and only a few letters
+  // off) counts as solved; the player is shown the real spelling.
+  function isSoundAlike(guess, answer){
+    if (!guess || !answer || guess === answer) return false;
+    const maxDist = answer.length <= 4 ? 1 : answer.length <= 8 ? 2 : 3;
+    return phoneticKey(guess) === phoneticKey(answer) && editDistance(guess, answer) <= maxDist;
+  }
+
+  // Accepted answers: the answer plus any listed alternates (e.g. "Bieber").
+  function acceptedAnswers(puzzle){
+    return [puzzle.answer].concat(Array.isArray(puzzle.alternates) ? puzzle.alternates : []).map(normalizeAnswer);
   }
 
   function isCloseGuess(guess, answer){
@@ -1841,12 +1864,15 @@
     const guess = normalizeAnswer(rawGuess);
     const answer = normalizeAnswer(play.puzzle.answer);
     if (!guess) return;
+    const accepted = acceptedAnswers(play.puzzle);
+    const exact = accepted.indexOf(guess) !== -1;
+    const soundAlike = !exact && accepted.some(function(a){ return isSoundAlike(guess, a); });
 
-    if (guess === answer) {
+    if (exact || soundAlike) {
       play.solved = true;
       play.elapsedMs = Date.now() - play.startTime;
       play.showCompletionModal = true;
-      play.feedback = { type: "right", msg: "Correct! 🎉" };
+      play.feedback = { type: "right", msg: soundAlike ? "Correct! 🎉 (spelled " + play.puzzle.answer + ")" : "Correct! 🎉" };
       play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
     } else if (isCloseGuess(guess, answer)) {
       play.feedback = { type: "close", msg: "So close! Check your spelling." };

@@ -105,10 +105,20 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
    `PUZZLE_STYLE_GUIDE.md`, and log the case under "Lessons from player
    reports". Then check the rest of the content for the same mistake
    and fix those too.
-4. Run `node tools/audit_all.js` (0 problems), commit, push, and reply
+4. Run `node tools/check_puzzles.js` and `node tools/audit_all.js` (both
+   0 errors), commit, push, and reply
    briefly: what was wrong, what changed, which rule was added.
 
 ## Tools (run from the repo root)
+
+- `node tools/check_puzzles.js` — the QC checker: sound match against
+  CMUdict pronunciations (`tools/pronunciations.json`), real-word tiles,
+  letter names, no answer words in tiles, approved opposites and emoji
+  (`tools/qc_lists.js`), specific categories, duplicates, daily set
+  shape. **Must print 0 errors before any puzzle change is pushed.** New
+  words need pronunciations: `node tools/update_pronunciations.mjs
+  <path to cmu-pronouncing-dictionary/index.js>` (install that package
+  outside the repo). The full QC checklist is in the style guide.
 
 - `node tools/audit_all.js` — audits every puzzle in all three modes
   (banned content, clue counts, type diversity, duplicates). **Must print 0

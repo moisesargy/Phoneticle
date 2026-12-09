@@ -99,20 +99,52 @@ Check new puzzles against this list.
   puzzle wrong. "Finished dinner" for ATE was too vague. Lessons: a
   struck word needs one obvious opposite; text clues must be anchored
   to one word; never let code rewrite a clue's sound. Fixed with GLAD
-  -> "Brand of trash bags and plastic wrap", ATE -> 8️⃣. The same
+  -> "\"___ you asked!\"", ATE -> 8️⃣, TORE -> OAR. The same
   auto-correct had also turned Classic Flamingo's STOP -> GO into
   START; removing it fixed that too.
+- **Full QC pass (Dec 2026), from a list of 17 broken puzzles.** What
+  went wrong, and the rule each one taught:
+  - Flamingo (FLAME), Instagram (STAGE), Cantaloupe (dropped T),
+    Voldemort (dropped T), Cheetos and every "+ big S" plural (S says
+    "ess"): the tiles didn't *sound* like the answer. Rule: read the
+    tiles aloud; no dropped, added or changed sounds, and a letter tile
+    says its letter name. `tools/check_puzzles.js` now checks this with
+    CMUdict.
+  - The Simpsons (THUH), Volcano (VOL), United States (TATES): tiles
+    that aren't real words. Rule: every tile is a dictionary word or a
+    letter.
+  - Hot Air Balloon (HOT, AIR), Justin Timberlake (TIMBER, LAKE), Great
+    Wall of China, Toy Story, Eiffel Tower, Elton John, Bruno Mars,
+    Ice Cream, Britney Spears: a tile was one of the answer's own words.
+    Rule: no tile repeats a word of the answer; that's restating it,
+    not a puzzle.
+  - Celebration (WELCOME -> SHUN), Telescope (ASK -> TELL), Popsicle
+    (HEALTHY -> SICK), Matilda (WELL -> ILL), Great Wall (TERRIBLE ->
+    GREAT): crossed-out words with no single obvious opposite. Rule:
+    only pairs in the approved list in `tools/qc_lists.js`.
+  - Telescope ("Mouthwash brand"), Ariel (ELLE magazine), Gladiator
+    (trash-bag brand), Cheetos ("pronounced chee"), Parasite ("say it
+    out loud"): brand trivia and clues that explain their own
+    pronunciation. Both banned.
+  - 💨 for AIR, 🤒 for SICK, 👋 for BYE, 🌳 for OAK, 🦵 for KNEE, 😡
+    for MAD, 🧱 for WALL and more: emoji whose obvious word isn't the
+    sound. Rule: an emoji must map to one obvious word; only use emoji
+    from the approved list.
+  - Investigate, Celebration, Bibliophile: category "Word". Categories
+    must be specific.
+  - Antelope: "antalope" was rejected. The game now accepts phonetic
+    spellings of the answer (same sound, a few letters off).
 
 ## Answer selection
 
 - Don't use "thin" name answers. A real person/character name is
   fine **only** if it has enough genuine material (real words, emoji)
   to build clues without falling back on bare letters plus filler.
-  - Fine: Dumbledore, Beethoven, Hermione, Kardashian, Einstein —
+  - Fine: Dumbledore, Pinocchio, Hermione, Kardashian, Einstein —
     rich material to work with.
   - Bad: Selena — nothing but "SELL" + two bare letters + filler.
-- Movie/show titles that aren't just a person's name (Stranger
-  Things, The Office, Toy Story) are always fine regardless of the
+- Movie/show titles that aren't just a person's name (Titanic,
+  Avatar, Encanto) are fine regardless of the
   above.
 
 ## Structural requirements
@@ -143,12 +175,80 @@ answer has no clean clue (an emoji, a struck antonym, a plain short
 definition of a real common word, a well-known name or title, or a
 single bold letter), **choose a different answer** rather than forcing
 it. Pick answers that split naturally into whole, familiar words or
-pictures, e.g. Hot Air Balloon (struck COLD -> HOT + 💨 + 🎈), Big Bad
-Wolf, Goldilocks (🥇 + I + 🔒), Peanut Butter (🫛 + 🥜 + butter).
+pictures that are *not* the answer's own words, e.g. Catalog (🐱 +
+A + 🪵), Paradise (🍐 + A + 🎲), Winston Churchill (~LOSE~ WIN +
+STUN + ⛪ + HILL), Goldilocks (🥇 + E + LOX).
 Prefer emoji whenever a natural pictograph exists.
+
+## Puzzle QC checklist (every live puzzle, every new daily)
+
+Run this on any new or edited puzzle before it ships, and on the whole
+set after any batch change. Items marked **(auto)** are checked by
+`node tools/check_puzzles.js`; the rest need a person (or Claude)
+reading the puzzle as a player would.
+
+SOUND
+1. **(auto)** The tiles read aloud in order match the answer's
+   pronunciation: no dropped, added or changed sounds. A high score that
+   still reads right aloud goes in `tools/sound_reviewed.json` (tied to
+   the exact tiles, so any edit re-checks it).
+2. Stress and vowel sounds match closely (FLAME is not "flam").
+3. **(auto)** A big-letter tile sounds like the letter's name (S =
+   "ess", so it can't be a plural S). A can also be "uh".
+4. The answer has one common pronunciation.
+
+TILES
+5. **(auto)** Every tile is a real dictionary word or a letter. No made-up
+   spellings like THUH or VOL.
+6. **(auto)** No tile repeats a word of the answer.
+7. **(auto)** Tile count fits the difficulty (easy 3, medium 3–4, hard 4+).
+
+CLUES
+8. Each clue has exactly one obvious answer. "Merely" could be JUST or
+   ONLY; "___ you asked!" can only be GLAD.
+9. **(auto, partly)** No clue names or hints at the answer.
+10. **(auto)** No clue explains its own pronunciation.
+11. **(auto, partly)** No brand, magazine or niche pop trivia unless the
+    category needs it.
+12. Spelling, grammar and quote marks are correct.
+
+OPPOSITES
+13. **(auto)** A true, common antonym from the approved list in
+    `tools/qc_lists.js`.
+14. **(auto)** It resolves to exactly the word the sound needs.
+
+EMOJI
+15. **(auto)** Maps to one obvious word (approved list in
+    `tools/qc_lists.js`) and renders on iOS, Android and the web.
+16. No near-duplicate emoji confusion (dash vs wind, sprout vs grass).
+
+ANSWER
+17. Well known, matches the category, spelled correctly.
+18. **(auto)** The category is specific; never "Word".
+19. The difficulty label fits.
+
+GUESSING
+20. The game accepts case, spacing, punctuation and phonetic spellings
+    (built in). Add an `alternates` array to a puzzle for other names
+    people really use, e.g. `"alternates": ["Bieber"]`.
+21. Common alternate names are accepted (see 20).
+
+SET
+22. **(auto)** No duplicate answers anywhere; distinctive clues aren't
+    reused on nearby days (warning).
+23. **(auto)** Every daily has an easy, a medium and a hard.
+24. Nothing offensive or sensitive.
+
+UI
+25. Clue text fits the tiles at 375px wide, with no overlap with the
+    keyboard. Keep text clues to about 40 characters.
+26. The reveal shows every tile's word, exactly as the puzzle stores it.
+27. The timer, level count and progress dots are correct.
 
 ## Before shipping any puzzle-content change
 
+- Run `node tools/check_puzzles.js` and `node tools/audit_all.js`:
+  both must report 0 errors.
 - Verify: no exclamation-style or vowel-quality clues, ≤1 big clue
   (single char), ≤1 text clue where feasible, ≤8 words per clue, no
   duplicate clues/answers, clue-count minimums met, 2+ clue types.

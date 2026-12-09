@@ -1,0 +1,138 @@
+// Quality checks for every puzzle in all three modes. Covers the automatable
+// parts of the QC checklist in PUZZLE_STYLE_GUIDE.md ("Puzzle QC checklist").
+// Run: node tools/check_puzzles.js        (exit code 1 if any error)
+//      node tools/check_puzzles.js --all  (also print warnings)
+//
+// Author's Puzzle entries are owner-written: their problems are reported as
+// warnings for the owner to decide on, never auto-fixed.
+const fs = require('fs');
+const path = require('path');
+const { loadAll, ROOT } = require('./load_all');
+const { lookup, words, soundMatch, LETTER_NAMES } = require('./phonetics');
+const { EMOJI_WORDS, EMOJI_AMBIGUOUS, ANTONYMS, VAGUE_CATEGORIES } = require('./qc_lists');
+
+// Sound-match cost above which a puzzle fails. 0 = identical phonemes. Small
+// costs come from unstressed vowels (A as "uh"), voicing (S/Z) and dropped
+// H. Anything over this usually means a dropped, added or changed sound.
+const SOUND_LIMIT = 0.9;
+// Puzzles a person read aloud and accepted despite a high automatic score
+// (usually a dictionary quirk). Keyed by answer + tile sounds, so any edit
+// to the puzzle drops the exemption.
+// Classic puzzles the owner wrote; like Author's Puzzle entries, report only.
+const OWNER_WRITTEN = ['Game of Thrones', 'Catcher in the Rye'];
+const REVIEWED = JSON.parse(fs.readFileSync(path.join(__dirname, 'sound_reviewed.json'), 'utf8'));
+
+const PRONOUNCE_HINT = /pronounced|say it out loud|sounds like|rhymes? with|spelled|spelling/i;
+const TRIVIA = /\bbrand\b|\bmagazine\b|\blogo\b|\bslogan\b/i;
+// Only distinctive clues count as repeats; single letters and OUT->IN are fine.
+const REUSE_TYPES = ['emoji', 'text', 'image'];
+const STOPWORDS = ['THE', 'AND', 'FOR', 'BUT', 'NOT'];
+const BIG_A = ['A', 'AH', 'UH', 'AY'];
+
+const norm = s => String(s).toUpperCase().replace(/[^A-Z']/g, '');
+const key = p => p.answer + '|' + p.clues.map(c => c.sound).join('+');
+
+function letterNameOk(c) {
+  const L = c.content.toUpperCase();
+  const s = norm(c.sound);
+  if (L === 'A' && BIG_A.includes(s)) return true;
+  const want = LETTER_NAMES[L];
+  if (!want) return false;
+  if (s === L) return true;
+  const prons = lookup(s.toLowerCase());
+  return !!prons && prons.some(p => want.includes(p.join(' ')));
+}
+
+function check(entry, all) {
+  const { p, where } = entry;
+  const errors = [], warnings = [];
+  const answerWords = words(p.answer).map(w => w.toUpperCase().replace(/'/g, ''));
+
+  // SOUND (1-3)
+  const m = soundMatch(p);
+  if (m.cost === null) errors.push('no pronunciation for: ' + [...new Set(m.missing)].join(', ') + ' (not a real word? if it is, add it to tools/pronunciations.json)');
+  else if (m.cost > SOUND_LIMIT && !(REVIEWED[key(p)] >= m.cost)) errors.push('sounds don\'t match the answer (cost ' + m.cost + '): answer "' + m.answer + '" vs tiles "' + m.tiles + '"');
+
+  p.clues.forEach((c, i) => {
+    const n = 'clue ' + (i + 1) + ' (' + c.type + ' "' + c.content + '" -> ' + c.sound + ')';
+    const content = String(c.content);
+    // TILES (5): real words only
+    words(c.sound).forEach(w => { if (!lookup(w) && !(c.type === 'big')) errors.push(n + ': "' + w + '" is not a dictionary word'); });
+    if (c.type === 'big' && !letterNameOk(c)) errors.push(n + ': a letter tile must sound like the letter\'s name');
+    // TILES (6) / CLUES (9): no answer words
+    if (answerWords.includes(norm(c.sound))) errors.push(n + ': tile repeats the answer\'s own word "' + c.sound + '"');
+    if (c.type === 'text') {
+      const cw = words(content).map(w => w.toUpperCase().replace(/'/g, ''));
+      answerWords.filter(w => w.length > 2 && !STOPWORDS.includes(w) && cw.includes(w)).forEach(w => errors.push(n + ': clue text contains the answer word "' + w + '"'));
+      // CLUES (10, 11)
+      if (PRONOUNCE_HINT.test(content)) errors.push(n + ': clue explains its own pronunciation');
+      if (TRIVIA.test(content)) errors.push(n + ': clue relies on brand/magazine trivia');
+    }
+    // OPPOSITES (13, 14)
+    if (c.type === 'struck') {
+      const want = ANTONYMS[norm(content)];
+      if (!want) errors.push(n + ': "' + content + '" is not in the approved opposites list (tools/qc_lists.js); add it only if it has ONE obvious opposite');
+      else if (norm(want) !== norm(c.sound)) errors.push(n + ': the obvious opposite of ' + content + ' is ' + want + ', not ' + c.sound);
+    }
+    // EMOJI (15, 16)
+    if (c.type === 'emoji') {
+      if (EMOJI_AMBIGUOUS[content]) errors.push(n + ': ambiguous emoji, ' + EMOJI_AMBIGUOUS[content]);
+      else if (!EMOJI_WORDS[content]) errors.push(n + ': emoji not in the approved list (tools/qc_lists.js)');
+      else if (!EMOJI_WORDS[content].map(norm).includes(norm(c.sound))) errors.push(n + ': ' + content + ' reads as ' + EMOJI_WORDS[content].join('/') + ', not ' + c.sound);
+    }
+  });
+  // ANSWER (18)
+  if (!p.category || VAGUE_CATEGORIES.includes(String(p.category).toLowerCase())) errors.push('category "' + p.category + '" is too vague');
+  // TILES (7)
+  const min = { easy: 3, medium: 3, hard: 4 }[p.difficulty];
+  if (!min) errors.push('unknown difficulty "' + p.difficulty + '"');
+  else if (p.clues.length < min) errors.push('too few clues for ' + p.difficulty + ' (' + p.clues.length + ')');
+  return { errors, warnings };
+}
+
+function main() {
+  const showAll = process.argv.includes('--all');
+  const all = loadAll();
+  let nErr = 0, nWarn = 0, bad = 0;
+  const report = (where, answer, errors, warnings) => {
+    if (!errors.length && !(showAll && warnings.length)) return;
+    if (errors.length) bad++;
+    console.log(where + '  ' + answer);
+    errors.forEach(e => console.log('   ERROR  ' + e));
+    if (showAll) warnings.forEach(w => console.log('   warn   ' + w));
+  };
+  all.forEach(entry => {
+    let { errors, warnings } = check(entry, all);
+    if (entry.author || OWNER_WRITTEN.includes(entry.p.answer)) { warnings = errors.map(e => 'owner-written, ask before changing: ' + e).concat(warnings); errors = []; }
+    nErr += errors.length; nWarn += warnings.length;
+    report(entry.where, entry.p.answer, errors, warnings);
+  });
+
+  // SET (22, 23)
+  const seen = new Map();
+  all.forEach(({ where, p }) => {
+    const k = p.answer.toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (seen.has(k)) { nErr++; console.log(where + '  ' + p.answer + '\n   ERROR  duplicate answer (also ' + seen.get(k) + ')'); }
+    seen.set(k, where);
+  });
+  const archive = JSON.parse(fs.readFileSync(path.join(ROOT, 'puzzles-archive.json'), 'utf8'));
+  archive.days.forEach((d, i) => {
+    ['easy', 'medium', 'hard'].forEach(k => {
+      if (!d[k]) { nErr++; console.log('Daily D' + i + '\n   ERROR  missing ' + k + ' puzzle'); }
+      else if (d[k].difficulty !== k) { nErr++; console.log('Daily D' + i + k[0] + '\n   ERROR  difficulty label "' + d[k].difficulty + '" in the ' + k + ' slot'); }
+    });
+    // same clue on nearby days feels repetitive
+    for (let j = Math.max(0, i - 2); j < i; j++) {
+      const prev = new Set(['easy', 'medium', 'hard'].flatMap(k => archive.days[j][k].clues.filter(c => REUSE_TYPES.includes(c.type)).map(c => c.type + '|' + c.content)));
+      ['easy', 'medium', 'hard'].forEach(k => archive.days[i][k].clues.forEach(c => {
+        if (prev.has(c.type + '|' + c.content)) { nWarn++; if (showAll) console.log('Daily D' + i + k[0] + '\n   warn   clue "' + c.content + '" also used on day D' + j); }
+      }));
+    }
+  });
+
+  console.log('\nPuzzles checked: ' + all.length + ' | puzzles with errors: ' + bad + ' | errors: ' + nErr + ' | warnings: ' + nWarn);
+  process.exitCode = nErr ? 1 : 0;
+}
+
+if (require.main === module) main();
+module.exports = { check };
