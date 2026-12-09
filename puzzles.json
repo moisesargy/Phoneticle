@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T16:03:15.866Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T18:33:44.790Z",
   "easy": {
-    "answer": "Dandelion",
-    "category": "Plant",
+    "answer": "Butterfly",
+    "category": "Animal",
     "difficulty": "easy",
     "clues": [
       {
         "type": "text",
-        "content": "Author Brown of The Da Vinci Code",
-        "sound": "DAN"
+        "content": "Your rear end, informally",
+        "sound": "BUTT"
       },
       {
-        "type": "big",
-        "content": "D",
-        "sound": "DEE"
+        "type": "struck",
+        "content": "HIM",
+        "sound": "HER"
       },
       {
         "type": "emoji",
-        "content": "🦁",
-        "sound": "LION"
+        "content": "🪰",
+        "sound": "FLY"
       }
     ],
     "hints": [
@@ -38,7 +38,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's a yellow weed that turns into a puffball you blow on."
+        "text": "It's a colorful insect that starts life as a caterpillar."
       },
       {
         "label": "Reveal all sounds",
@@ -47,74 +47,29 @@
     ]
   },
   "medium": {
-    "answer": "Instagram",
-    "category": "Brand",
+    "answer": "Oklahoma",
+    "category": "Place",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "struck",
-        "content": "OUT",
-        "sound": "IN"
+        "type": "text",
+        "content": "Tree that grows from an acorn",
+        "sound": "OAK"
       },
       {
         "type": "text",
-        "content": "Male deer with antlers",
-        "sound": "STAG"
-      },
-      {
-        "type": "text",
-        "content": "Small unit of weight",
-        "sound": "GRAM"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "It's a photo-sharing social media app."
-      },
-      {
-        "label": "Reveal all sounds",
-        "ci": -2
-      }
-    ]
-  },
-  "hard": {
-    "answer": "Julius Caesar",
-    "category": "Historical Figure",
-    "difficulty": "hard",
-    "clues": [
-      {
-        "type": "text",
-        "content": "Diamond or ruby",
-        "sound": "JEWEL"
+        "content": "City of Angels, for short",
+        "sound": "LA"
       },
       {
         "type": "struck",
-        "content": "THEM",
-        "sound": "US"
+        "content": "AWAY",
+        "sound": "HOME"
       },
       {
-        "type": "text",
-        "content": "Grab hold of suddenly",
-        "sound": "SEIZE"
-      },
-      {
-        "type": "struck",
-        "content": "HIM",
-        "sound": "HER"
+        "type": "big",
+        "content": "A",
+        "sound": "A"
       }
     ],
     "hints": [
@@ -137,7 +92,61 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the Roman leader stabbed on the Ides of March."
+        "text": "It's the U.S. state with Tulsa and Oklahoma City, known for the musical named after it."
+      },
+      {
+        "label": "Reveal all sounds",
+        "ci": -2
+      }
+    ]
+  },
+  "hard": {
+    "answer": "Winston Churchill",
+    "category": "Historical Figure",
+    "difficulty": "hard",
+    "clues": [
+      {
+        "type": "struck",
+        "content": "LOSE",
+        "sound": "WIN"
+      },
+      {
+        "type": "text",
+        "content": "Knock out, daze",
+        "sound": "STUN"
+      },
+      {
+        "type": "emoji",
+        "content": "⛪",
+        "sound": "CHURCH"
+      },
+      {
+        "type": "text",
+        "content": "Jack and Jill went up the ___",
+        "sound": "HILL"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Reveal clue 4 sound",
+        "ci": 3
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "It's Britain's prime minister during World War II."
       },
       {
         "label": "Reveal all sounds",
