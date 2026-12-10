@@ -51,8 +51,8 @@ const EMOJI_WORDS = {
   '⚙️': ['GEAR'], '🧱': ['BRICK'], '🌳': ['TREE'], '☁️': ['CLOUD'], '🦵': ['LEG'],
   '😡': ['ANGRY'], '🧸': ['TEDDY BEAR', 'TEDDY'], '🪵': ['LOG'], '🌱': ['SPROUT'], '🌿': ['HERB'],
   '🏀': ['BASKETBALL'], '🏈': ['FOOTBALL'], '👦': ['BOY'],
-  '🎀': ['BOW', 'RIBBON'], '♌': ['LEO'], '🔟': ['TEN'], '👔': ['TIE'], '⛪': ['CHURCH'], '🆓': ['FREE'],
-  '💊': ['PILL'], '🧢': ['CAP'], '🤧': ['ACHOO', 'SNEEZE'], '2️⃣': ['TWO', 'TOO', 'TO'], '🔙': ['BACK'],
+  '🎀': ['BOW', 'RIBBON'], '♌': ['LEO'], '🔟': ['TEN'], '👔': ['TIE'], '⛪': ['CHURCH'],
+  '💊': ['PILL'], '🧢': ['CAP'], '🤧': ['ACHOO', 'SNEEZE'], '2️⃣': ['TWO', 'TOO', 'TO'],
   '🥱': ['YAWN'], '🐑': ['LAMB', 'SHEEP'], '🐀': ['RAT'], '🦢': ['SWAN'], '🦩': ['FLAMINGO'], '🐊': ['CROCODILE', 'ALLIGATOR']
 };
 

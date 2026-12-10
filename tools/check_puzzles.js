@@ -29,6 +29,9 @@ const PRONOUNCE_HINT = /pronounced|say it out loud|sounds like|rhymes? with|spel
 const TRIVIA = /\bbrand\b|\bmagazine\b|\blogo\b|\bslogan\b/i;
 // Only distinctive clues count as repeats; single letters and OUT->IN are fine.
 const REUSE_TYPES = ['emoji', 'text', 'image'];
+// Emoji that are really printed words or letters: enclosed letters (🆓 🆗
+// 🅰️), the arrow words (🔙 🔚 🔛 🔜 🔝), ™ ℹ️ Ⓜ️ and the Japanese sign emoji.
+const TEXT_EMOJI = /[\u{1F170}-\u{1F1E5}\u{1F201}-\u{1F251}\u{1F519}-\u{1F51D}\u2122\u2139\u24C2\u3297\u3299]/u;
 const STOPWORDS = ['THE', 'AND', 'FOR', 'BUT', 'NOT'];
 const BIG_A = ['A', 'AH', 'UH', 'AY'];
 
@@ -69,6 +72,11 @@ function check(entry, all) {
       if (PRONOUNCE_HINT.test(content)) errors.push(n + ': clue explains its own pronunciation');
       if (TRIVIA.test(content)) warnings.push(n + ': brand/magazine clue; fine only if most players know it');
     }
+    // CLUES (9): a clue must never just show its own word. Emoji with
+    // letters printed on them (🔙 BACK, 🆓 FREE, 🆗 OK, 🔝 TOP) and text
+    // clues containing the sound word give the tile away.
+    if (c.type === 'emoji' && TEXT_EMOJI.test(content)) errors.push(n + ': this emoji has the word printed on it, so it just says ' + c.sound);
+    if (c.type === 'text' && norm(c.sound).length > 1 && words(content).map(w => norm(w)).includes(norm(c.sound))) errors.push(n + ': the clue text contains its own answer word ' + c.sound);
     // OPPOSITES (13, 14)
     if (c.type === 'struck') {
       const want = ANTONYMS[norm(content)];

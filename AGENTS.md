@@ -88,6 +88,24 @@ Classic; Daily/Author store the expanded array (see any entry in
    `PUZZLE_STYLE_GUIDE.md`** in the same session.
 6. No repeats. No duplicate answers across any mode.
 
+## Making a new puzzle (do every step, every time)
+
+1. Pick an answer that splits into sounds with good clues; follow the
+   owner's style in `PUZZLE_STYLE_GUIDE.md` ("The real test").
+2. **Player read-through.** For each clue, write down what the player
+   literally *sees* and the first word they'd *say*. Reject the clue if
+   what they see already contains the word (🔙 shows BACK), or if the
+   first word they'd say isn't the sound.
+3. Say the sounds in order out loud. They must land on the answer.
+4. `node tools/check_puzzles.js` and `node tools/audit_all.js`: 0 errors.
+5. Play it in the app at 375px wide, including a likely misspelling.
+6. Only then show it to the owner, with the read-through for each clue.
+
+**Every mistake the owner catches becomes a checker error in
+`tools/check_puzzles.js`, not just a line in the style guide.** Written
+rules get missed; automated ones can't be. Add the rule, prove it flags
+the bad version, then fix the content.
+
 ## Screenshot feedback loop (how the owner works)
 
 The owner plays daily on their phone and sends a screenshot of any

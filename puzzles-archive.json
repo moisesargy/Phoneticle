@@ -2762,8 +2762,8 @@
             "sound": "GUN"
           },
           {
-            "type": "emoji",
-            "content": "🆓",
+            "type": "text",
+            "content": "Costs nothing at all",
             "sound": "FREE"
           },
           {

@@ -163,6 +163,12 @@ Check new puzzles against this list.
     must be specific.
   - Antelope: "antalope" was rejected. The game now accepts phonetic
     spellings of the answer (same sound, a few letters off).
+- **Chewbacca (Classic 58) and Morgan Freeman (Daily):** 🔙 and 🆓
+  have the words BACK and FREE printed on them, so the clue just said
+  the word. Rule: a clue must make the player *think* of the word, never
+  *show* it. No emoji with letters on it, and no text clue containing its
+  own sound word. Now a checker error. Fixed with ~FRONT~ -> BACK and
+  "Costs nothing at all" -> FREE.
 - **Over-correction (Dec 2026).** That pass applied the rules too
   mechanically and replaced or rewrote Classic puzzles that worked
   (Mozart, Whiteboard, Beethoven, Chameleon, Volcano, United States,
