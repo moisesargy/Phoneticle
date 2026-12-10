@@ -21,7 +21,7 @@ penalty.
 
 | Mode | Source of puzzles | Notes |
 |---|---|---|
-| Classic | `CLASSIC_LEVELS` array inline in `index.html` (70 levels) | Fixed order, shuffled so categories don't run in a row. Progress is stored by *answer text*, not level number. |
+| Classic | `CLASSIC_LEVELS` array inline in `index.html` (75 levels) | Fixed order, shuffled so categories don't run in a row. Progress is stored by *answer text*, not level number. |
 | Daily | `puzzles.json` (today's set), fed from `puzzles-archive.json` | 3 puzzles a day: easy, medium, hard. Must be solved in that order. Resets at midnight. |
 | Author's Puzzle | `author-puzzles-archive.json` (`{ days: [...] }`, oldest first) | Hand-crafted by the owner. No rotation: the **last** entry is the current puzzle, earlier ones appear under "Past puzzles". Opens straight into the latest puzzle. No text hint, category reveal only. |
 
