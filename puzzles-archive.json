@@ -3103,5 +3103,6 @@
       }
     }
   ],
-  "nextIndex": 1
+  "nextIndex": 1,
+  "repeating": true
 }

@@ -331,10 +331,14 @@ Process for that run (or for any manual batch-authoring session):
 5. Fix anything flagged, re-run steps 3-4 until clean.
 6. `git fetch`/merge first (the daily-activation cron may have pushed
    same-day), then `node tools/merge_batch.js <yourBatch.js>`.
-7. Run the full-archive validation (same checks as step 4, but against
-   the whole `puzzles-archive.json`, not just the new batch) to catch
-   anything the merge could have disturbed.
-8. Commit and push.
+7. Run `node tools/check_puzzles.js` and `node tools/audit_all.js` on
+   the whole game: both must report 0 errors. New words need
+   pronunciations first (`node tools/update_pronunciations.mjs`, see
+   AGENTS.md).
+8. If the archive was repeating (`"repeating": true`) or the pointer is
+   inside old days, set `nextIndex` to the first new day and
+   `"repeating": false`, so players get the new puzzles next.
+9. Commit and push.
 
 If a week's run is ever skipped or fails, nothing breaks immediately —
 `activate-daily-puzzle.js` just wraps to day 0 once the buffer runs

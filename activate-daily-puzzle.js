@@ -38,12 +38,32 @@ const output = {
 fs.writeFileSync(OUTPUT_PATH, JSON.stringify(output, null, 2) + "\n", "utf8");
 
 archive.nextIndex = (idx + 1) % archive.days.length;
+// Once the pointer wraps, every day served is a repeat until someone adds
+// fresh days and moves nextIndex onto them (then sets repeating to false).
+if (archive.nextIndex === 0) archive.repeating = true;
 fs.writeFileSync(ARCHIVE_PATH, JSON.stringify(archive, null, 2) + "\n", "utf8");
 
 console.log(
   "Activated archive day " + idx + " for " + dateStr + ": " +
   day.easy.answer + " / " + day.medium.answer + " / " + day.hard.answer
 );
+// Low-archive warning: fewer than LOW_DAYS fresh days left, or already
+// repeating. In GitHub Actions this becomes a warning annotation, a line in
+// the run summary, and a "low=true" output the workflow turns into an issue.
+const LOW_DAYS = 7;
+const freshLeft = archive.repeating ? 0 : archive.days.length - archive.nextIndex;
+if (freshLeft < LOW_DAYS) {
+  const msg = archive.repeating
+    ? "Daily archive has run out: players are getting repeat puzzles. Add fresh days to puzzles-archive.json, point nextIndex at the first new day and set \"repeating\": false."
+    : "Daily archive is low: only " + freshLeft + " fresh day(s) left before repeats start. Add more days to puzzles-archive.json.";
+  console.log("::warning title=Daily archive low::" + msg);
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, "### ⚠️ " + msg + "\n");
+  if (process.env.GITHUB_OUTPUT) {
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, "low=true\n");
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, "message=" + msg.replace(/\n/g, " ") + "\n");
+  }
+}
+
 console.log(
   "Next run will use day " + archive.nextIndex + " of " + archive.days.length +
   (archive.nextIndex === 0 ? " (archive will have cycled back to the start — refill it with fresh puzzles when convenient)" : "")

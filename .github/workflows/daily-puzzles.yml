@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   generate:
@@ -22,6 +23,7 @@ jobs:
           node-version: "20"
 
       - name: Activate today's puzzle set from the archive
+        id: activate
         run: node activate-daily-puzzle.js
 
 
@@ -35,4 +37,20 @@ jobs:
           else
             git commit -m "Daily puzzles for $(date -u +%Y-%m-%d)"
             git push
+          fi
+
+      # Opens (or comments on) one GitHub issue so the owner is emailed when
+      # the archive is low or already repeating.
+      - name: Warn when the archive is running low
+        if: steps.activate.outputs.low == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MSG: ${{ steps.activate.outputs.message }}
+        run: |
+          TITLE="Daily puzzle archive running low"
+          NUM=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number')
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body "$(date -u +%Y-%m-%d): $MSG"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "$MSG"
           fi

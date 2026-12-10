@@ -446,8 +446,10 @@
     gap:10px;
     margin-bottom:8px;
   }
+  .guess-form .btn{flex-shrink:0;}
   .guess-input{
     flex:1;
+    min-width:0; /* let the input shrink so the Guess button stays on screen */
     background:var(--elev-1);
     border:1.5px solid var(--border);
     color:var(--text);
@@ -2735,7 +2737,7 @@
         '<b style="font-size:13px;">Modes</b>' +
         '<ul style="color:var(--text-dim);font-size:13.5px;line-height:1.8;padding-left:20px;margin:8px 0 0;">' +
           '<li><b style="color:var(--text);">Classic</b> — ' + CLASSIC_LEVELS.length + ' handcrafted levels, all unlocked from the start. Play them in any order.</li>' +
-          '<li><b style="color:var(--text);">Daily</b> — 3 fresh AI-generated puzzles every day (easy, medium, hard), solved in order. Resets at midnight.</li>' +
+          '<li><b style="color:var(--text);">Daily</b> — 3 fresh puzzles every day (easy, medium, hard), solved in order. Resets at midnight.</li>' +
         '</ul>' +
       '</div>'
     );

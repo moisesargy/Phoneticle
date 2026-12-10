@@ -40,13 +40,18 @@ lowercasing and stripping everything except a-z and 0-9; near-misses get a
   Puzzle is not part of this; to publish one, append it to
   `author-puzzles-archive.json`, optionally with a `"date": "YYYY-MM-DD"`
   go-live day.)
-- When the archive runs out, activation wraps to day 0 (a repeat). The owner
+- When the archive runs out, activation wraps to day 0 and sets
+  `"repeating": true` (every day served after that is a repeat). The owner
   does **not** want repeats, so the archive must always stay ahead of the
   rotation pointer.
-- Today the archive has **21 days**. A weekly Saturday routine is meant to
-  add 10 more days (30 puzzles), but its pushes currently fail with a 403
-  because the Claude GitHub App lacks write access to the repo. Until that
-  is fixed, grow the archive manually (process in the style guide).
+- **Low-archive warning:** when fewer than 7 fresh days remain, or the
+  archive is repeating, the daily job adds a warning to the run and opens
+  (or comments on) a GitHub issue titled "Daily puzzle archive running low".
+- **Refilling:** append the new days, then set `nextIndex` to the index of
+  the first new day and `"repeating": false`. Without that, the pointer
+  keeps walking through the old (already played) days first.
+- A weekly Saturday routine ("Phoneticle Weekly Daily-Archive Top-Up")
+  adds 10 days (30 puzzles) using the process below and both checkers.
 
 ## Puzzle format
 
@@ -166,10 +171,6 @@ console for errors and test at phone width (375px) as well as desktop.
 
 ## Known loose ends
 
-- Weekly archive routine blocked by the GitHub App 403 (see above).
-- Daily archive is only 21 days; needs more vetted puzzles
+- Daily archive is only 21 days and already repeating; needs a refill
   (4+-clue answers are the scarce resource).
-- The in-app "How to Play" text still says Daily puzzles are
-  "AI-generated"; the owner asked earlier to drop machine-generated wording
-  elsewhere, so check it.
 - Classic mediums with only 3 clues were deferred by the owner.
