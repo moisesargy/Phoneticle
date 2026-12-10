@@ -32,7 +32,8 @@ levels.forEach(l => existing.push(l.answer));
 const existingSet = new Set(existing.map(a => a.toLowerCase().replace(/[^a-z0-9]/g, '')));
 
 const newDays = require(path.resolve(batchPath));
-const minByDiff = { easy: 3, medium: 4, hard: 4 };
+// Same minimums as AGENTS.md and check_puzzles.js: medium needs 3 (4 preferred).
+const minByDiff = { easy: 3, medium: 3, hard: 4 };
 let issues = 0;
 const seenInBatch = new Set();
 

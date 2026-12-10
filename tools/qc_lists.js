@@ -53,7 +53,7 @@ const EMOJI_WORDS = {
   '🏀': ['BASKETBALL'], '🏈': ['FOOTBALL'], '👦': ['BOY'],
   '🎀': ['BOW', 'RIBBON'], '♌': ['LEO'], '🔟': ['TEN'], '👔': ['TIE'], '⛪': ['CHURCH'],
   '💊': ['PILL'], '🧢': ['CAP'], '🤧': ['ACHOO', 'SNEEZE'], '2️⃣': ['TWO', 'TOO', 'TO'],
-  '🥱': ['YAWN'], '👼': ['ANGEL'], '🧎': ['KNEEL'], '😈': ['DEVIL'], '🐑': ['LAMB', 'SHEEP'], '🐀': ['RAT'], '🦢': ['SWAN'], '🦩': ['FLAMINGO'], '🐊': ['CROCODILE', 'ALLIGATOR']
+  '🥱': ['YAWN'], '👼': ['ANGEL'], '🧎': ['KNEEL'], '😈': ['DEVIL'], '👨': ['MAN'], '🧦': ['SOCK', 'SOCKS'], '🪚': ['SAW'], '🥚': ['EGG'], '🐑': ['LAMB', 'SHEEP'], '🐀': ['RAT'], '🦢': ['SWAN'], '🦩': ['FLAMINGO'], '🐊': ['CROCODILE', 'ALLIGATOR']
 };
 
 // Emoji whose obvious reading is NOT one word; never use these as clues.
@@ -85,7 +85,8 @@ const ANTONYMS = {
   CRY: 'LAUGH', LAUGH: 'CRY', WORK: 'PLAY', HERE: 'THERE', THERE: 'HERE', PAST: 'FUTURE',
   NORTH: 'SOUTH', SOUTH: 'NORTH', EAST: 'WEST', WEST: 'EAST', START: 'FINISH', ENTER: 'EXIT',
   EXIT: 'ENTER', MAX: 'MIN', MIN: 'MAX', FRONT: 'BACK', WORST: 'BEST', BEST: 'WORST',
-  AWAY: 'HOME', HOME: 'AWAY', THEM: 'US', US: 'THEM', YOU: 'ME', SHARP: 'DULL', DULL: 'SHARP', NONE: 'ALL'
+  AWAY: 'HOME', HOME: 'AWAY', THEM: 'US', US: 'THEM', YOU: 'ME', SHARP: 'DULL', DULL: 'SHARP', NONE: 'ALL',
+  GOOD: 'BAD', BAD: 'GOOD', YEA: 'NAY', NAY: 'YEA'
 };
 
 // Categories too vague to help a player.

@@ -171,6 +171,7 @@ console for errors and test at phone width (375px) as well as desktop.
 
 ## Known loose ends
 
-- Daily archive is only 21 days and already repeating; needs a refill
-  (4+-clue answers are the scarce resource).
+- Daily archive: 36 days (15 fresh from day 21, added Dec 2026); the
+  weekly routine should keep it ahead. Strong hard answers are the
+  scarce resource.
 - Classic mediums with only 3 clues were deferred by the owner.

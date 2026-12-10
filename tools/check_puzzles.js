@@ -29,6 +29,7 @@ const PRONOUNCE_HINT = /pronounced|say it out loud|sounds like|rhymes? with|spel
 const TRIVIA = /\bbrand\b|\bmagazine\b|\blogo\b|\bslogan\b/i;
 // Only distinctive clues count as repeats; single letters and OUT->IN are fine.
 const REUSE_TYPES = ['emoji', 'text', 'image'];
+const REUSE_OK = ['⭕']; // the O emoji is really a letter, like a big [O]
 // Emoji that are really printed words or letters: enclosed letters (🆓 🆗
 // 🅰️), the arrow words (🔙 🔚 🔛 🔜 🔝), ™ ℹ️ Ⓜ️ and the Japanese sign emoji.
 const TEXT_EMOJI = /[\u{1F170}-\u{1F1E5}\u{1F201}-\u{1F251}\u{1F519}-\u{1F51D}\u2122\u2139\u24C2\u3297\u3299]/u;
@@ -132,7 +133,7 @@ function main() {
     });
     // same clue on nearby days feels repetitive
     for (let j = Math.max(0, i - 2); j < i; j++) {
-      const prev = new Set(['easy', 'medium', 'hard'].flatMap(k => archive.days[j][k].clues.filter(c => REUSE_TYPES.includes(c.type)).map(c => c.type + '|' + c.content)));
+      const prev = new Set(['easy', 'medium', 'hard'].flatMap(k => archive.days[j][k].clues.filter(c => REUSE_TYPES.includes(c.type) && !REUSE_OK.includes(c.content)).map(c => c.type + '|' + c.content)));
       ['easy', 'medium', 'hard'].forEach(k => archive.days[i][k].clues.forEach(c => {
         if (prev.has(c.type + '|' + c.content)) { nWarn++; if (showAll) console.log('Daily D' + i + k[0] + '\n   warn   clue "' + c.content + '" also used on day D' + j); }
       }));

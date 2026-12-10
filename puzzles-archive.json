@@ -3101,8 +3101,2231 @@
           }
         ]
       }
+    },
+    {
+      "easy": {
+        "answer": "Pentagon",
+        "category": "Shape",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🖊️",
+            "sound": "PEN"
+          },
+          {
+            "type": "text",
+            "content": "Playground chasing game",
+            "sound": "TAG"
+          },
+          {
+            "type": "struck",
+            "content": "OFF",
+            "sound": "ON"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a shape with five sides."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Morocco",
+        "category": "Country",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "struck",
+            "content": "LESS",
+            "sound": "MORE"
+          },
+          {
+            "type": "text",
+            "content": "Dwayne \"The ___\" Johnson",
+            "sound": "ROCK"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the North African country with Marrakech and Casablanca."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Keanu Reeves",
+        "category": "Celebrity",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🔑",
+            "sound": "KEY"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "AH"
+          },
+          {
+            "type": "struck",
+            "content": "OLD",
+            "sound": "NEW"
+          },
+          {
+            "type": "text",
+            "content": "Coral ___ where fish live",
+            "sound": "REEFS"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the actor who played Neo in The Matrix and John Wick."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Panama",
+        "category": "Country",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Frying ___",
+            "sound": "PAN"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "Pa's partner",
+            "sound": "MA"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Central American country famous for its canal."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Legolas",
+        "category": "Character",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🦵",
+            "sound": "LEG"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "text",
+            "content": "Young girl, in Scotland",
+            "sound": "LASS"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the elf archer from The Lord of the Rings."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Marco Polo",
+        "category": "Historical Figure",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A check ___ on a test",
+            "sound": "MARK"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "text",
+            "content": "Fishing ___",
+            "sound": "POLE"
+          },
+          {
+            "type": "big",
+            "content": "O",
+            "sound": "OH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Venetian explorer who traveled to China (and a pool game)."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Olaf",
+        "category": "Character",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "text",
+            "content": "Do, re, mi, fa, so, ___",
+            "sound": "LA"
+          },
+          {
+            "type": "big",
+            "content": "F",
+            "sound": "F"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the talking snowman from Frozen."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Satellite",
+        "category": "Space",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Took a seat",
+            "sound": "SAT"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "struck",
+            "content": "DARK",
+            "sound": "LIGHT"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's an object that orbits a planet, like the Moon or a GPS craft."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Oregano",
+        "category": "Food",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Metal-rich rock that's mined",
+            "sound": "ORE"
+          },
+          {
+            "type": "emoji",
+            "content": "🥚",
+            "sound": "EGG"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "struck",
+            "content": "YES",
+            "sound": "NO"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the herb sprinkled on pizza."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Zucchini",
+        "category": "Food",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Place to see lions and tigers",
+            "sound": "ZOO"
+          },
+          {
+            "type": "emoji",
+            "content": "🔑",
+            "sound": "KEY"
+          },
+          {
+            "type": "text",
+            "content": "Joint that bends your leg",
+            "sound": "KNEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a long green summer squash."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Socrates",
+        "category": "Historical Figure",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🧦",
+            "sound": "SOCK"
+          },
+          {
+            "type": "emoji",
+            "content": "🐀",
+            "sound": "RAT"
+          },
+          {
+            "type": "text",
+            "content": "Do it with ___; no sweat",
+            "sound": "EASE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the ancient Greek philosopher who taught Plato."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Ariana Grande",
+        "category": "Celebrity",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Hot ___ balloon",
+            "sound": "AIR"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "EE"
+          },
+          {
+            "type": "text",
+            "content": "Frozen princess who isn't Elsa",
+            "sound": "ANNA"
+          },
+          {
+            "type": "text",
+            "content": "Grandma, informally",
+            "sound": "GRAN"
+          },
+          {
+            "type": "struck",
+            "content": "NIGHT",
+            "sound": "DAY"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Reveal clue 5 sound",
+            "ci": 4
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the pop singer of 'thank u, next' who played Glinda in Wicked."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Tornado",
+        "category": "Weather",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Ripped apart",
+            "sound": "TORE"
+          },
+          {
+            "type": "struck",
+            "content": "YEA",
+            "sound": "NAY"
+          },
+          {
+            "type": "text",
+            "content": "Pizza ___ you knead",
+            "sound": "DOUGH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a violent, spinning funnel of wind."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Arkansas",
+        "category": "U.S. State",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "big",
+            "content": "R",
+            "sound": "R"
+          },
+          {
+            "type": "emoji",
+            "content": "🥫",
+            "sound": "CAN"
+          },
+          {
+            "type": "emoji",
+            "content": "🪚",
+            "sound": "SAW"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the U.S. state whose capital is Little Rock."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Harriet Tubman",
+        "category": "Historical Figure",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Covered in fur",
+            "sound": "HAIRY"
+          },
+          {
+            "type": "text",
+            "content": "Stephen King's killer-clown movie",
+            "sound": "IT"
+          },
+          {
+            "type": "text",
+            "content": "Rub-a-dub-dub, three men in a ___",
+            "sound": "TUB"
+          },
+          {
+            "type": "emoji",
+            "content": "👨",
+            "sound": "MAN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the woman who led enslaved people to freedom on the Underground Railroad."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Hercules",
+        "category": "Character",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
+          },
+          {
+            "type": "big",
+            "content": "Q",
+            "sound": "Q"
+          },
+          {
+            "type": "text",
+            "content": "Sign a ___ to rent an apartment",
+            "sound": "LEASE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the super-strong Greek hero, son of Zeus."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Spatula",
+        "category": "Object",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A petty quarrel",
+            "sound": "SPAT"
+          },
+          {
+            "type": "struck",
+            "content": "ME",
+            "sound": "YOU"
+          },
+          {
+            "type": "text",
+            "content": "Los Angeles, briefly",
+            "sound": "LA"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the flat kitchen tool for flipping pancakes."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Hippopotamus",
+        "category": "Animal",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Joint where your leg meets your body",
+            "sound": "HIP"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "text",
+            "content": "Cooking ___ for soup",
+            "sound": "POT"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "Mess up, like hair",
+            "sound": "MUSS"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Reveal clue 5 sound",
+            "ci": 4
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the huge African river animal whose name means 'river horse.'"
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ],
+        "alternates": [
+          "Hippo"
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Spotify",
+        "category": "App",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Small mark or stain",
+            "sound": "SPOT"
+          },
+          {
+            "type": "text",
+            "content": "\"What ___ it rains?\"",
+            "sound": "IF"
+          },
+          {
+            "type": "emoji",
+            "content": "👁️",
+            "sound": "EYE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the green music-streaming app."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Kaleidoscope",
+        "category": "Toy",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Crash into each other",
+            "sound": "COLLIDE"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "text",
+            "content": "Rifle ___ for aiming",
+            "sound": "SCOPE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a tube you look through to see shifting, colorful patterns."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Celine Dion",
+        "category": "Celebrity",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Have your ___",
+            "sound": "SAY"
+          },
+          {
+            "type": "text",
+            "content": "Not fat; thin and fit",
+            "sound": "LEAN"
+          },
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "DEE"
+          },
+          {
+            "type": "struck",
+            "content": "OFF",
+            "sound": "ON"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Canadian singer of the Titanic song 'My Heart Will Go On.'"
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Manatee",
+        "category": "Animal",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "👨",
+            "sound": "MAN"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "emoji",
+            "content": "🍵",
+            "sound": "TEA"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a slow, gentle 'sea cow' found in Florida waters."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Cilantro",
+        "category": "Food",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Window ___",
+            "sound": "SILL"
+          },
+          {
+            "type": "emoji",
+            "content": "🐜",
+            "sound": "ANT"
+          },
+          {
+            "type": "emoji",
+            "content": "🚣",
+            "sound": "ROW"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the leafy herb that some people say tastes like soap."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Cinco de Mayo",
+        "category": "Holiday",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Kitchen ___ for dirty dishes",
+            "sound": "SINK"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "struck",
+            "content": "NIGHT",
+            "sound": "DAY"
+          },
+          {
+            "type": "text",
+            "content": "\"It's ___ turn!\"",
+            "sound": "MY"
+          },
+          {
+            "type": "big",
+            "content": "O",
+            "sound": "OH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Reveal clue 5 sound",
+            "ci": 4
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the May 5 holiday celebrating Mexican heritage."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Piano",
+        "category": "Instrument",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🫛",
+            "sound": "PEA"
+          },
+          {
+            "type": "text",
+            "content": "\"I ate ___ orange\"",
+            "sound": "AN"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a big keyboard instrument with black and white keys."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Badminton",
+        "category": "Sport",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "struck",
+            "content": "GOOD",
+            "sound": "BAD"
+          },
+          {
+            "type": "text",
+            "content": "Fresh-breath candy flavor",
+            "sound": "MINT"
+          },
+          {
+            "type": "struck",
+            "content": "OFF",
+            "sound": "ON"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a racket sport played with a shuttlecock."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Galileo",
+        "category": "Historical Figure",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Guys and ___s",
+            "sound": "GAL"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "Now I ___ me down to sleep",
+            "sound": "LAY"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Italian astronomer who spotted Jupiter's moons through a telescope."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Toronto",
+        "category": "City",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Band's trip from city to city",
+            "sound": "TOUR"
+          },
+          {
+            "type": "struck",
+            "content": "OFF",
+            "sound": "ON"
+          },
+          {
+            "type": "text",
+            "content": "Stub your ___",
+            "sound": "TOE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's Canada's biggest city."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Pokémon",
+        "category": "Game",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Prod with a finger",
+            "sound": "POKE"
+          },
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          },
+          {
+            "type": "text",
+            "content": "Pac-___, the dot-eating video game",
+            "sound": "MAN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the creature-collecting game: gotta catch 'em all."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ],
+        "alternates": [
+          "Pokemon"
+        ]
+      },
+      "hard": {
+        "answer": "Dua Lipa",
+        "category": "Celebrity",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Owed, payable",
+            "sound": "DUE"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "Look before you ___",
+            "sound": "LEAP"
+          },
+          {
+            "type": "text",
+            "content": "Ma and ___",
+            "sound": "PA"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the British pop star behind 'Levitating.'"
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Carousel",
+        "category": "Ride",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Tender loving ___",
+            "sound": "CARE"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "struck",
+            "content": "BUY",
+            "sound": "SELL"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a merry-go-round with painted horses."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Kathmandu",
+        "category": "City",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐱",
+            "sound": "CAT"
+          },
+          {
+            "type": "emoji",
+            "content": "👨",
+            "sound": "MAN"
+          },
+          {
+            "type": "text",
+            "content": "To-___ list",
+            "sound": "DO"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the capital of Nepal, near Mount Everest."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Ukulele",
+        "category": "Instrument",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "struck",
+            "content": "ME",
+            "sound": "YOU"
+          },
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          },
+          {
+            "type": "text",
+            "content": "Hens ___ eggs",
+            "sound": "LAY"
+          },
+          {
+            "type": "text",
+            "content": "Civil War general Robert E. ___",
+            "sound": "LEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a small, four-string Hawaiian guitar."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Buffalo",
+        "category": "Animal",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Gym ___, a fitness fan",
+            "sound": "BUFF"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "struck",
+            "content": "HIGH",
+            "sound": "LOW"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a huge, shaggy animal that roams the plains."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Anaconda",
+        "category": "Animal",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Elsa's sister in Frozen",
+            "sound": "ANNA"
+          },
+          {
+            "type": "struck",
+            "content": "PRO",
+            "sound": "CON"
+          },
+          {
+            "type": "text",
+            "content": "Russian word for yes",
+            "sound": "DA"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a giant South American snake that squeezes its prey."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Macchiato",
+        "category": "Food",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Make fun of",
+            "sound": "MOCK"
+          },
+          {
+            "type": "emoji",
+            "content": "🔑",
+            "sound": "KEY"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "AH"
+          },
+          {
+            "type": "text",
+            "content": "Little piggy on your foot",
+            "sound": "TOE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's an espresso 'marked' with a dash of foamed milk."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Scorpion",
+        "category": "Animal",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Points in a game",
+            "sound": "SCORE"
+          },
+          {
+            "type": "emoji",
+            "content": "🫛",
+            "sound": "PEA"
+          },
+          {
+            "type": "struck",
+            "content": "OFF",
+            "sound": "ON"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a desert creature with pincers and a stinging tail."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Buccaneer",
+        "category": "Seafarer",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Pass the ___, shift the blame",
+            "sound": "BUCK"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "Close by, not far",
+            "sound": "NEAR"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's another word for a pirate."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Himalayas",
+        "category": "Place",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "struck",
+            "content": "HER",
+            "sound": "HIM"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "Hens ___ eggs, every morning",
+            "sound": "LAY"
+          },
+          {
+            "type": "struck",
+            "content": "THEM",
+            "sound": "US"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the mountain range home to Mount Everest."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Poseidon",
+        "category": "Character",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Strike a ___ for the camera",
+            "sound": "POSE"
+          },
+          {
+            "type": "emoji",
+            "content": "👁️",
+            "sound": "EYE"
+          },
+          {
+            "type": "text",
+            "content": "Finished, all ___",
+            "sound": "DONE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Greek god of the sea, who carries a trident."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Artichoke",
+        "category": "Food",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🎨",
+            "sound": "ART"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "EE"
+          },
+          {
+            "type": "text",
+            "content": "Gag on your food",
+            "sound": "CHOKE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a green vegetable whose leaves you peel and dip."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Karaoke",
+        "category": "Activity",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Take ___ of yourself",
+            "sound": "CARE"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "EE"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "emoji",
+            "content": "🔑",
+            "sound": "KEY"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's singing along to music with the lyrics on a screen."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Tokyo",
+        "category": "City",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Tic-tac-___",
+            "sound": "TOE"
+          },
+          {
+            "type": "emoji",
+            "content": "🔑",
+            "sound": "KEY"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the capital of Japan."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Kangaroo",
+        "category": "Animal",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🥫",
+            "sound": "CAN"
+          },
+          {
+            "type": "big",
+            "content": "G",
+            "sound": "G"
+          },
+          {
+            "type": "text",
+            "content": "Tigger's little friend in Winnie the Pooh",
+            "sound": "ROO"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the hopping Australian animal with a pouch."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Cotton Candy",
+        "category": "Food",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Small camping bed",
+            "sound": "COT"
+          },
+          {
+            "type": "text",
+            "content": "2,000 pounds",
+            "sound": "TON"
+          },
+          {
+            "type": "emoji",
+            "content": "🥫",
+            "sound": "CAN"
+          },
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "DEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the fluffy spun-sugar treat sold at fairs."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
     }
   ],
-  "nextIndex": 1,
-  "repeating": true
+  "nextIndex": 21,
+  "repeating": false
 }
