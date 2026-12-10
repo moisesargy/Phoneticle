@@ -53,7 +53,7 @@ const EMOJI_WORDS = {
   '🏀': ['BASKETBALL'], '🏈': ['FOOTBALL'], '👦': ['BOY'],
   '🎀': ['BOW', 'RIBBON'], '♌': ['LEO'], '🔟': ['TEN'], '👔': ['TIE'], '⛪': ['CHURCH'],
   '💊': ['PILL'], '🧢': ['CAP'], '🤧': ['ACHOO', 'SNEEZE'], '2️⃣': ['TWO', 'TOO', 'TO'],
-  '🥱': ['YAWN'], '👼': ['ANGEL'], '🧎': ['KNEEL'], '😈': ['DEVIL'], '👨': ['MAN'], '🧦': ['SOCK', 'SOCKS'], '🪚': ['SAW'], '🥚': ['EGG'], '🐑': ['LAMB', 'SHEEP'], '🐀': ['RAT'], '🦢': ['SWAN'], '🦩': ['FLAMINGO'], '🐊': ['CROCODILE', 'ALLIGATOR']
+  '🥱': ['YAWN'], '👼': ['ANGEL'], '🧎': ['KNEEL'], '😈': ['DEVIL'], '👨': ['MAN'], '🛁': ['TUB', 'BATH'], '🧦': ['SOCK', 'SOCKS'], '🪚': ['SAW'], '🥚': ['EGG'], '🐑': ['LAMB', 'SHEEP'], '🐀': ['RAT'], '🦢': ['SWAN'], '🦩': ['FLAMINGO'], '🐊': ['CROCODILE', 'ALLIGATOR']
 };
 
 // Emoji whose obvious reading is NOT one word; never use these as clues.

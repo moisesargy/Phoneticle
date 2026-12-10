@@ -2028,9 +2028,9 @@
             "sound": "JACK"
           },
           {
-            "type": "text",
-            "content": "Father and ___",
-            "sound": "SON"
+            "type": "emoji",
+            "content": "☀️",
+            "sound": "SUN"
           }
         ],
         "hints": [
@@ -2466,9 +2466,9 @@
             "sound": "PAR"
           },
           {
-            "type": "text",
-            "content": "A really big amount: a ___ of bricks",
-            "sound": "TON"
+            "type": "emoji",
+            "content": "🔟",
+            "sound": "TEN"
           }
         ],
         "hints": [
@@ -3802,14 +3802,14 @@
             "sound": "IT"
           },
           {
-            "type": "text",
-            "content": "Rub-a-dub-dub, three men in a ___",
+            "type": "emoji",
+            "content": "🛁",
             "sound": "TUB"
           },
           {
-            "type": "emoji",
-            "content": "👨",
-            "sound": "MAN"
+            "type": "text",
+            "content": "Ladies and gentle___",
+            "sound": "MEN"
           }
         ],
         "hints": [
@@ -5277,13 +5277,13 @@
         "clues": [
           {
             "type": "text",
-            "content": "Small camping bed",
-            "sound": "COT"
+            "content": "Snagged, like a fish on a hook",
+            "sound": "CAUGHT"
           },
           {
-            "type": "text",
-            "content": "2,000 pounds",
-            "sound": "TON"
+            "type": "emoji",
+            "content": "🔟",
+            "sound": "TEN"
           },
           {
             "type": "emoji",

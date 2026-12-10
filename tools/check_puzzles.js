@@ -91,6 +91,18 @@ function check(entry, all) {
       else if (!EMOJI_WORDS[content].map(norm).includes(norm(c.sound))) warnings.push(n + ': ' + content + ' reads as ' + EMOJI_WORDS[content].join('/') + ', not ' + c.sound);
     }
   });
+  // TILES (6): two or more whole words that literally spell an answer word
+  // (TIMBER + LAKE = Timberlake, COT + TON = Cotton) just restate it.
+  // Short glue tiles (IN, A) don't count: JUST + IN is fine.
+  for (let i = 0; i < p.clues.length; i++) {
+    let joined = '';
+    for (let j = i; j < p.clues.length; j++) {
+      const w = norm(p.clues[j].sound);
+      if (w.length < 3 || !lookup(w.toLowerCase())) break;
+      joined += w;
+      if (j > i && joined.length >= 6 && answerWords.includes(joined)) errors.push('clues ' + (i + 1) + '-' + (j + 1) + ' literally spell the answer word ' + joined);
+    }
+  }
   // ANSWER (18)
   if (!p.category || VAGUE_CATEGORIES.includes(String(p.category).toLowerCase())) errors.push('category "' + p.category + '" is too vague');
   // TILES (7)

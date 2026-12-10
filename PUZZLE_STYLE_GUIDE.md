@@ -169,6 +169,17 @@ Check new puzzles against this list.
   *show* it. No emoji with letters on it, and no text clue containing its
   own sound word. Now a checker error. Fixed with ~FRONT~ -> BACK and
   "Costs nothing at all" -> FREE.
+- **Daily recheck (Dec 2026).** Re-running the Dec 9 Daily changes
+  through the owner's "does it get the player there" test: about half of
+  the clue swaps (🌳 OAK, 😡 MAD, 🏀 DUNK, ~HEALTHY~ SICK and similar)
+  were judgment calls where the original also worked, and several
+  replacements (Doghouse, Beehive, Rainbow, Sherlock Holmes) were only
+  failing the old letter-name rule. Those days have already been played,
+  so they stay as they are; the lesson is the one above. It also found a
+  real gap: two real words that literally spell an answer word (TIMBER +
+  LAKE, JACK + SON, PAR + TON, TUB + MAN, COT + TON) restate the answer
+  just like Hot Air Balloon. Now a checker error; short glue tiles (JUST
+  + IN) are still fine.
 - **Over-correction (Dec 2026).** That pass applied the rules too
   mechanically and replaced or rewrote Classic puzzles that worked
   (Mozart, Whiteboard, Beethoven, Chameleon, Volcano, United States,
