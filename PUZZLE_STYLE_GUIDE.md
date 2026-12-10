@@ -310,6 +310,16 @@ faster than the rotation consumes it (1 day/day = 7/week; 10/week
 added), so the "which day repeats when" cycle described in
 `activate-daily-puzzle.js` never actually has to wrap.
 
+**These steps and AGENTS.md override any older routine prompt.** In
+particular: do the per-clue player read-through from AGENTS.md ("Making
+a new puzzle") for all 30 puzzles; no emoji with letters printed on it
+(🔙, 🆓) and no text clue that contains its own sound word; run
+`node tools/check_puzzles.js` (0 errors) as well as the batch
+validator; and move `nextIndex` onto the new days (step 8). Check that
+the final `git push` really succeeded before reporting success. The
+current full instructions for the routine are in
+`tools/weekly_topup_prompt.md`.
+
 Process for that run (or for any manual batch-authoring session):
 
 1. Read this whole file first.
