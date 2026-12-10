@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T18:33:44.790Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T20:24:22.373Z",
   "easy": {
-    "answer": "Butterfly",
-    "category": "Animal",
+    "answer": "Pentagon",
+    "category": "Shape",
     "difficulty": "easy",
     "clues": [
       {
+        "type": "emoji",
+        "content": "🖊️",
+        "sound": "PEN"
+      },
+      {
         "type": "text",
-        "content": "Your rear end, informally",
-        "sound": "BUTT"
+        "content": "Playground chasing game",
+        "sound": "TAG"
       },
       {
         "type": "struck",
-        "content": "HIM",
-        "sound": "HER"
-      },
-      {
-        "type": "emoji",
-        "content": "🪰",
-        "sound": "FLY"
+        "content": "OFF",
+        "sound": "ON"
       }
     ],
     "hints": [
@@ -38,7 +38,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's a colorful insect that starts life as a caterpillar."
+        "text": "It's a shape with five sides."
       },
       {
         "label": "Reveal all sounds",
@@ -47,29 +47,24 @@
     ]
   },
   "medium": {
-    "answer": "Oklahoma",
-    "category": "Place",
+    "answer": "Morocco",
+    "category": "Country",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "text",
-        "content": "Tree that grows from an acorn",
-        "sound": "OAK"
-      },
-      {
-        "type": "text",
-        "content": "City of Angels, for short",
-        "sound": "LA"
-      },
-      {
         "type": "struck",
-        "content": "AWAY",
-        "sound": "HOME"
+        "content": "LESS",
+        "sound": "MORE"
       },
       {
-        "type": "big",
-        "content": "A",
-        "sound": "A"
+        "type": "text",
+        "content": "Dwayne \"The ___\" Johnson",
+        "sound": "ROCK"
+      },
+      {
+        "type": "emoji",
+        "content": "⭕",
+        "sound": "OH"
       }
     ],
     "hints": [
@@ -86,13 +81,9 @@
         "ci": 2
       },
       {
-        "label": "Reveal clue 4 sound",
-        "ci": 3
-      },
-      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the U.S. state with Tulsa and Oklahoma City, known for the musical named after it."
+        "text": "It's the North African country with Marrakech and Casablanca."
       },
       {
         "label": "Reveal all sounds",
@@ -101,29 +92,29 @@
     ]
   },
   "hard": {
-    "answer": "Winston Churchill",
-    "category": "Historical Figure",
+    "answer": "Keanu Reeves",
+    "category": "Celebrity",
     "difficulty": "hard",
     "clues": [
       {
-        "type": "struck",
-        "content": "LOSE",
-        "sound": "WIN"
-      },
-      {
-        "type": "text",
-        "content": "Knock out, daze",
-        "sound": "STUN"
-      },
-      {
         "type": "emoji",
-        "content": "⛪",
-        "sound": "CHURCH"
+        "content": "🔑",
+        "sound": "KEY"
+      },
+      {
+        "type": "big",
+        "content": "A",
+        "sound": "AH"
+      },
+      {
+        "type": "struck",
+        "content": "OLD",
+        "sound": "NEW"
       },
       {
         "type": "text",
-        "content": "Jack and Jill went up the ___",
-        "sound": "HILL"
+        "content": "Coral ___ where fish live",
+        "sound": "REEFS"
       }
     ],
     "hints": [
@@ -146,7 +137,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's Britain's prime minister during World War II."
+        "text": "It's the actor who played Neo in The Matrix and John Wick."
       },
       {
         "label": "Reveal all sounds",
