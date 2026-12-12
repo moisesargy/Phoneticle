@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T21:32:07.008Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T20:15:25.726Z",
   "easy": {
-    "answer": "Panama",
-    "category": "Country",
+    "answer": "Olaf",
+    "category": "Character",
     "difficulty": "easy",
     "clues": [
       {
+        "type": "emoji",
+        "content": "⭕",
+        "sound": "OH"
+      },
+      {
         "type": "text",
-        "content": "Frying ___",
-        "sound": "PAN"
+        "content": "Do, re, mi, fa, so, ___",
+        "sound": "LA"
       },
       {
         "type": "big",
-        "content": "A",
-        "sound": "A"
-      },
-      {
-        "type": "text",
-        "content": "Pa's partner",
-        "sound": "MA"
+        "content": "F",
+        "sound": "F"
       }
     ],
     "hints": [
@@ -38,7 +38,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the Central American country famous for its canal."
+        "text": "It's the talking snowman from Frozen."
       },
       {
         "label": "Reveal all sounds",
@@ -47,24 +47,24 @@
     ]
   },
   "medium": {
-    "answer": "Legolas",
-    "category": "Character",
+    "answer": "Satellite",
+    "category": "Space",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "emoji",
-        "content": "🦵",
-        "sound": "LEG"
-      },
-      {
-        "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
-      },
-      {
         "type": "text",
-        "content": "Young girl, in Scotland",
-        "sound": "LASS"
+        "content": "Took a seat",
+        "sound": "SAT"
+      },
+      {
+        "type": "big",
+        "content": "A",
+        "sound": "A"
+      },
+      {
+        "type": "struck",
+        "content": "DARK",
+        "sound": "LIGHT"
       }
     ],
     "hints": [
@@ -83,7 +83,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the elf archer from The Lord of the Rings."
+        "text": "It's an object that orbits a planet, like the Moon or a GPS craft."
       },
       {
         "label": "Reveal all sounds",
@@ -92,29 +92,29 @@
     ]
   },
   "hard": {
-    "answer": "Marco Polo",
-    "category": "Historical Figure",
+    "answer": "Oregano",
+    "category": "Food",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "A check ___ on a test",
-        "sound": "MARK"
+        "content": "Metal-rich rock that's mined",
+        "sound": "ORE"
       },
       {
         "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
-      },
-      {
-        "type": "text",
-        "content": "Fishing ___",
-        "sound": "POLE"
+        "content": "🥚",
+        "sound": "EGG"
       },
       {
         "type": "big",
-        "content": "O",
-        "sound": "OH"
+        "content": "A",
+        "sound": "A"
+      },
+      {
+        "type": "struck",
+        "content": "YES",
+        "sound": "NO"
       }
     ],
     "hints": [
@@ -137,7 +137,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the Venetian explorer who traveled to China (and a pool game)."
+        "text": "It's the herb sprinkled on pizza."
       },
       {
         "label": "Reveal all sounds",
