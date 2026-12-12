@@ -5324,6 +5324,1475 @@
           }
         ]
       }
+    },
+    {
+      "easy": {
+        "answer": "Beehive",
+        "category": "Animal",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐝",
+            "sound": "BEE"
+          },
+          {
+            "type": "struck",
+            "content": "LOW",
+            "sound": "HIGH"
+          },
+          {
+            "type": "big",
+            "content": "V",
+            "sound": "V"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a bee colony's papery nest, usually hanging from a tree."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Hermes",
+        "category": "Mythology",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "'Give it to ___, not him' (a woman)",
+            "sound": "HER"
+          },
+          {
+            "type": "struck",
+            "content": "YOU",
+            "sound": "ME"
+          },
+          {
+            "type": "big",
+            "content": "Z",
+            "sound": "Z"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Greek messenger god, known for his winged sandals."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Humpty Dumpty",
+        "category": "Nursery Rhyme",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A camel's back bump",
+            "sound": "HUMP"
+          },
+          {
+            "type": "big",
+            "content": "T",
+            "sound": "T"
+          },
+          {
+            "type": "text",
+            "content": "Throw out, like old junk",
+            "sound": "DUMP"
+          },
+          {
+            "type": "emoji",
+            "content": "🍵",
+            "sound": "TEA"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the nursery rhyme egg who sat on a wall and had a great fall."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Doghouse",
+        "category": "Animal",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐶",
+            "sound": "DOG"
+          },
+          {
+            "type": "text",
+            "content": "'___ are you?' (a greeting)",
+            "sound": "HOW"
+          },
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the small outdoor shelter where a pet dog sleeps."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Loki",
+        "category": "Mythology",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "big",
+            "content": "L",
+            "sound": "L"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "emoji",
+            "content": "🔑",
+            "sound": "KEY"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Norse god of mischief and trickery."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Tony Stark",
+        "category": "Superhero",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "The digit at the end of your foot",
+            "sound": "TOE"
+          },
+          {
+            "type": "text",
+            "content": "The joint between your thigh and shin",
+            "sound": "KNEE"
+          },
+          {
+            "type": "emoji",
+            "content": "⭐",
+            "sound": "STAR"
+          },
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's Iron Man's real name, the genius billionaire inventor."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Rattlesnake",
+        "category": "Animal",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐀",
+            "sound": "RAT"
+          },
+          {
+            "type": "text",
+            "content": "Spill a secret",
+            "sound": "TELL"
+          },
+          {
+            "type": "emoji",
+            "content": "🐍",
+            "sound": "SNAKE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a venomous snake that shakes its tail as a warning."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Odin",
+        "category": "Mythology",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          },
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "D"
+          },
+          {
+            "type": "struck",
+            "content": "OUT",
+            "sound": "IN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the chief Norse god and ruler of Asgard."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Luke Skywalker",
+        "category": "Movie Character",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Famous baseball player Gehrig, by his first name",
+            "sound": "LOU"
+          },
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          },
+          {
+            "type": "text",
+            "content": "What's blue above you during the day",
+            "sound": "SKY"
+          },
+          {
+            "type": "text",
+            "content": "To move forward on your own two feet",
+            "sound": "WALK"
+          },
+          {
+            "type": "text",
+            "content": "To make a small mistake",
+            "sound": "ERR"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Reveal clue 5 sound",
+            "ci": 4
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Jedi hero of the original Star Wars trilogy."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Rainbow",
+        "category": "Nature",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A beam of sunlight",
+            "sound": "RAY"
+          },
+          {
+            "type": "big",
+            "content": "N",
+            "sound": "N"
+          },
+          {
+            "type": "emoji",
+            "content": "🎀",
+            "sound": "BOW"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the arc of colors that appears in the sky after rain."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Tuxedo",
+        "category": "Clothing",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To push loose fabric neatly into place",
+            "sound": "TUCK"
+          },
+          {
+            "type": "text",
+            "content": "What you plant to grow a flower",
+            "sound": "SEED"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the formal black-and-white suit worn to fancy events."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Harry Potter",
+        "category": "Book Character",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "struck",
+            "content": "BALD",
+            "sound": "HAIRY"
+          },
+          {
+            "type": "text",
+            "content": "A container for cooking soup on the stove",
+            "sound": "POT"
+          },
+          {
+            "type": "big",
+            "content": "T",
+            "sound": "T"
+          },
+          {
+            "type": "text",
+            "content": "A pole used to paddle a canoe",
+            "sound": "OAR"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the young wizard who attends Hogwarts School."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Candlestick",
+        "category": "Object",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🥫",
+            "sound": "CAN"
+          },
+          {
+            "type": "struck",
+            "content": "SHARP",
+            "sound": "DULL"
+          },
+          {
+            "type": "text",
+            "content": "To poke something with a sharp point",
+            "sound": "STICK"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the holder that keeps a candle standing upright."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Jim Carrey",
+        "category": "Actor",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A place with weights, used for working out",
+            "sound": "GYM"
+          },
+          {
+            "type": "text",
+            "content": "To worry about or look after someone",
+            "sound": "CARE"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the comedic actor known for The Mask and Ace Ventura."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Triceratops",
+        "category": "Dinosaur",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To attempt something",
+            "sound": "TRY"
+          },
+          {
+            "type": "text",
+            "content": "A polite way to address a man",
+            "sound": "SIR"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "The very best; number one",
+            "sound": "TOPS"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the three-horned dinosaur with a large bony frill."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Scarecrow",
+        "category": "Character",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To give someone a sudden fright",
+            "sound": "SCARE"
+          },
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          },
+          {
+            "type": "emoji",
+            "content": "🚣",
+            "sound": "ROW"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the straw-stuffed figure farmers use to frighten birds away."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Perseus",
+        "category": "Mythology",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A bag a woman carries her things in",
+            "sound": "PURSE"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "struck",
+            "content": "THEM",
+            "sound": "US"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Greek hero who beheaded the snake-haired Medusa."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Percy Jackson",
+        "category": "Book Character",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A bag a woman carries her things in",
+            "sound": "PURSE"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "text",
+            "content": "A tool used to lift up a car",
+            "sound": "JACK"
+          },
+          {
+            "type": "emoji",
+            "content": "☀️",
+            "sound": "SUN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the demigod son of Poseidon in Rick Riordan's book series."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Hades",
+        "category": "Mythology",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Dried grass fed to farm animals",
+            "sound": "HAY"
+          },
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "D"
+          },
+          {
+            "type": "text",
+            "content": "Comfort; freedom from difficulty",
+            "sound": "EASE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Greek god who rules the underworld."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Bruce Wayne",
+        "category": "Character",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To steep coffee grounds in hot water",
+            "sound": "BREW"
+          },
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          },
+          {
+            "type": "text",
+            "content": "To gradually decrease, like the moon's phases",
+            "sound": "WANE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's Batman's real name, the billionaire owner of Wayne Enterprises."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Bugs Bunny",
+        "category": "Cartoon Character",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐛",
+            "sound": "BUG"
+          },
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          },
+          {
+            "type": "text",
+            "content": "A soft bread roll, often used for burgers",
+            "sound": "BUN"
+          },
+          {
+            "type": "text",
+            "content": "Bends when you walk; between shin and thigh",
+            "sound": "KNEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the wisecracking cartoon rabbit who loves carrots."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Apollo",
+        "category": "Mythology",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "A common male name, as in Beatle McCartney",
+            "sound": "PAUL"
+          },
+          {
+            "type": "emoji",
+            "content": "⭕",
+            "sound": "OH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the Greek god of the sun, music, and archery."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Nightingale",
+        "category": "Animal",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "struck",
+            "content": "DAY",
+            "sound": "NIGHT"
+          },
+          {
+            "type": "struck",
+            "content": "OUT",
+            "sound": "IN"
+          },
+          {
+            "type": "text",
+            "content": "A strong, powerful windstorm",
+            "sound": "GALE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a small brown bird famous for its beautiful nighttime song."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Peter Pan",
+        "category": "Fairy Tale Character",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🫛",
+            "sound": "PEA"
+          },
+          {
+            "type": "text",
+            "content": "Ripped apart",
+            "sound": "TORE"
+          },
+          {
+            "type": "big",
+            "content": "P",
+            "sound": "P"
+          },
+          {
+            "type": "text",
+            "content": "'___ apple a day...'",
+            "sound": "AN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the boy who never grows up and can fly to Neverland."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Pandora",
+        "category": "Mythology",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Cooking vessel used on a stove",
+            "sound": "PAN"
+          },
+          {
+            "type": "emoji",
+            "content": "🚪",
+            "sound": "DOOR"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the first woman in Greek myth, famous for opening a forbidden box."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Bugatti",
+        "category": "Vehicle",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐛",
+            "sound": "BUG"
+          },
+          {
+            "type": "text",
+            "content": "Past tense of 'get'",
+            "sound": "GOT"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the luxury car brand famous for its high-speed models."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Dracula",
+        "category": "Monster",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "D"
+          },
+          {
+            "type": "text",
+            "content": "A shelf or frame used for storing things",
+            "sound": "RACK"
+          },
+          {
+            "type": "text",
+            "content": "'I love ___' (said to someone special)",
+            "sound": "YOU"
+          },
+          {
+            "type": "text",
+            "content": "Rules enforced by police and the courts",
+            "sound": "LAW"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the classic vampire count from Bram Stoker's novel."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Coward",
+        "category": "Personality Trait",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐄",
+            "sound": "COW"
+          },
+          {
+            "type": "text",
+            "content": "'How ___ you today?'",
+            "sound": "ARE"
+          },
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "D"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's someone who lacks courage and runs from danger."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Caravan",
+        "category": "Vehicle",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To feel concern for someone",
+            "sound": "CARE"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "A large vehicle for hauling people or cargo",
+            "sound": "VAN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's a group of vehicles traveling together, or a towed trailer home."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Bruce Banner",
+        "category": "Superhero",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To make coffee or tea",
+            "sound": "BREW"
+          },
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          },
+          {
+            "type": "text",
+            "content": "To officially forbid something",
+            "sound": "BAN"
+          },
+          {
+            "type": "text",
+            "content": "'This ___ that' (a word showing a choice)",
+            "sound": "OR"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It's the scientist who transforms into the Incredible Hulk."
+          },
+          {
+            "label": "Reveal all sounds",
+            "ci": -2
+          }
+        ]
+      }
     }
   ],
   "nextIndex": 23,
