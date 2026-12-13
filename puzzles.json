@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T20:15:25.726Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T19:36:20.187Z",
   "easy": {
-    "answer": "Olaf",
-    "category": "Character",
+    "answer": "Zucchini",
+    "category": "Food",
     "difficulty": "easy",
     "clues": [
       {
+        "type": "text",
+        "content": "Place to see lions and tigers",
+        "sound": "ZOO"
+      },
+      {
         "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
+        "content": "🔑",
+        "sound": "KEY"
       },
       {
         "type": "text",
-        "content": "Do, re, mi, fa, so, ___",
-        "sound": "LA"
-      },
-      {
-        "type": "big",
-        "content": "F",
-        "sound": "F"
+        "content": "Joint that bends your leg",
+        "sound": "KNEE"
       }
     ],
     "hints": [
@@ -38,7 +38,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the talking snowman from Frozen."
+        "text": "It's a long green summer squash."
       },
       {
         "label": "Reveal all sounds",
@@ -47,24 +47,24 @@
     ]
   },
   "medium": {
-    "answer": "Satellite",
-    "category": "Space",
+    "answer": "Socrates",
+    "category": "Historical Figure",
     "difficulty": "medium",
     "clues": [
       {
+        "type": "emoji",
+        "content": "🧦",
+        "sound": "SOCK"
+      },
+      {
+        "type": "emoji",
+        "content": "🐀",
+        "sound": "RAT"
+      },
+      {
         "type": "text",
-        "content": "Took a seat",
-        "sound": "SAT"
-      },
-      {
-        "type": "big",
-        "content": "A",
-        "sound": "A"
-      },
-      {
-        "type": "struck",
-        "content": "DARK",
-        "sound": "LIGHT"
+        "content": "Do it with ___; no sweat",
+        "sound": "EASE"
       }
     ],
     "hints": [
@@ -83,7 +83,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's an object that orbits a planet, like the Moon or a GPS craft."
+        "text": "It's the ancient Greek philosopher who taught Plato."
       },
       {
         "label": "Reveal all sounds",
@@ -92,29 +92,34 @@
     ]
   },
   "hard": {
-    "answer": "Oregano",
-    "category": "Food",
+    "answer": "Ariana Grande",
+    "category": "Celebrity",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "Metal-rich rock that's mined",
-        "sound": "ORE"
-      },
-      {
-        "type": "emoji",
-        "content": "🥚",
-        "sound": "EGG"
+        "content": "Hot ___ balloon",
+        "sound": "AIR"
       },
       {
         "type": "big",
-        "content": "A",
-        "sound": "A"
+        "content": "E",
+        "sound": "EE"
+      },
+      {
+        "type": "text",
+        "content": "Frozen princess who isn't Elsa",
+        "sound": "ANNA"
+      },
+      {
+        "type": "text",
+        "content": "Grandma, informally",
+        "sound": "GRAN"
       },
       {
         "type": "struck",
-        "content": "YES",
-        "sound": "NO"
+        "content": "NIGHT",
+        "sound": "DAY"
       }
     ],
     "hints": [
@@ -135,9 +140,13 @@
         "ci": 3
       },
       {
+        "label": "Reveal clue 5 sound",
+        "ci": 4
+      },
+      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the herb sprinkled on pizza."
+        "text": "It's the pop singer of 'thank u, next' who played Glinda in Wicked."
       },
       {
         "label": "Reveal all sounds",
