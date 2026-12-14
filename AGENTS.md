@@ -33,25 +33,41 @@ lowercasing and stripping everything except a-z and 0-9; near-misses get a
 
 ## Data and daily rotation
 
-- `puzzles-archive.json` = `{ days: [{easy, medium, hard}, ...], nextIndex }`.
-- A GitHub Actions cron (`.github/workflows/daily-puzzles.yml`, 05:00 UTC)
-  runs `activate-daily-puzzle.js`. It copies the next archive entry into
-  `puzzles.json`, advances `nextIndex`, then commits and pushes. (Author's
-  Puzzle is not part of this; to publish one, append it to
+- `puzzles-archive.json` = `{ anchor, nextIndex, repeating, days: [{easy, medium, hard}, ...] }`.
+- **The app picks the Daily by date.** `anchor` = `{ date, index }` says
+  which archive day was served on which date; any date maps to
+  `anchor.index + (date - anchor.date)`, using the **Eastern** date. So the
+  set changes at midnight Eastern for everyone, however late GitHub runs
+  the job. If the archive doesn't cover today (or can't be loaded), the app
+  falls back to `puzzles.json`. Daily progress, streaks and stats use the
+  Eastern date too.
+- **Backup job:** a GitHub Actions cron (`.github/workflows/daily-puzzles.yml`,
+  05:00 UTC, but GitHub often starts it hours late) runs
+  `activate-daily-puzzle.js`. It does the same date math, writes
+  `puzzles.json` (the fallback), sets `nextIndex` to tomorrow's day, appends
+  the day's answers to `tools/served_answers.json`, and commits.
+  (Author's Puzzle is not part of this; to publish one, append it to
   `author-puzzles-archive.json`, optionally with a `"date": "YYYY-MM-DD"`
   go-live day.)
-- When the archive runs out, activation wraps to day 0 and sets
-  `"repeating": true` (every day served after that is a repeat). The owner
-  does **not** want repeats, so the archive must always stay ahead of the
-  rotation pointer.
+- **No repeats:** `tools/served_answers.json` lists every Daily answer
+  players have had (back to July 2026, rebuilt from git history).
+  `check_puzzles.js` errors if a queued day reuses one. The plain duplicate
+  check only sees current content, which is how Beehive, Doghouse, Rainbow,
+  Kathmandu and Harry Potter slipped back in.
+- If the archive runs out for today's date, the job cycles through old days
+  and sets `"repeating": true`. The owner does **not** want repeats, so the
+  archive must always stay ahead.
 - **Low-archive warning:** when fewer than 7 fresh days remain, or the
   archive is repeating, the daily job adds a warning to the run and opens
   (or comments on) a GitHub issue titled "Daily puzzle archive running low".
-- **Refilling:** append the new days, then set `nextIndex` to the index of
-  the first new day and `"repeating": false`. Without that, the pointer
-  keeps walking through the old (already played) days first.
+- **Refilling:** append new days at the end. While days are still queued,
+  nothing else changes (the date math reaches them in order). Only if the
+  archive had run out (`"repeating": true`), re-anchor so the first new day
+  is served tomorrow: `"anchor": { "date": "<tomorrow, Eastern>", "index":
+  <first new day> }`, `"repeating": false`.
 - A weekly Saturday routine ("Phoneticle Weekly Daily-Archive Top-Up")
-  adds 10 days (30 puzzles) using the process below and both checkers.
+  adds 10 days (30 puzzles) using the process below and both checkers. Its
+  current instructions are in `tools/weekly_topup_prompt.md`.
 
 ## Puzzle format
 
@@ -171,7 +187,7 @@ console for errors and test at phone width (375px) as well as desktop.
 
 ## Known loose ends
 
-- Daily archive: 36 days (15 fresh from day 21, added Dec 2026); the
-  weekly routine should keep it ahead. Strong hard answers are the
-  scarce resource.
+- Daily archive: 46 days, anchored at day 25 = 2026-12-14, so it runs to
+  2027-01-03; the weekly routine should keep it ahead. Strong hard answers
+  are the scarce resource.
 - Classic mediums with only 3 clues were deferred by the owner.

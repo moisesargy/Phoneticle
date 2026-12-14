@@ -101,6 +101,12 @@ function check(entry, all) {
       if (w.length < 3 || !lookup(w.toLowerCase())) break;
       joined += w;
       if (j > i && joined.length >= 6 && answerWords.includes(joined)) errors.push('clues ' + (i + 1) + '-' + (j + 1) + ' literally spell the answer word ' + joined);
+      // ...or most of one word of a multi-word name (SKY + WALK spells 7 of
+      // SKYWALKER's 9 letters). Single-word answers split this way normally
+      // (KEN + TUCK + KEY), so they're left alone.
+      else if (j > i && joined.length >= 6 && answerWords.length > 1) answerWords.forEach(w => {
+        if (w !== joined && w.startsWith(joined) && joined.length / w.length >= 0.75) errors.push('clues ' + (i + 1) + '-' + (j + 1) + ' literally spell most of the answer word ' + w + ' (' + joined + ')');
+      });
     }
   }
   // ANSWER (18)
@@ -138,11 +144,30 @@ function main() {
     seen.set(k, where);
   });
   const archive = JSON.parse(fs.readFileSync(path.join(ROOT, 'puzzles-archive.json'), 'utf8'));
+  const akey = a => String(a).toLowerCase().replace(/[^a-z0-9]/g, '');
+  const served = new Map();
+  try { JSON.parse(fs.readFileSync(path.join(__dirname, 'served_answers.json'), 'utf8')).forEach(s => served.set(akey(s.answer), s.firstServed)); } catch (e) { /* no history yet */ }
+  let todayIdx = null;
+  if (archive.anchor && archive.anchor.date) {
+    const dn = s => { const p = String(s).split('-').map(Number); return Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000); };
+    const today = process.env.PHONETICLE_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    todayIdx = archive.anchor.index + (dn(today) - dn(archive.anchor.date));
+    archive.days.forEach((d, i) => { if (i <= todayIdx) ['easy', 'medium', 'hard'].forEach(k => { if (!served.has(akey(d[k].answer))) served.set(akey(d[k].answer), 'archive day ' + i); }); });
+  }
   archive.days.forEach((d, i) => {
     ['easy', 'medium', 'hard'].forEach(k => {
       if (!d[k]) { nErr++; console.log('Daily D' + i + '\n   ERROR  missing ' + k + ' puzzle'); }
       else if (d[k].difficulty !== k) { nErr++; console.log('Daily D' + i + k[0] + '\n   ERROR  difficulty label "' + d[k].difficulty + '" in the ' + k + ' slot'); }
     });
+    // SET (6, no repeats): a queued (not yet served) day must not reuse an
+    // answer players already got. Served = tools/served_answers.json (written
+    // by the daily job) plus every archive day up to today's anchor index.
+    if (todayIdx !== null && i > todayIdx) {
+      ['easy', 'medium', 'hard'].forEach(k => {
+        const hit = served.get(akey(d[k].answer));
+        if (hit) { nErr++; console.log('Daily D' + i + k[0] + '  ' + d[k].answer + '\n   ERROR  already served on ' + hit + '; players have seen this answer'); }
+      });
+    }
     // same clue on nearby days feels repetitive
     for (let j = Math.max(0, i - 2); j < i; j++) {
       const prev = new Set(['easy', 'medium', 'hard'].flatMap(k => archive.days[j][k].clues.filter(c => REUSE_TYPES.includes(c.type) && !REUSE_OK.includes(c.content)).map(c => c.type + '|' + c.content)));

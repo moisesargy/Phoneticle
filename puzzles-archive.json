@@ -1,4 +1,10 @@
 {
+  "anchor": {
+    "date": "2026-12-14",
+    "index": 25
+  },
+  "nextIndex": 26,
+  "repeating": false,
   "days": [
     {
       "easy": {
@@ -4642,24 +4648,24 @@
         ]
       },
       "medium": {
-        "answer": "Kathmandu",
-        "category": "City",
+        "answer": "Spartacus",
+        "category": "Historical Figure",
         "difficulty": "medium",
         "clues": [
           {
-            "type": "emoji",
-            "content": "🐱",
-            "sound": "CAT"
+            "type": "text",
+            "content": "Practice-fight, like boxers",
+            "sound": "SPAR"
           },
           {
-            "type": "emoji",
-            "content": "👨",
-            "sound": "MAN"
+            "type": "big",
+            "content": "T",
+            "sound": "T"
           },
           {
             "type": "text",
-            "content": "To-___ list",
-            "sound": "DO"
+            "content": "___ word (a swear)",
+            "sound": "CUSS"
           }
         ],
         "hints": [
@@ -4678,7 +4684,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the capital of Nepal, near Mount Everest."
+            "text": "It's the gladiator who led a slave revolt against ancient Rome."
           },
           {
             "label": "Reveal all sounds",
@@ -5327,24 +5333,24 @@
     },
     {
       "easy": {
-        "answer": "Beehive",
-        "category": "Animal",
+        "answer": "Kansas",
+        "category": "U.S. State",
         "difficulty": "easy",
         "clues": [
           {
             "type": "emoji",
-            "content": "🐝",
-            "sound": "BEE"
-          },
-          {
-            "type": "struck",
-            "content": "LOW",
-            "sound": "HIGH"
+            "content": "🥫",
+            "sound": "CAN"
           },
           {
             "type": "big",
-            "content": "V",
-            "sound": "V"
+            "content": "Z",
+            "sound": "Z"
+          },
+          {
+            "type": "struck",
+            "content": "THEM",
+            "sound": "US"
           }
         ],
         "hints": [
@@ -5363,7 +5369,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's a bee colony's papery nest, usually hanging from a tree."
+            "text": "It's the flat Midwest U.S. state where Dorothy lived in The Wizard of Oz."
           },
           {
             "label": "Reveal all sounds",
@@ -5473,24 +5479,24 @@
     },
     {
       "easy": {
-        "answer": "Doghouse",
-        "category": "Animal",
+        "answer": "Papaya",
+        "category": "Food",
         "difficulty": "easy",
         "clues": [
           {
-            "type": "emoji",
-            "content": "🐶",
-            "sound": "DOG"
+            "type": "text",
+            "content": "Ma and ___",
+            "sound": "PA"
           },
           {
-            "type": "text",
-            "content": "'___ are you?' (a greeting)",
-            "sound": "HOW"
+            "type": "emoji",
+            "content": "🥧",
+            "sound": "PIE"
           },
           {
             "type": "big",
-            "content": "S",
-            "sound": "S"
+            "content": "A",
+            "sound": "A"
           }
         ],
         "hints": [
@@ -5509,7 +5515,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the small outdoor shelter where a pet dog sleeps."
+            "text": "It's a sweet tropical fruit with orange flesh and black seeds."
           },
           {
             "label": "Reveal all sounds",
@@ -5709,34 +5715,34 @@
         ]
       },
       "hard": {
-        "answer": "Luke Skywalker",
-        "category": "Movie Character",
+        "answer": "Albert Einstein",
+        "category": "Historical Figure",
         "difficulty": "hard",
         "clues": [
           {
             "type": "text",
-            "content": "Famous baseball player Gehrig, by his first name",
-            "sound": "LOU"
+            "content": "Weird ___ Yankovic",
+            "sound": "AL"
+          },
+          {
+            "type": "emoji",
+            "content": "🐦",
+            "sound": "BIRD"
+          },
+          {
+            "type": "emoji",
+            "content": "👁️",
+            "sound": "EYE"
           },
           {
             "type": "big",
-            "content": "K",
-            "sound": "K"
+            "content": "N",
+            "sound": "N"
           },
           {
             "type": "text",
-            "content": "What's blue above you during the day",
-            "sound": "SKY"
-          },
-          {
-            "type": "text",
-            "content": "To move forward on your own two feet",
-            "sound": "WALK"
-          },
-          {
-            "type": "text",
-            "content": "To make a small mistake",
-            "sound": "ERR"
+            "content": "German beer mug",
+            "sound": "STEIN"
           }
         ],
         "hints": [
@@ -5763,7 +5769,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the Jedi hero of the original Star Wars trilogy."
+            "text": "It's the wild-haired physicist behind E = mc²."
           },
           {
             "label": "Reveal all sounds",
@@ -5774,24 +5780,24 @@
     },
     {
       "easy": {
-        "answer": "Rainbow",
-        "category": "Nature",
+        "answer": "Missouri",
+        "category": "U.S. State",
         "difficulty": "easy",
         "clues": [
           {
             "type": "text",
-            "content": "A beam of sunlight",
-            "sound": "RAY"
+            "content": "Not hit; ___ the target",
+            "sound": "MISS"
+          },
+          {
+            "type": "text",
+            "content": "Certainly; \"for ___!\"",
+            "sound": "SURE"
           },
           {
             "type": "big",
-            "content": "N",
-            "sound": "N"
-          },
-          {
-            "type": "emoji",
-            "content": "🎀",
-            "sound": "BOW"
+            "content": "E",
+            "sound": "EE"
           }
         ],
         "hints": [
@@ -5810,7 +5816,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the arc of colors that appears in the sky after rain."
+            "text": "It's the U.S. state home to St. Louis and its Gateway Arch."
           },
           {
             "label": "Reveal all sounds",
@@ -5864,29 +5870,29 @@
         ]
       },
       "hard": {
-        "answer": "Harry Potter",
-        "category": "Book Character",
+        "answer": "Gordon Ramsay",
+        "category": "Celebrity",
         "difficulty": "hard",
         "clues": [
           {
-            "type": "struck",
-            "content": "BALD",
-            "sound": "HAIRY"
+            "type": "text",
+            "content": "Blood and guts in a horror movie",
+            "sound": "GORE"
           },
           {
             "type": "text",
-            "content": "A container for cooking soup on the stove",
-            "sound": "POT"
+            "content": "Finished, all ___",
+            "sound": "DONE"
           },
           {
-            "type": "big",
-            "content": "T",
-            "sound": "T"
+            "type": "emoji",
+            "content": "🐏",
+            "sound": "RAM"
           },
           {
             "type": "text",
-            "content": "A pole used to paddle a canoe",
-            "sound": "OAR"
+            "content": "Use your eyes",
+            "sound": "SEE"
           }
         ],
         "hints": [
@@ -5909,7 +5915,7 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It's the young wizard who attends Hogwarts School."
+            "text": "It's the famously fiery chef from Hell's Kitchen."
           },
           {
             "label": "Reveal all sounds",
@@ -5936,7 +5942,7 @@
           },
           {
             "type": "text",
-            "content": "To poke something with a sharp point",
+            "content": "Hockey ___",
             "sound": "STICK"
           }
         ],
@@ -6162,13 +6168,13 @@
         "clues": [
           {
             "type": "text",
-            "content": "A bag a woman carries her things in",
-            "sound": "PURSE"
+            "content": "What a happy cat does",
+            "sound": "PURR"
           },
           {
             "type": "big",
-            "content": "E",
-            "sound": "E"
+            "content": "C",
+            "sound": "C"
           },
           {
             "type": "text",
@@ -6369,7 +6375,7 @@
           },
           {
             "type": "text",
-            "content": "A common male name, as in Beatle McCartney",
+            "content": "Beatle ___ McCartney",
             "sound": "PAUL"
           },
           {
@@ -6510,7 +6516,7 @@
         "clues": [
           {
             "type": "text",
-            "content": "Cooking vessel used on a stove",
+            "content": "Frying ___",
             "sound": "PAN"
           },
           {
@@ -6794,7 +6800,5 @@
         ]
       }
     }
-  ],
-  "nextIndex": 26,
-  "repeating": false
+  ]
 }

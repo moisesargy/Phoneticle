@@ -180,6 +180,20 @@ Check new puzzles against this list.
   LAKE, JACK + SON, PAR + TON, TUB + MAN, COT + TON) restate the answer
   just like Hot Air Balloon. Now a checker error; short glue tiles (JUST
   + IN) are still fine.
+- **Dec 12 weekly top-up and queued days (Dec 2026).** Five queued
+  answers had already been served months earlier (Beehive, Doghouse,
+  Rainbow, Harry Potter, and Kathmandu from my own Dec 10 refill): the
+  duplicate check only compared against current content. Rule: never
+  reuse an answer players have had; `tools/served_answers.json` now holds
+  the full history and the checker enforces it. Luke Skywalker used SKY +
+  WALK, which spell most of "Skywalker" (the Timberlake problem), plus an
+  obscure "Lou Gehrig" clue; the checker now also catches whole-word tiles
+  spelling most of one word of a multi-word name. Read-through catches the
+  checkers can't make: a definition with several answers ("poke with a
+  sharp point" = prick, stab or stick; "cooking vessel" = pot or pan;
+  "swear" = curse or cuss); prefer a fill-in-the-blank ("Hockey ___",
+  "Frying ___", "___ word"). And don't give two puzzles on the same day
+  the same clue (Perseus and Percy Jackson both used PURSE).
 - **Over-correction (Dec 2026).** That pass applied the rules too
   mechanically and replaced or rewrote Classic puzzles that worked
   (Mozart, Whiteboard, Beethoven, Chameleon, Volcano, United States,
@@ -326,7 +340,8 @@ particular: do the per-clue player read-through from AGENTS.md ("Making
 a new puzzle") for all 30 puzzles; no emoji with letters printed on it
 (🔙, 🆓) and no text clue that contains its own sound word; run
 `node tools/check_puzzles.js` (0 errors) as well as the batch
-validator; and move `nextIndex` onto the new days (step 8). Check that
+validator; never reuse an answer from `tools/served_answers.json`; and
+re-anchor only if the archive had run out (step 8). Check that
 the final `git push` really succeeded before reporting success. The
 current full instructions for the routine are in
 `tools/weekly_topup_prompt.md`.
@@ -356,9 +371,11 @@ Process for that run (or for any manual batch-authoring session):
    the whole game: both must report 0 errors. New words need
    pronunciations first (`node tools/update_pronunciations.mjs`, see
    AGENTS.md).
-8. If the archive was repeating (`"repeating": true`) or the pointer is
-   inside old days, set `nextIndex` to the first new day and
-   `"repeating": false`, so players get the new puzzles next.
+8. The app picks each day by date from `anchor`, so appended days are
+   reached in order with no pointer changes. Only if the archive had run
+   out (`"repeating": true`), re-anchor: `"anchor": { "date": "<tomorrow,
+   Eastern>", "index": <first new day> }` and `"repeating": false`.
+   Never reuse an answer from `tools/served_answers.json`.
 9. Commit and push.
 
 If a week's run is ever skipped or fails, nothing breaks immediately —
