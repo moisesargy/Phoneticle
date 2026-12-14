@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T19:36:20.187Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T21:48:08.651Z",
   "easy": {
-    "answer": "Zucchini",
-    "category": "Food",
+    "answer": "Tornado",
+    "category": "Weather",
     "difficulty": "easy",
     "clues": [
       {
         "type": "text",
-        "content": "Place to see lions and tigers",
-        "sound": "ZOO"
+        "content": "Ripped apart",
+        "sound": "TORE"
       },
       {
-        "type": "emoji",
-        "content": "🔑",
-        "sound": "KEY"
+        "type": "struck",
+        "content": "YEA",
+        "sound": "NAY"
       },
       {
         "type": "text",
-        "content": "Joint that bends your leg",
-        "sound": "KNEE"
+        "content": "Pizza ___ you knead",
+        "sound": "DOUGH"
       }
     ],
     "hints": [
@@ -38,7 +38,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's a long green summer squash."
+        "text": "It's a violent, spinning funnel of wind."
       },
       {
         "label": "Reveal all sounds",
@@ -47,24 +47,24 @@
     ]
   },
   "medium": {
-    "answer": "Socrates",
-    "category": "Historical Figure",
+    "answer": "Arkansas",
+    "category": "U.S. State",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "emoji",
-        "content": "🧦",
-        "sound": "SOCK"
+        "type": "big",
+        "content": "R",
+        "sound": "R"
       },
       {
         "type": "emoji",
-        "content": "🐀",
-        "sound": "RAT"
+        "content": "🥫",
+        "sound": "CAN"
       },
       {
-        "type": "text",
-        "content": "Do it with ___; no sweat",
-        "sound": "EASE"
+        "type": "emoji",
+        "content": "🪚",
+        "sound": "SAW"
       }
     ],
     "hints": [
@@ -83,7 +83,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the ancient Greek philosopher who taught Plato."
+        "text": "It's the U.S. state whose capital is Little Rock."
       },
       {
         "label": "Reveal all sounds",
@@ -92,34 +92,29 @@
     ]
   },
   "hard": {
-    "answer": "Ariana Grande",
-    "category": "Celebrity",
+    "answer": "Harriet Tubman",
+    "category": "Historical Figure",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "Hot ___ balloon",
-        "sound": "AIR"
-      },
-      {
-        "type": "big",
-        "content": "E",
-        "sound": "EE"
+        "content": "Covered in fur",
+        "sound": "HAIRY"
       },
       {
         "type": "text",
-        "content": "Frozen princess who isn't Elsa",
-        "sound": "ANNA"
+        "content": "Stephen King's killer-clown movie",
+        "sound": "IT"
+      },
+      {
+        "type": "emoji",
+        "content": "🛁",
+        "sound": "TUB"
       },
       {
         "type": "text",
-        "content": "Grandma, informally",
-        "sound": "GRAN"
-      },
-      {
-        "type": "struck",
-        "content": "NIGHT",
-        "sound": "DAY"
+        "content": "Ladies and gentle___",
+        "sound": "MEN"
       }
     ],
     "hints": [
@@ -140,13 +135,9 @@
         "ci": 3
       },
       {
-        "label": "Reveal clue 5 sound",
-        "ci": 4
-      },
-      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the pop singer of 'thank u, next' who played Glinda in Wicked."
+        "text": "It's the woman who led enslaved people to freedom on the Underground Railroad."
       },
       {
         "label": "Reveal all sounds",
