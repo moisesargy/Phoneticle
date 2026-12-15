@@ -480,8 +480,8 @@
   .about[hidden]{display:none;}
 
   /* ---------- Daily stats ---------- */
-  .daily-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0 4px;}
-  .daily-stats .stat-pill{min-width:72px;}
+  .daily-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;max-width:340px;margin:16px auto 4px;}
+  .daily-stats .stat-pill{min-width:0;}
 
   /* ---------- Share results ---------- */
   .share-block{display:flex;flex-direction:column;align-items:center;gap:8px;margin:14px 0;}
@@ -1808,7 +1808,7 @@
     return {
       played: done.length, streak: streak, best: best,
       avgMs: solvedCount ? Math.round(solvedMs / solvedCount) : null,
-      avgHints: results ? hints / results : null
+      totalHints: results ? hints : null
     };
   }
   function renderDailyStats(){
@@ -1820,10 +1820,8 @@
     return (
       '<div class="daily-stats">' +
         pill("🔥 " + st.streak, "Streak") +
-        pill(st.best, "Best") +
-        pill(st.played, "Days") +
         (st.avgMs !== null ? pill(formatElapsed(st.avgMs).replace(/^0(\d:)/, "$1"), "Avg time") : "") +
-        (st.avgHints !== null ? pill(st.avgHints.toFixed(1), "Hints/puzzle") : "") +
+        (st.totalHints !== null ? pill(st.totalHints, "Hints used") : "") +
       '</div>'
     );
   }
