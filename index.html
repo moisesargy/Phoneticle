@@ -27,7 +27,7 @@
   "@type": "WebApplication",
   "name": "Phoneticle",
   "url": "https://phoneticle.pages.dev/",
-  "description": "A free say-it-out-loud rebus puzzle game: sound out emoji, letters and short clues to guess the answer. Three new Daily puzzles every day, plus Classic levels.",
+  "description": "A free say-it-out-loud rebus puzzle game: sound out emoji, letters and short clues to guess the answer. Three Daily Warm-Ups every day, the Author's Daily Puzzle, and Classic levels.",
   "applicationCategory": "GameApplication",
   "genre": "Word puzzle",
   "operatingSystem": "Any",
@@ -734,7 +734,7 @@
 <section id="about" class="about">
   <h2>What is Phoneticle?</h2>
   <p>Phoneticle is a free &ldquo;say it out loud&rdquo; rebus puzzle game. Each puzzle is a row of clues: emoji, single letters, short definitions and crossed-out words whose opposite is the sound. Say each clue&rsquo;s sound in order and together they spell the answer, like 🚗 + D + 🐝 = Cardi B.</p>
-  <p>Play three new Daily puzzles every day (easy, medium and hard, resetting at midnight Eastern), work through dozens of handcrafted Classic levels, or try the Author&rsquo;s Puzzle. Hints help when you&rsquo;re stuck, and you can share your Daily results without spoilers. No sign-up, no download: it runs in your browser.</p>
+  <p>Start with the Author&rsquo;s Daily Puzzle, hand-made by Phoneticle&rsquo;s creator, then play three Daily Warm-Ups (easy, medium and hard, new at midnight Eastern) or work through dozens of handcrafted Classic levels. Hints help when you&rsquo;re stuck, and you can share your Daily results without spoilers. No sign-up, no download: it runs in your browser.</p>
 </section>
 <noscript><p class="about">Phoneticle needs JavaScript to play. Please turn it on and reload the page.</p></noscript>
 
@@ -2465,9 +2465,9 @@
 
     return (
       renderTopbar(false) +
-      '<div class="card hero hero-clickable" data-action="go-daily">' +
-        '<h1>🔤 Daily Puzzles</h1>' +
-        '<p>Sound out the clues, string them together out loud, and guess the answer they spell phonetically.</p>' +
+      '<div class="card hero hero-clickable" data-action="go-author">' +
+        '<h1>&#9998; Author\'s Daily Puzzle</h1>' +
+        '<p>A hand-made puzzle from Phoneticle\'s creator. Sound out the clues, say them out loud, and guess the answer.</p>' +
       '</div>' +
       '<div class="mode-grid">' +
         '<div class="mode-card" data-action="go-classic">' +
@@ -2476,10 +2476,10 @@
           '<p>' + CLASSIC_LEVELS.length + ' handcrafted levels — play any of them, any order.</p>' +
           '<div class="progress-mini">' + classicDone + ' / ' + CLASSIC_LEVELS.length + ' levels complete</div>' +
         '</div>' +
-        '<div class="mode-card" data-action="go-author">' +
-          '<span class="glyph">&#9998;</span>' +
-          '<h3>Author\'s Puzzle</h3>' +
-          '<p>Handcrafted by the author. New ones whenever they make them.</p>' +
+        '<div class="mode-card" data-action="go-daily">' +
+          '<span class="glyph">🔤</span>' +
+          '<h3>Daily Warm-Ups</h3>' +
+          '<p>3 quick puzzles every day: easy, medium and hard. New ones at midnight Eastern.</p>' +
         '</div>' +
       '</div>' +
       '<div class="footer-note">Progress is saved automatically in this browser.</div>'
@@ -2535,7 +2535,7 @@
   ========================================================= */
 
   function renderDailySelect(){
-    const body = renderTopbar(true) + '<div class="section-head"><h2>Daily Mode</h2></div>';
+    const body = renderTopbar(true) + '<div class="section-head"><h2>Daily Warm-Ups</h2></div>';
 
     if (state.daily.status === "loading" || state.daily.status === "idle") {
       return body + (
@@ -2636,7 +2636,7 @@
   }
 
   function renderAuthorSelect(){
-    const body = renderTopbar(true) + '<div class="section-head"><h2>Author\'s Puzzle</h2></div>';
+    const body = renderTopbar(true) + '<div class="section-head"><h2>Author\'s Daily Puzzle</h2></div>';
 
     if (state.author.status === "loading" || state.author.status === "idle") {
       return body + (
@@ -2754,12 +2754,12 @@
         '<span class="puzzle-title">Level ' + src.level + ' / ' + CLASSIC_LEVELS.length + '</span>' +
         renderProgressDots(CLASSIC_LEVELS.length, src.level - 1, function(i){ return completedSet.has(CLASSIC_LEVELS[i].answer); });
     } else if (src.mode === "author") {
-      left = '<span class="puzzle-title">Author\'s Puzzle</span>' +
+      left = '<span class="puzzle-title">Author\'s Daily Puzzle</span>' +
         '<button class="icon-btn" data-action="author-archive">Past puzzles</button>';
     } else {
       const idx = DAILY_DIFFS.indexOf(src.difficulty);
       left =
-        '<span class="puzzle-title">Daily &middot; ' + capitalize(src.difficulty) + '</span>' +
+        '<span class="puzzle-title">Warm-Up &middot; ' + capitalize(src.difficulty) + '</span>' +
         renderProgressDots(3, idx, function(i){ return i < idx; });
     }
 
@@ -2919,10 +2919,10 @@
         '<div class="completion-pane">' +
           '<span class="glyph">🏆</span>' +
           '<h2>Classic Mode complete!</h2>' +
-          '<p>You solved all ' + CLASSIC_LEVELS.length + ' handcrafted levels. Try Daily Mode for fresh puzzles every day.</p>' +
+          '<p>You solved all ' + CLASSIC_LEVELS.length + ' handcrafted levels. Try the Daily Warm-Ups for fresh puzzles every day.</p>' +
           '<div class="action-row" style="justify-content:center;">' +
             '<button class="btn btn-secondary" data-action="go-classic">Replay levels</button>' +
-            '<button class="btn btn-primary" data-action="go-daily">Play Daily Mode</button>' +
+            '<button class="btn btn-primary" data-action="go-daily">Play the Daily Warm-Ups</button>' +
           '</div>' +
         '</div>' +
       '</div>'
@@ -2935,7 +2935,7 @@
       '<div class="card">' +
         '<div class="completion-pane">' +
           '<span class="glyph">🎉</span>' +
-          '<h2>Daily puzzles complete!</h2>' +
+          '<h2>Daily Warm-Ups complete!</h2>' +
           '<p>You solved easy, medium, and hard for ' + escapeHtml(state.daily.date) + '. Come back at ' + getDailyResetTimeEastern() + ' Eastern for 3 new ones.</p>' +
           renderDailyStats() +
           renderShareBlock() +
@@ -2955,10 +2955,10 @@
         '<div class="completion-pane">' +
           '<span class="glyph">&#9998;</span>' +
           '<h2>Nice work!</h2>' +
-          '<p>You solved the Author\'s Puzzle. A new one shows up whenever the author makes one.</p>' +
+          '<p>You solved the Author\'s Daily Puzzle. A new one shows up whenever the author makes one.</p>' +
           '<div class="action-row" style="justify-content:center;">' +
             '<button class="btn btn-secondary" data-action="author-archive">Past puzzles</button>' +
-            '<button class="btn btn-secondary" data-action="go-daily">Play Daily Mode</button>' +
+            '<button class="btn btn-secondary" data-action="go-daily">Play the Daily Warm-Ups</button>' +
             '<button class="btn btn-primary" data-action="go-home">Home</button>' +
           '</div>' +
         '</div>' +
@@ -3009,7 +3009,8 @@
         '<b style="font-size:13px;">Modes</b>' +
         '<ul style="color:var(--text-dim);font-size:13.5px;line-height:1.8;padding-left:20px;margin:8px 0 0;">' +
           '<li><b style="color:var(--text);">Classic</b> — ' + CLASSIC_LEVELS.length + ' handcrafted levels, all unlocked from the start. Play them in any order.</li>' +
-          '<li><b style="color:var(--text);">Daily</b> — 3 fresh puzzles every day (easy, medium, hard), solved in order. Resets at midnight.</li>' +
+          '<li><b style="color:var(--text);">Author\'s Daily Puzzle</b> — hand-made by Phoneticle\'s creator. The newest one is always waiting on the home screen.</li>' +
+          '<li><b style="color:var(--text);">Daily Warm-Ups</b> — 3 fresh puzzles every day (easy, medium, hard), solved in order. Resets at midnight Eastern.</li>' +
         '</ul>' +
       '</div>'
     );

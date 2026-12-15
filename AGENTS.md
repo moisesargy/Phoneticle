@@ -19,11 +19,16 @@ penalty.
 
 ## Modes
 
+On-screen names (Dec 2026, owner's choice): the home screen leads with the
+**Author's Daily Puzzle**, then **Classic Mode** and **Daily Warm-Ups**. Only
+the Author's puzzle has "Daily Puzzle" in its name. Never describe the
+warm-ups as AI- or machine-generated.
+
 | Mode | Source of puzzles | Notes |
 |---|---|---|
 | Classic | `CLASSIC_LEVELS` array inline in `index.html` (75 levels) | Fixed order, shuffled so categories don't run in a row. Progress is stored by *answer text*, not level number. |
-| Daily | `puzzles.json` (today's set), fed from `puzzles-archive.json` | 3 puzzles a day: easy, medium, hard. Must be solved in that order. Resets at midnight. |
-| Author's Puzzle | `author-puzzles-archive.json` (`{ days: [...] }`, oldest first) | Hand-crafted by the owner. No rotation: the **last** entry is the current puzzle, earlier ones appear under "Past puzzles". Opens straight into the latest puzzle. No text hint, category reveal only. |
+| Daily Warm-Ups ("Daily" in code and files) | `puzzles-archive.json` by date, `puzzles.json` as fallback | 3 puzzles a day: easy, medium, hard. Must be solved in that order. Resets at midnight. |
+| Author's Daily Puzzle ("author" in code and files; the big top block on the home screen) | `author-puzzles-archive.json` (`{ days: [...] }`, oldest first) | Hand-crafted by the owner. No rotation: the **last** entry is the current puzzle, earlier ones appear under "Past puzzles". Opens straight into the latest puzzle. No text hint, category reveal only. |
 
 The app is a single-file vanilla JS SPA (`index.html`): a `state` object, a
 `render()` function, delegated click handlers using `data-action`. No
