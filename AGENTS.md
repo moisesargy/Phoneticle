@@ -187,7 +187,9 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
 - Google Search Console / Bing Webmaster Tools verification is done by the
   owner while signed in. If Google gives an HTML-tag token, it goes in the
   head as `<meta name="google-site-verification" content="...">`; an HTML
-  file token goes at the repo root, unchanged.
+  file token goes at the repo root, unchanged. Google's tag is in the
+  head now (added Dec 15, 2026). Never remove it: Search Console
+  re-checks it and drops verification if it disappears.
 
 ## Running it locally
 
