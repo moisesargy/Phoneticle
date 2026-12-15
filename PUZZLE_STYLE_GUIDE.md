@@ -34,6 +34,11 @@ be asked to update it.
   theme colors (light letters, lime `#c8f135` for pointers/highlights).
 - Keep one idea per picture. If you need a sentence to explain it, it's
   not a good picture clue.
+- Crop to the thing you want said. Draw only what names the sound, so
+  nothing around it pulls the player to another word. Owner's example
+  (Lord of the Rings, Dec 2026): for EARRINGS, show a close-up of just
+  the earlobe with the earrings as the focus, never the whole ear, or
+  players say "ear" (`images/earlobe-earrings.svg`).
 - First one: Classic level 53 (`images/lgbt-arrow-g.svg`: "LGBT" with an
   arrow at the G, sound GAY).
 - Text clue wording: **max ~8 words**. Cut long "as in ___" examples

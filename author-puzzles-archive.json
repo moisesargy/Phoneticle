@@ -149,9 +149,8 @@
           "sound": "LORE"
         },
         {
-          "type": "image",
-          "content": "images/dove-logo.svg",
-          "alt": "A gold dove on a navy badge, like a soap brand's logo",
+          "type": "text",
+          "content": "Shampoo brand with a bird logo",
           "sound": "DOVE"
         },
         {
@@ -160,8 +159,9 @@
           "sound": "THE"
         },
         {
-          "type": "text",
-          "content": "Jewelry worn on the lobe",
+          "type": "image",
+          "content": "images/earlobe-earrings.svg",
+          "alt": "Close-up of an earlobe wearing a gold hoop earring and a diamond stud",
           "sound": "EARRINGS"
         }
       ],
