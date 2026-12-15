@@ -1,26 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Close-up of an earlobe wearing a gold hoop earring and a diamond stud">
-  <!-- Original drawing: tight close-up of an earlobe; the two earrings are the focus. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Close-up of an earlobe wearing two matching gold hoop earrings">
+  <!-- Original drawing: tight close-up of an earlobe; two matching earrings are the focus. -->
   <defs>
     <clipPath id="c"><rect x="4" y="4" width="192" height="192" rx="26"/></clipPath>
   </defs>
   <rect x="4" y="4" width="192" height="192" rx="26" fill="#bfe0ff"/>
   <g clip-path="url(#c)" stroke-linejoin="round" stroke-linecap="round">
     <!-- cheek / jaw at the right -->
-    <path d="M150 -10 C146 60 150 130 176 210 L210 210 L210 -10 Z" fill="#e8a77f" stroke="#5a3424" stroke-width="5"/>
-    <!-- gold hoop (drawn before the lobe so the lobe hides its top: it hangs through a piercing) -->
-    <circle cx="92" cy="158" r="34" fill="none" stroke="#3b2a05" stroke-width="17"/>
-    <circle cx="92" cy="158" r="34" fill="none" stroke="#f5c22b" stroke-width="10"/>
-    <path d="M64 168 A30 30 0 0 1 64 146" fill="none" stroke="#fff3b0" stroke-width="3.5"/>
+    <path d="M158 -10 C154 60 158 130 182 210 L210 210 L210 -10 Z" fill="#e8a77f" stroke="#5a3424" stroke-width="5"/>
+    <!-- two matching gold hoops, drawn before the lobe so it hides their tops -->
+    <g>
+      <circle cx="60" cy="134" r="22" fill="none" stroke="#3b2a05" stroke-width="16"/>
+      <circle cx="60" cy="134" r="22" fill="none" stroke="#f5c22b" stroke-width="9"/>
+      <path d="M41 141 A19 19 0 0 1 41 127" fill="none" stroke="#fff3b0" stroke-width="3"/>
+      <circle cx="128" cy="134" r="22" fill="none" stroke="#3b2a05" stroke-width="16"/>
+      <circle cx="128" cy="134" r="22" fill="none" stroke="#f5c22b" stroke-width="9"/>
+      <path d="M109 141 A19 19 0 0 1 109 127" fill="none" stroke="#fff3b0" stroke-width="3"/>
+    </g>
     <!-- earlobe, cropped at the top -->
-    <path d="M30 -10 C28 50 36 96 56 118 C72 136 104 138 122 124 C140 110 150 80 152 -10 Z" fill="#f6c4a0" stroke="#5a3424" stroke-width="5"/>
+    <path d="M22 -10 C20 50 26 92 44 112 C62 130 120 132 140 116 C156 100 160 70 160 -10 Z" fill="#f6c4a0" stroke="#5a3424" stroke-width="5"/>
     <!-- one fold line so it reads as the bottom of an ear -->
-    <path d="M58 -6 C60 34 74 56 104 60" fill="none" stroke="#b8714e" stroke-width="5"/>
-    <!-- piercing where the hoop goes in -->
-    <ellipse cx="92" cy="124" rx="5" ry="3.5" fill="#5a3424" stroke="none"/>
-    <!-- diamond stud -->
-    <circle cx="86" cy="92" r="14" fill="#ffffff" stroke="#1f3b5c" stroke-width="4"/>
-    <path d="M86 81 L95 92 L86 103 L77 92 Z" fill="#8fd0ff" stroke="#1f3b5c" stroke-width="2"/>
-    <path d="M66 72 l6 6 M106 72 l-6 6 M86 64 v7" stroke="#ffffff" stroke-width="4"/>
+    <path d="M54 -6 C56 34 72 56 104 60" fill="none" stroke="#b8714e" stroke-width="5"/>
+    <!-- the two piercings -->
+    <ellipse cx="60" cy="112" rx="5" ry="3.5" fill="#5a3424" stroke="none"/>
+    <ellipse cx="128" cy="112" rx="5" ry="3.5" fill="#5a3424" stroke="none"/>
   </g>
   <rect x="4" y="4" width="192" height="192" rx="26" fill="none" stroke="#1f3b5c" stroke-width="4"/>
 </svg>
