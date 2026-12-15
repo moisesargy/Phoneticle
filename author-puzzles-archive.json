@@ -140,7 +140,7 @@
     },
     {
       "answer": "Lord of the Rings",
-      "category": "Book",
+      "category": "Movie",
       "difficulty": "hard",
       "clues": [
         {
@@ -156,7 +156,7 @@
         {
           "type": "text",
           "content": "A lisper's S",
-          "sound": "THE"
+          "sound": "TH"
         },
         {
           "type": "image",
