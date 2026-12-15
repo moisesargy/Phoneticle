@@ -38,7 +38,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It starts with \"T\" and has 7 letters."
+        "text": "It starts with \"T\" and has 7 letters.",
+        "text2": "Category: Weather."
       }
     ]
   },
@@ -79,7 +80,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It starts with \"A\" and has 8 letters."
+        "text": "It starts with \"A\" and has 8 letters.",
+        "text2": "Category: U.S. State."
       }
     ]
   },
@@ -129,7 +131,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Two words, starting with \"H\" and \"T\"."
+        "text": "Two words, starting with \"H\" and \"T\".",
+        "text2": "Category: Historical Figure."
       }
     ]
   }

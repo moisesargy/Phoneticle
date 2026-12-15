@@ -84,6 +84,16 @@ Author's Puzzle). Write new puzzles the same way:
   later..." Cappuccino: "Named after the color of a monk's robe."
   Spatula: "Lift, turn, repeat. It never cooks anything itself." Never
   use the answer's own words (checker error).
+- **Two levels on one button (owner, Dec 2026).** The first tap on "Give
+  me a hint" shows the cryptic hint (`text`); the same button then reads
+  "Give me a second hint" and shows a clearer one (`text2`) that still
+  doesn't give the answer away, e.g. Spatula: first "Lift, turn, repeat.
+  It never cooks anything itself.", second "Pancakes need one to flip."
+  Every puzzle needs both (checker error), neither may use the answer's
+  words, and each tap counts toward hints used. In Classic:
+  `buildLevelHints(n, "Give me a hint", "<cryptic>", "<clearer>")`; in a
+  batch: `pz(answer, category, difficulty, clues, "<cryptic>", "<clearer>")`.
+  Author's Daily Puzzle entries still have no text hint at all.
 - **Calibration (owner, round 2):** "Pancakes need one to flip" (Spatula),
   "He never grows up", "Don't open the box" and "88 keys" were still too
   easy: they state the thing's function, definition or famous catchphrase.

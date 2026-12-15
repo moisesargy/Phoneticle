@@ -44,7 +44,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"B\" and has 9 letters."
+            "text": "It starts with \"B\" and has 9 letters.",
+            "text2": "Category: Animal."
           }
         ]
       },
@@ -94,7 +95,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"O\" and has 8 letters."
+            "text": "It starts with \"O\" and has 8 letters.",
+            "text2": "Category: Place."
           }
         ]
       },
@@ -144,7 +146,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"W\" and \"C\"."
+            "text": "Two words, starting with \"W\" and \"C\".",
+            "text2": "Category: Historical Figure."
           }
         ]
       }
@@ -187,7 +190,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"C\" and \"B\"."
+            "text": "Two words, starting with \"C\" and \"B\".",
+            "text2": "Category: Celebrity."
           }
         ]
       },
@@ -228,7 +232,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"G\" and has 10 letters."
+            "text": "It starts with \"G\" and has 10 letters.",
+            "text2": "Category: Character."
           }
         ]
       },
@@ -278,7 +283,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"M\" and \"L\"."
+            "text": "Two words, starting with \"M\" and \"L\".",
+            "text2": "Category: Painting."
           }
         ]
       }
@@ -321,7 +327,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"H\" and has 9 letters."
+            "text": "It starts with \"H\" and has 9 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -362,7 +369,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"D\" and has 8 letters."
+            "text": "It starts with \"D\" and has 8 letters.",
+            "text2": "Category: Place."
           }
         ]
       },
@@ -412,7 +420,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"Z\" and has 8 letters."
+            "text": "It starts with \"Z\" and has 8 letters.",
+            "text2": "Category: Movie."
           }
         ]
       }
@@ -455,7 +464,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"B\" and has 9 letters."
+            "text": "It starts with \"B\" and has 9 letters.",
+            "text2": "Category: Object."
           }
         ]
       },
@@ -496,7 +506,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"O\" and has 6 letters."
+            "text": "It starts with \"O\" and has 6 letters.",
+            "text2": "Category: Place."
           }
         ]
       },
@@ -546,7 +557,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"P\" and has 9 letters."
+            "text": "It starts with \"P\" and has 9 letters.",
+            "text2": "Category: Character."
           }
         ]
       }
@@ -589,7 +601,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"C\" and has 11 letters."
+            "text": "It starts with \"C\" and has 11 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -630,7 +643,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"T\" and has 7 letters."
+            "text": "It starts with \"T\" and has 7 letters.",
+            "text2": "Category: Movie."
           }
         ]
       },
@@ -680,7 +694,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"R\" and \"W\"."
+            "text": "Two words, starting with \"R\" and \"W\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -723,7 +738,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"G\" and has 11 letters."
+            "text": "It starts with \"G\" and has 11 letters.",
+            "text2": "Category: Animal."
           }
         ]
       },
@@ -764,7 +780,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"A\" and has 6 letters."
+            "text": "It starts with \"A\" and has 6 letters.",
+            "text2": "Category: Animal."
           }
         ]
       },
@@ -814,7 +831,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"M\" and has 13 letters."
+            "text": "It starts with \"M\" and has 13 letters.",
+            "text2": "Category: Place."
           }
         ]
       }
@@ -857,7 +875,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"P\" and has 10 letters."
+            "text": "It starts with \"P\" and has 10 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -907,7 +926,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"M\" and has 10 letters."
+            "text": "It starts with \"M\" and has 10 letters.",
+            "text2": "Category: Place."
           }
         ]
       },
@@ -957,7 +977,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"G\" and has 9 letters."
+            "text": "It starts with \"G\" and has 9 letters.",
+            "text2": "Category: Movie."
           }
         ]
       }
@@ -1000,7 +1021,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"U\" and has 7 letters."
+            "text": "It starts with \"U\" and has 7 letters.",
+            "text2": "Category: Creature."
           }
         ]
       },
@@ -1041,7 +1063,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"E\" and has 7 letters."
+            "text": "It starts with \"E\" and has 7 letters.",
+            "text2": "Category: Movie."
           }
         ]
       },
@@ -1091,7 +1114,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"E\" and \"W\"."
+            "text": "Two words, starting with \"E\" and \"W\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -1134,7 +1158,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"C\" and has 7 letters."
+            "text": "It starts with \"C\" and has 7 letters.",
+            "text2": "Category: Object."
           }
         ]
       },
@@ -1175,7 +1200,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"B\" and has 8 letters."
+            "text": "It starts with \"B\" and has 8 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -1225,7 +1251,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"J\" and \"B\"."
+            "text": "Two words, starting with \"J\" and \"B\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -1268,7 +1295,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"D\" and has 9 letters."
+            "text": "It starts with \"D\" and has 9 letters.",
+            "text2": "Category: Animal."
           }
         ]
       },
@@ -1309,7 +1337,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"T\" and has 8 letters."
+            "text": "It starts with \"T\" and has 8 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -1359,7 +1388,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"N\" and has 8 letters."
+            "text": "It starts with \"N\" and has 8 letters.",
+            "text2": "Category: Historical Figure."
           }
         ]
       }
@@ -1402,7 +1432,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"F\" and has 11 letters."
+            "text": "It starts with \"F\" and has 11 letters.",
+            "text2": "Category: Job."
           }
         ]
       },
@@ -1443,7 +1474,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"P\" and has 9 letters."
+            "text": "It starts with \"P\" and has 9 letters.",
+            "text2": "Category: Animal."
           }
         ]
       },
@@ -1493,7 +1525,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"P\" and \"M\"."
+            "text": "Two words, starting with \"P\" and \"M\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -1536,7 +1569,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"A\" and has 7 letters."
+            "text": "It starts with \"A\" and has 7 letters.",
+            "text2": "Category: Object."
           }
         ]
       },
@@ -1577,7 +1611,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"I\" and has 7 letters."
+            "text": "It starts with \"I\" and has 7 letters.",
+            "text2": "Category: U.S. State."
           }
         ]
       },
@@ -1627,7 +1662,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"T\" and has 8 letters."
+            "text": "It starts with \"T\" and has 8 letters.",
+            "text2": "Category: Food."
           }
         ]
       }
@@ -1670,7 +1706,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"N\" and has 7 letters."
+            "text": "It starts with \"N\" and has 7 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -1711,7 +1748,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"M\" and has 7 letters."
+            "text": "It starts with \"M\" and has 7 letters.",
+            "text2": "Category: Celebrity."
           }
         ]
       },
@@ -1761,7 +1799,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"D\" and \"D\"."
+            "text": "Two words, starting with \"D\" and \"D\".",
+            "text2": "Category: Brand."
           }
         ]
       }
@@ -1804,7 +1843,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"W\" and has 10 letters."
+            "text": "It starts with \"W\" and has 10 letters.",
+            "text2": "Category: Animal."
           }
         ]
       },
@@ -1845,7 +1885,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"S\" and has 9 letters."
+            "text": "It starts with \"S\" and has 9 letters.",
+            "text2": "Category: Country."
           }
         ]
       },
@@ -1895,7 +1936,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"M\" and \"J\"."
+            "text": "Two words, starting with \"M\" and \"J\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -1938,7 +1980,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"I\" and has 6 letters."
+            "text": "It starts with \"I\" and has 6 letters.",
+            "text2": "Category: Weather."
           }
         ]
       },
@@ -1979,7 +2022,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"L\" and \"M\"."
+            "text": "Two words, starting with \"L\" and \"M\".",
+            "text2": "Category: Athlete."
           }
         ]
       },
@@ -2029,7 +2073,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"R\" and \"D\"."
+            "text": "Two words, starting with \"R\" and \"D\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -2072,7 +2117,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"S\" and has 10 letters."
+            "text": "It starts with \"S\" and has 10 letters.",
+            "text2": "Category: Place."
           }
         ]
       },
@@ -2113,7 +2159,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"M\" and has 7 letters."
+            "text": "It starts with \"M\" and has 7 letters.",
+            "text2": "Category: Place."
           }
         ]
       },
@@ -2163,7 +2210,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"A\" and \"H\"."
+            "text": "Two words, starting with \"A\" and \"H\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -2206,7 +2254,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"C\" and has 12 letters."
+            "text": "It starts with \"C\" and has 12 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -2247,7 +2296,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"P\" and has 9 letters."
+            "text": "It starts with \"P\" and has 9 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -2297,7 +2347,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"D\" and \"P\"."
+            "text": "Two words, starting with \"D\" and \"P\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -2340,7 +2391,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"P\" and has 8 letters."
+            "text": "It starts with \"P\" and has 8 letters.",
+            "text2": "Category: Place."
           }
         ]
       },
@@ -2381,7 +2433,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"F\" and has 12 letters."
+            "text": "It starts with \"F\" and has 12 letters.",
+            "text2": "Category: Character."
           }
         ]
       },
@@ -2431,7 +2484,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"M\" and \"C\"."
+            "text": "Two words, starting with \"M\" and \"C\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -2474,7 +2528,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"D\" and has 10 letters."
+            "text": "It starts with \"D\" and has 10 letters.",
+            "text2": "Category: Character."
           }
         ]
       },
@@ -2524,7 +2579,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"C\" and has 8 letters."
+            "text": "It starts with \"C\" and has 8 letters.",
+            "text2": "Category: Place."
           }
         ]
       },
@@ -2574,7 +2630,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"M\" and \"F\"."
+            "text": "Two words, starting with \"M\" and \"F\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -2617,7 +2674,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"C\" and has 7 letters."
+            "text": "It starts with \"C\" and has 7 letters.",
+            "text2": "Category: Furniture."
           }
         ]
       },
@@ -2667,7 +2725,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"E\" and \"B\"."
+            "text": "Two words, starting with \"E\" and \"B\".",
+            "text2": "Category: Character."
           }
         ]
       },
@@ -2717,7 +2776,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"J\" and has 9 letters."
+            "text": "It starts with \"J\" and has 9 letters.",
+            "text2": "Category: Food."
           }
         ]
       }
@@ -2760,7 +2820,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"D\" and has 9 letters."
+            "text": "It starts with \"D\" and has 9 letters.",
+            "text2": "Category: Plant."
           }
         ]
       },
@@ -2801,7 +2862,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"I\" and has 9 letters."
+            "text": "It starts with \"I\" and has 9 letters.",
+            "text2": "Category: Brand."
           }
         ]
       },
@@ -2851,7 +2913,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"J\" and \"C\"."
+            "text": "Two words, starting with \"J\" and \"C\".",
+            "text2": "Category: Historical Figure."
           }
         ]
       }
@@ -2894,7 +2957,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"P\" and has 8 letters."
+            "text": "It starts with \"P\" and has 8 letters.",
+            "text2": "Category: Shape."
           }
         ]
       },
@@ -2935,7 +2999,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"M\" and has 7 letters."
+            "text": "It starts with \"M\" and has 7 letters.",
+            "text2": "Category: Country."
           }
         ]
       },
@@ -2985,7 +3050,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"K\" and \"R\"."
+            "text": "Two words, starting with \"K\" and \"R\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -3028,7 +3094,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"P\" and has 6 letters."
+            "text": "It starts with \"P\" and has 6 letters.",
+            "text2": "Category: Country."
           }
         ]
       },
@@ -3069,7 +3136,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"L\" and has 7 letters."
+            "text": "It starts with \"L\" and has 7 letters.",
+            "text2": "Category: Character."
           }
         ]
       },
@@ -3119,7 +3187,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"M\" and \"P\"."
+            "text": "Two words, starting with \"M\" and \"P\".",
+            "text2": "Category: Historical Figure."
           }
         ]
       }
@@ -3162,7 +3231,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"O\" and has 4 letters."
+            "text": "It starts with \"O\" and has 4 letters.",
+            "text2": "Category: Character."
           }
         ]
       },
@@ -3203,7 +3273,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"S\" and has 9 letters."
+            "text": "It starts with \"S\" and has 9 letters.",
+            "text2": "Category: Space."
           }
         ]
       },
@@ -3253,7 +3324,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"O\" and has 7 letters."
+            "text": "It starts with \"O\" and has 7 letters.",
+            "text2": "Category: Food."
           }
         ]
       }
@@ -3296,7 +3368,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"Z\" and has 8 letters."
+            "text": "It starts with \"Z\" and has 8 letters.",
+            "text2": "Category: Food."
           }
         ]
       },
@@ -3337,7 +3410,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"S\" and has 8 letters."
+            "text": "It starts with \"S\" and has 8 letters.",
+            "text2": "Category: Historical Figure."
           }
         ]
       },
@@ -3396,7 +3470,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"A\" and \"G\"."
+            "text": "Two words, starting with \"A\" and \"G\".",
+            "text2": "Category: Celebrity."
           }
         ]
       }
@@ -3439,7 +3514,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"T\" and has 7 letters."
+            "text": "It starts with \"T\" and has 7 letters.",
+            "text2": "Category: Weather."
           }
         ]
       },
@@ -3480,7 +3556,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It starts with \"A\" and has 8 letters."
+            "text": "It starts with \"A\" and has 8 letters.",
+            "text2": "Category: U.S. State."
           }
         ]
       },
@@ -3530,7 +3607,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Two words, starting with \"H\" and \"T\"."
+            "text": "Two words, starting with \"H\" and \"T\".",
+            "text2": "Category: Historical Figure."
           }
         ]
       }
@@ -3573,7 +3651,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "A demigod with a dozen chores."
+            "text": "A demigod with a dozen chores.",
+            "text2": "Twelve labors, one strongman."
           }
         ]
       },
@@ -3614,7 +3693,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Lift, turn, repeat. It never cooks anything itself."
+            "text": "Lift, turn, repeat. It never cooks anything itself.",
+            "text2": "Pancakes need one to flip."
           }
         ]
       },
@@ -3673,7 +3753,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Africa's deadliest big animal sweats red."
+            "text": "Africa's deadliest big animal sweats red.",
+            "text2": "Its name means 'river horse.'"
           }
         ],
         "alternates": [
@@ -3719,7 +3800,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Every December it tells you too much about yourself."
+            "text": "Every December it tells you too much about yourself.",
+            "text2": "'Wrapped' arrives every December."
           }
         ]
       },
@@ -3760,7 +3842,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Mirrors and beads in a tube, never the same twice."
+            "text": "Mirrors and beads in a tube, never the same twice.",
+            "text2": "Turn the tube and the pattern changes."
           }
         ]
       },
@@ -3810,7 +3893,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Her heart went on, and on."
+            "text": "Her heart went on, and on.",
+            "text2": "Her heart will go on."
           }
         ]
       }
@@ -3853,7 +3937,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Sailors' mermaids were probably this."
+            "text": "Sailors' mermaids were probably this.",
+            "text2": "Sailors once mistook it for a mermaid."
           }
         ]
       },
@@ -3894,7 +3979,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Half the world hates it, and genes may be why."
+            "text": "Half the world hates it, and genes may be why.",
+            "text2": "To some people it tastes like soap."
           }
         ]
       },
@@ -3953,7 +4039,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "A battle in Puebla started this party."
+            "text": "A battle in Puebla started this party.",
+            "text2": "Not Mexico's Independence Day, though many think so."
           }
         ]
       }
@@ -3996,7 +4083,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Its keys don't open anything."
+            "text": "Its keys don't open anything.",
+            "text2": "88 keys."
           }
         ]
       },
@@ -4037,7 +4125,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Feathers fly in this game."
+            "text": "Feathers fly in this game.",
+            "text2": "The birdie is the ball."
           }
         ]
       },
@@ -4087,7 +4176,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "He insisted Earth moves, and was punished for it."
+            "text": "He insisted Earth moves, and was punished for it.",
+            "text2": "He got in trouble for saying Earth moves."
           }
         ]
       }
@@ -4130,7 +4220,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Drake calls it the Six."
+            "text": "Drake calls it the Six.",
+            "text2": "The CN Tower's city."
           }
         ]
       },
@@ -4171,7 +4262,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Pocket monsters, shortened."
+            "text": "Pocket monsters, shortened.",
+            "text2": "Gotta catch 'em all."
           }
         ],
         "alternates": [
@@ -4224,7 +4316,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Levitating up the charts."
+            "text": "Levitating up the charts.",
+            "text2": "The 'Future Nostalgia' singer."
           }
         ]
       }
@@ -4267,7 +4360,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "You ride a horse that never gets anywhere."
+            "text": "You ride a horse that never gets anywhere.",
+            "text2": "The horses go up and down but never leave."
           }
         ]
       },
@@ -4308,7 +4402,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "When asked who he was, everyone answered."
+            "text": "When asked who he was, everyone answered.",
+            "text2": "His whole army claimed to be him."
           }
         ]
       },
@@ -4358,7 +4453,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Its name means 'jumping flea.'"
+            "text": "Its name means 'jumping flea.'",
+            "text2": "A tiny four-string from Hawaii."
           }
         ]
       }
@@ -4401,7 +4497,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Spicy wings are named after this city."
+            "text": "Spicy wings are named after this city.",
+            "text2": "A New York city and a style of wings share its name."
           }
         ]
       },
@@ -4442,7 +4539,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It hugs too hard."
+            "text": "It hugs too hard.",
+            "text2": "A squeezer, not a biter."
           }
         ]
       },
@@ -4492,7 +4590,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Its Italian name means 'stained.'"
+            "text": "Its Italian name means 'stained.'",
+            "text2": "Espresso with just a splash."
           }
         ]
       }
@@ -4535,7 +4634,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It glows under a black light."
+            "text": "It glows under a black light.",
+            "text2": "A desert creature with pincers and a stinging tail."
           }
         ]
       },
@@ -4576,7 +4676,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "One of Tampa's NFL team."
+            "text": "One of Tampa's NFL team.",
+            "text2": "Tampa's football team is named after them."
           }
         ]
       },
@@ -4626,7 +4727,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "The roof of the world."
+            "text": "The roof of the world.",
+            "text2": "Everest lives here."
           }
         ]
       }
@@ -4669,7 +4771,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "He is to Neptune what Zeus is to Jupiter."
+            "text": "He is to Neptune what Zeus is to Jupiter.",
+            "text2": "His brother runs Mount Olympus."
           }
         ]
       },
@@ -4710,7 +4813,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Eat the leaves, save the heart."
+            "text": "Eat the leaves, save the heart.",
+            "text2": "A green vegetable you eat leaf by leaf."
           }
         ]
       },
@@ -4760,7 +4864,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Its name means 'empty orchestra.'"
+            "text": "Its name means 'empty orchestra.'",
+            "text2": "Grab the mic and follow the words on screen."
           }
         ]
       }
@@ -4803,7 +4908,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It used to be called Edo."
+            "text": "It used to be called Edo.",
+            "text2": "It hosted the 2021 Olympics."
           }
         ]
       },
@@ -4844,7 +4950,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It can't hop backward."
+            "text": "It can't hop backward.",
+            "text2": "It carries its kid in a pocket."
           }
         ]
       },
@@ -4894,7 +5001,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "A dentist helped invent the machine for it."
+            "text": "A dentist helped invent the machine for it.",
+            "text2": "Pink fluff on a paper cone."
           }
         ]
       }
@@ -4937,7 +5045,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Dorothy's not there anymore."
+            "text": "Dorothy's not there anymore.",
+            "text2": "Dorothy's home, before the tornado."
           }
         ]
       },
@@ -4978,7 +5087,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "The gods' delivery boy."
+            "text": "The gods' delivery boy.",
+            "text2": "Winged shoes, fast deliveries."
           }
         ]
       },
@@ -5028,7 +5138,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "An egg with a balance problem."
+            "text": "An egg with a balance problem.",
+            "text2": "All the king's horses couldn't help."
           }
         ]
       }
@@ -5071,7 +5182,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Its seeds taste like pepper."
+            "text": "Its seeds taste like pepper.",
+            "text2": "Orange inside, full of black seeds."
           }
         ]
       },
@@ -5112,7 +5224,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "The god of mischief, in a horned helmet."
+            "text": "The god of mischief, in a horned helmet.",
+            "text2": "Thor's trickster brother."
           }
         ]
       },
@@ -5162,7 +5275,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Genius, billionaire, playboy, philanthropist."
+            "text": "Genius, billionaire, playboy, philanthropist.",
+            "text2": "He built a suit in a cave."
           }
         ]
       }
@@ -5205,7 +5319,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "It shakes before it bites."
+            "text": "It shakes before it bites.",
+            "text2": "Its tail is a warning."
           }
         ]
       },
@@ -5246,7 +5361,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "He traded an eye for wisdom."
+            "text": "He traded an eye for wisdom.",
+            "text2": "The one-eyed father of Thor."
           }
         ]
       },
@@ -5305,7 +5421,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "His brain was kept in a jar after he died."
+            "text": "His brain was kept in a jar after he died.",
+            "text2": "E = mc²."
           }
         ]
       }
@@ -5348,7 +5465,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Prove it to its people: 'Show me.'"
+            "text": "Prove it to its people: 'Show me.'",
+            "text2": "The Show-Me State."
           }
         ]
       },
@@ -5389,7 +5507,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "A penguin's natural outfit."
+            "text": "A penguin's natural outfit.",
+            "text2": "Black tie required."
           }
         ]
       },
@@ -5439,7 +5558,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Kitchen Nightmares' loudest guest."
+            "text": "Kitchen Nightmares' loudest guest.",
+            "text2": "It's RAW!"
           }
         ]
       }
@@ -5482,7 +5602,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "One of the six weapons in Clue."
+            "text": "One of the six weapons in Clue.",
+            "text2": "Colonel Mustard, in the library, with the..."
           }
         ]
       },
@@ -5523,7 +5644,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "The Grinch, in live action."
+            "text": "The Grinch, in live action.",
+            "text2": "Ace Ventura himself."
           }
         ]
       },
@@ -5573,7 +5695,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "A face with three spears and a shield."
+            "text": "A face with three spears and a shield.",
+            "text2": "Three horns and a frill."
           }
         ]
       }
@@ -5616,7 +5739,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "He wanted a brain."
+            "text": "He wanted a brain.",
+            "text2": "He asked the Wizard for a brain."
           }
         ]
       },
@@ -5657,7 +5781,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "He beat Medusa using a mirror."
+            "text": "He beat Medusa using a mirror.",
+            "text2": "The Greek hero who cut off Medusa's head."
           }
         ]
       },
@@ -5707,7 +5832,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Camp Half-Blood's son of the sea god."
+            "text": "Camp Half-Blood's son of the sea god.",
+            "text2": "A demigod who lives at Camp Half-Blood."
           }
         ]
       }
@@ -5750,7 +5876,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "His front door has a three-headed guard dog."
+            "text": "His front door has a three-headed guard dog.",
+            "text2": "He runs the underworld."
           }
         ]
       },
@@ -5791,7 +5918,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "His parents' murder turned him into a bat."
+            "text": "His parents' murder turned him into a bat.",
+            "text2": "By night he wears a cape."
           }
         ]
       },
@@ -5841,7 +5969,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "A carrot-chomping wise guy."
+            "text": "A carrot-chomping wise guy.",
+            "text2": "What's up, Doc?"
           }
         ]
       }
@@ -5884,7 +6013,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "God of the sun, and the moon missions' namesake."
+            "text": "God of the sun, and the moon missions' namesake.",
+            "text2": "God of the sun and of music."
           }
         ]
       },
@@ -5925,7 +6055,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Florence was the famous nurse with this name."
+            "text": "Florence was the famous nurse with this name.",
+            "text2": "A small brown songbird that sings after dark."
           }
         ]
       },
@@ -5975,7 +6106,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "His shadow kept running away."
+            "text": "His shadow kept running away.",
+            "text2": "He never grows up."
           }
         ]
       }
@@ -6018,7 +6150,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "First woman in Greek myth; hope was the last thing out."
+            "text": "First woman in Greek myth; hope was the last thing out.",
+            "text2": "Don't open the box."
           }
         ]
       },
@@ -6059,7 +6192,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "A French car with a sky-high top speed."
+            "text": "A French car with a sky-high top speed.",
+            "text2": "A French supercar maker."
           }
         ]
       },
@@ -6109,7 +6243,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Bram Stoker's count."
+            "text": "Bram Stoker's count.",
+            "text2": "The count from Transylvania."
           }
         ]
       }
@@ -6152,7 +6287,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "The Lion's problem in Oz."
+            "text": "The Lion's problem in Oz.",
+            "text2": "The Lion wanted courage because he was one."
           }
         ]
       },
@@ -6193,7 +6329,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "A line of camels with somewhere to be."
+            "text": "A line of camels with somewhere to be.",
+            "text2": "Camels in a line, crossing the desert."
           }
         ]
       },
@@ -6243,7 +6380,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "You wouldn't like him when he's angry."
+            "text": "You wouldn't like him when he's angry.",
+            "text2": "Don't make him angry."
           }
         ]
       }

@@ -14,7 +14,8 @@ Phoneticle is a phonetic rebus game ("say it out loud"). Each puzzle shows
 a row of clues. Every clue stands for a *sound*; say the sounds in order
 and they form the answer. Example: 🚗 (CAR) + D (DEE) + 🐝 (BEE) =
 "Cardi B". Players type the answer and may spend hints (reveal one clue's
-sound, or "Give me a hint": an oblique nudge, see the style guide). Skipping is allowed with no
+sound, or "Give me a hint": a cryptic hint, then a clearer second hint on
+the same button; see the style guide). Skipping is allowed with no
 penalty.
 
 ## Modes
@@ -93,7 +94,7 @@ reconstruct the answer when spoken aloud.
 Difficulty: easy = 3 clues, medium = 3 (4 preferred), hard = 4+. Every puzzle
 needs 2+ clue types, no duplicate clues, and no answer reused anywhere
 across Classic, Daily and Author. `hints` is built by
-`buildLevelHints(n, "Give me a hint", "<an oblique nudge, never the answer>")` in
+`buildLevelHints(n, "Give me a hint", "<cryptic hint>", "<clearer second hint>")` in
 Classic; Daily/Author store the expanded array (see any entry in
 `puzzles-archive.json`).
 

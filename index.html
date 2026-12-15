@@ -541,6 +541,7 @@
   .hints-card{padding:18px 18px 20px;margin-top:20px;}
   .hints-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
   .hints-head h3{font-family:var(--font-head);font-size:15px;margin:0;color:var(--text);}
+  .hint-second{margin-top:8px;}
   .hints-counter{
     font-size:11.5px;
     color:var(--text-faint);
@@ -747,14 +748,16 @@
   ========================================================= */
 
   function h(clueIdx, label){ return { label, ci: clueIdx }; }
-  function textHint(label, text){ return { label, ci: -1, text }; }
+  function textHint(label, text, text2){ return text2 ? { label, ci: -1, text, text2 } : { label, ci: -1, text }; }
 
-  function buildLevelHints(clueCount, flavorLabel, flavorText){
+  // flavorText: the cryptic first hint; secondText: a clearer second hint
+  // that the same button offers after the first tap.
+  function buildLevelHints(clueCount, flavorLabel, flavorText, secondText){
     const hints = [];
     for (let i = 0; i < clueCount; i++){
       hints.push(h(i, "Reveal clue " + (i+1) + " sound"));
     }
-    hints.push(textHint(flavorLabel, flavorText));
+    hints.push(textHint(flavorLabel, flavorText, secondText));
     return hints;
   }
 
@@ -769,7 +772,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Actor Gibson's first name", sound: "MEL" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "What sugar turns into if you're patient with the heat.")
+      hints: buildLevelHints(3, "Give me a hint", "What sugar turns into if you're patient with the heat.", "Sometimes salted, often drizzled.")
     },
     {
       level: 2,
@@ -781,7 +784,7 @@
         { type: "text", content: "Get ___ of it", sound: "RID" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It dangles off the map's southeast corner.")
+      hints: buildLevelHints(3, "Give me a hint", "It dangles off the map's southeast corner.", "Retirees and theme parks both love it here.")
     },
     {
       level: 3,
@@ -794,7 +797,7 @@
         { type: "text", content: "Actor Gibson's first name", sound: "MEL" },
         { type: "struck", content: "OFF", sound: "ON" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Summer's heaviest picnic guest.")
+      hints: buildLevelHints(4, "Give me a hint", "Summer's heaviest picnic guest.", "Seed-spitting contests start with one.")
     },
     {
       level: 4,
@@ -806,7 +809,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Run with long, easy strides", sound: "LOPE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Fast food on the savanna, from a lion's point of view.")
+      hints: buildLevelHints(3, "Give me a hint", "Fast food on the savanna, from a lion's point of view.", "A lion's lunch that can really sprint.")
     },
     {
       level: 5,
@@ -818,7 +821,7 @@
         { type: "struck", content: "SUBTRACT", sound: "ADD" },
         { type: "big", content: "O", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Its river carved something grand next door.")
+      hints: buildLevelHints(3, "Give me a hint", "Its river carved something grand next door.", "Its capital is exactly a mile high.")
     },
     {
       level: 6,
@@ -830,7 +833,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Monday, abbreviated", sound: "MON" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Tree bark that ends up on your latte.")
+      hints: buildLevelHints(3, "Give me a hint", "Tree bark that ends up on your latte.", "Smells like holiday baking.")
     },
     {
       level: 7,
@@ -842,7 +845,7 @@
         { type: "struck", content: "PRO", sound: "CON" },
         { type: "text", content: "A wrongdoing", sound: "SIN" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Its fans wear foam wedges on their heads.")
+      hints: buildLevelHints(3, "Give me a hint", "Its fans wear foam wedges on their heads.", "Its football fans wear cheese on their heads.")
     },
     {
       level: 8,
@@ -854,7 +857,7 @@
         { type: "big", content: "D", sound: "DEE" },
         { type: "emoji", content: "🐛", sound: "BUG" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Spots before your eyes, in the garden.")
+      hints: buildLevelHints(3, "Give me a hint", "Spots before your eyes, in the garden.", "Gardeners love this spotted helper.")
     },
     {
       level: 9,
@@ -866,7 +869,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "To use your eyes", sound: "SEE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Elvis's Graceland is here.")
+      hints: buildLevelHints(3, "Give me a hint", "Elvis's Graceland is here.", "Country music and whiskey both call it home.")
     },
     {
       level: 10,
@@ -878,7 +881,7 @@
         { type: "text", content: "Barney's best friend on The Flintstones", sound: "FRED" },
         { type: "big", content: "O", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "A Roman restaurant owner gave this his first name.")
+      hints: buildLevelHints(3, "Give me a hint", "A Roman restaurant owner gave this his first name.", "Fettuccine's favorite partner.")
     },
     {
       level: 11,
@@ -890,7 +893,7 @@
         { type: "emoji", content: "🔑", sound: "KEY" },
         { type: "text", content: "Digit on your foot", sound: "TOE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Summer's tiniest vampire.")
+      hints: buildLevelHints(3, "Give me a hint", "Summer's tiniest vampire.", "It's why you slap your own arm on summer nights.")
     },
     {
       level: 12,
@@ -902,7 +905,7 @@
         { type: "struck", content: "LOW", sound: "HIGH" },
         { type: "emoji", content: "⭕", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Its name starts and ends at the same letter.")
+      hints: buildLevelHints(3, "Give me a hint", "Its name starts and ends at the same letter.", "Home of the Rock and Roll Hall of Fame.")
     },
     {
       level: 13,
@@ -914,7 +917,7 @@
         { type: "text", content: "Chinese dynasty famous for vases", sound: "MING" },
         { type: "struck", content: "STOP", sound: "GO" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Shrimp turned it pink.")
+      hints: buildLevelHints(3, "Give me a hint", "Shrimp turned it pink.", "It's pink because of what it eats.")
     },
     {
       level: 14,
@@ -926,7 +929,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "text", content: "Digit on your foot", sound: "TOE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Swaddled like a baby, then eaten.")
+      hints: buildLevelHints(3, "Give me a hint", "Swaddled like a baby, then eaten.", "A meal you hold like a baby and eat.")
     },
     {
       level: 15,
@@ -938,7 +941,7 @@
         { type: "struck", content: "YES", sound: "NO" },
         { type: "text", content: "Achy after a workout", sound: "SORE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Birds are its last surviving relatives.")
+      hints: buildLevelHints(3, "Give me a hint", "Birds are its last surviving relatives.", "Museums keep its bones on display.")
     },
     {
       level: 16,
@@ -951,7 +954,7 @@
         { type: "text", content: "A no-parking ___", sound: "ZONE" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Its grandest attraction is a hole in the ground.")
+      hints: buildLevelHints(4, "Give me a hint", "Its grandest attraction is a hole in the ground.", "Hot, dry, and home to a very big hole.")
     },
     {
       level: 17,
@@ -963,7 +966,7 @@
         { type: "text", content: "Obtain, receive", sound: "GET" },
         { type: "big", content: "E", sound: "EE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Twirl it, don't cut it.")
+      hints: buildLevelHints(3, "Give me a hint", "Twirl it, don't cut it.", "Lady and the Tramp shared one strand.")
     },
     {
       level: 18,
@@ -975,7 +978,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "emoji", content: "📱", sound: "PHONE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Bell's big call.")
+      hints: buildLevelHints(3, "Give me a hint", "Bell's big call.", "Kids whisper a message down a line in a game named after it.")
     },
     {
       level: 19,
@@ -987,7 +990,7 @@
         { type: "text", content: "Actor Gibson's first name", sound: "MEL" },
         { type: "struck", content: "HIGH", sound: "LOW" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Once made from a swamp plant's root.")
+      hints: buildLevelHints(3, "Give me a hint", "Once made from a swamp plant's root.", "A campfire treat that catches fire if you're not careful.")
     },
     {
       level: 20,
@@ -999,7 +1002,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Slice with scissors", sound: "CUT" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "The Nutmeg State.")
+      hints: buildLevelHints(3, "Give me a hint", "The Nutmeg State.", "Squeezed between New York and Massachusetts.")
     },
     {
       level: 21,
@@ -1011,7 +1014,7 @@
         { type: "big", content: "Z", sound: "Z" },
         { type: "emoji", content: "🎨", sound: "ART" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Salieri's rival in a famous film.")
+      hints: buildLevelHints(3, "Give me a hint", "Salieri's rival in a famous film.", "A famous Amadeus.")
     },
     {
       level: 22,
@@ -1023,7 +1026,7 @@
         { type: "big", content: "T", sound: "T" },
         { type: "struck", content: "INTERESTED", sound: "BORED" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Dry-erase territory.")
+      hints: buildLevelHints(3, "Give me a hint", "Dry-erase territory.", "Teachers need a special marker for it.")
     },
     {
       level: 23,
@@ -1036,7 +1039,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "struck", content: "OUT", sound: "IN" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Keeping up with them is a full-time job.")
+      hints: buildLevelHints(4, "Give me a hint", "Keeping up with them is a full-time job.", "A family famous for being famous.")
     },
     {
       level: 24,
@@ -1049,7 +1052,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Cinderella's chubby mouse friend", sound: "GUS" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It leaves a smelly surprise for later.")
+      hints: buildLevelHints(4, "Give me a hint", "It leaves a smelly surprise for later.", "Green spears, often grilled.")
     },
     {
       level: 25,
@@ -1061,7 +1064,7 @@
         { type: "text", content: "Home ___ with the flu", sound: "SICK" },
         { type: "big", content: "L", sound: "EL" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Two wheels, no engine, all legs.")
+      hints: buildLevelHints(3, "Give me a hint", "Two wheels, no engine, all legs.", "The training wheels come off eventually.")
     },
     {
       level: 26,
@@ -1073,7 +1076,7 @@
         { type: "text", content: "___ in your shirt", sound: "TUCK" },
         { type: "emoji", content: "🔑", sound: "KEY" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "They run for the roses here every May.")
+      hints: buildLevelHints(3, "Give me a hint", "They run for the roses here every May.", "Bourbon and horse races.")
     },
     {
       level: 27,
@@ -1085,7 +1088,7 @@
         { type: "text", content: "Zodiac sign of the lion", sound: "LEO" },
         { type: "emoji", content: "📁", sound: "FILE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Their idea of a wild night: one more chapter.")
+      hints: buildLevelHints(3, "Give me a hint", "Their idea of a wild night: one more chapter.", "Their shelves are never full enough.")
     },
     {
       level: 28,
@@ -1097,7 +1100,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Column holding up a building", sound: "PILLAR" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It eats, sleeps, then completely reinvents itself.")
+      hints: buildLevelHints(3, "Give me a hint", "It eats, sleeps, then completely reinvents itself.", "A very hungry one starred in a picture book.")
     },
     {
       level: 29,
@@ -1109,7 +1112,7 @@
         { type: "text", content: "Young boy", sound: "LAD" },
         { type: "struck", content: "OUT", sound: "IN" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "A street rat who'd rather be a prince.")
+      hints: buildLevelHints(3, "Give me a hint", "A street rat who'd rather be a prince.", "His best friend lives in a lamp.")
     },
     {
       level: 30,
@@ -1122,7 +1125,7 @@
         { type: "text", content: "The loud sound a donkey makes", sound: "BRAY" },
         { type: "text", content: "Give the cold shoulder to", sound: "SHUN" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Kool & the Gang wanted one.")
+      hints: buildLevelHints(4, "Give me a hint", "Kool & the Gang wanted one.", "Cue the confetti.")
     },
     {
       level: 31,
@@ -1134,7 +1137,7 @@
         { type: "text", content: "Russian word for yes", sound: "DA" },
         { type: "text", content: "Garden tool for weeding", sound: "HOE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Spud country.")
+      hints: buildLevelHints(3, "Give me a hint", "Spud country.", "Famous for spuds.")
     },
     {
       level: 32,
@@ -1146,7 +1149,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "text", content: "Digits on your feet", sound: "TOES" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Triangles that leave dust behind.")
+      hints: buildLevelHints(3, "Give me a hint", "Triangles that leave dust behind.", "Cool Ranch or Nacho Cheese?")
     },
     {
       level: 33,
@@ -1158,7 +1161,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Rotary phone's number wheel", sound: "DIAL" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Never smile at one, says the old song.")
+      hints: buildLevelHints(3, "Give me a hint", "Never smile at one, says the old song.", "Captain Hook's ticking enemy.")
     },
     {
       level: 34,
@@ -1170,7 +1173,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Russian word for yes", sound: "DA" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "America's polite upstairs neighbor.")
+      hints: buildLevelHints(3, "Give me a hint", "America's polite upstairs neighbor.", "There's a maple leaf on its flag.")
     },
     {
       level: 35,
@@ -1183,7 +1186,7 @@
         { type: "text", content: "Herb used in pickles", sound: "DILL" },
         { type: "emoji", content: "⭕", sound: "OH" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It rolls up when it gets nervous.")
+      hints: buildLevelHints(4, "Give me a hint", "It rolls up when it gets nervous.", "Texas's armor-plated critter.")
     },
     {
       level: 36,
@@ -1196,7 +1199,7 @@
         { type: "big", content: "O", sound: "OH" },
         { type: "text", content: "Joint in the middle of your leg", sound: "KNEE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "The know-it-all of Gryffindor.")
+      hints: buildLevelHints(4, "Give me a hint", "The know-it-all of Gryffindor.", "Harry's smartest friend.")
     },
     {
       level: 37,
@@ -1209,7 +1212,7 @@
         { type: "text", content: "Grandma, informally", sound: "GRAN" },
         { type: "text", content: "Tag, you're ___!", sound: "IT" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Persephone's six-seed snack.")
+      hints: buildLevelHints(4, "Give me a hint", "Persephone's six-seed snack.", "Persephone ate six of its seeds.")
     },
     {
       level: 38,
@@ -1221,7 +1224,7 @@
         { type: "text", content: "Digit on your foot", sound: "TOE" },
         { type: "text", content: "Kitchen appliance for baking", sound: "OVEN" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "He kept composing after his hearing went.")
+      hints: buildLevelHints(3, "Give me a hint", "He kept composing after his hearing went.", "Da-da-da-DUM.")
     },
     {
       level: 39,
@@ -1234,7 +1237,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Opening in a fence", sound: "GATE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "What Sherlock does before the big reveal.")
+      hints: buildLevelHints(4, "Give me a hint", "What Sherlock does before the big reveal.", "Look into it, closely.")
     },
     {
       level: 40,
@@ -1246,7 +1249,7 @@
         { type: "text", content: "Icy region around the North Pole", sound: "ARCTIC" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "No country owns it.")
+      hints: buildLevelHints(3, "Give me a hint", "No country owns it.", "Penguins rule here.")
     },
     {
       level: 41,
@@ -1259,7 +1262,7 @@
         { type: "text", content: "Drink in small amounts", sound: "SIP" },
         { type: "emoji", content: "🫛", sound: "PEA" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Count your seconds with it.")
+      hints: buildLevelHints(4, "Give me a hint", "Count your seconds with it.", "Kids love spelling it out loud.")
     },
     {
       level: 42,
@@ -1271,7 +1274,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "struck", content: "LESS", sound: "MORE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "No nose, many enemies.")
+      hints: buildLevelHints(3, "Give me a hint", "No nose, many enemies.", "Even saying his name was too scary.")
     },
     {
       level: 43,
@@ -1283,7 +1286,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "struck", content: "OFF", sound: "ON" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Changes outfits without moving.")
+      hints: buildLevelHints(3, "Give me a hint", "Changes outfits without moving.", "A master of disguise with a long, sticky tongue.")
     },
     {
       level: 44,
@@ -1295,7 +1298,7 @@
         { type: "struck", content: "HEALTHY", sound: "SICK" },
         { type: "big", content: "L", sound: "EL" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Invented by accident when a boy left his soda out overnight.")
+      hints: buildLevelHints(3, "Give me a hint", "Invented by accident when a boy left his soda out overnight.", "Leaves your fingers sticky in July.")
     },
     {
       level: 45,
@@ -1307,7 +1310,7 @@
         { type: "emoji", content: "🥫", sound: "CAN" },
         { type: "big", content: "O", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "A mountain with a temper.")
+      hints: buildLevelHints(3, "Give me a hint", "A mountain with a temper.", "Pompeii's very bad day.")
     },
     {
       level: 46,
@@ -1319,7 +1322,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Walking stick", sound: "CANE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "The calmest spot is right in its eye.")
+      hints: buildLevelHints(3, "Give me a hint", "The calmest spot is right in its eye.", "It gets a human name every season.")
     },
     {
       level: 47,
@@ -1332,7 +1335,7 @@
         { type: "text", content: "Grammar Nazi's favorite word", sound: "THEIR" },
         { type: "emoji", content: "👁️", sound: "EYE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Holden's not-so-happy weekend in New York.")
+      hints: buildLevelHints(4, "Give me a hint", "Holden's not-so-happy weekend in New York.", "Holden Caulfield's story.")
     },
     {
       level: 48,
@@ -1344,7 +1347,7 @@
         { type: "big", content: "A", sound: "AH" },
         { type: "text", content: "Hot drink brewed from leaves", sound: "TEA" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "A black belt is the goal.")
+      hints: buildLevelHints(3, "Give me a hint", "A black belt is the goal.", "Wax on, wax off.")
     },
     {
       level: 49,
@@ -1358,7 +1361,7 @@
         { type: "big", content: "S", sound: "S" },
         { type: "text", content: "Cookie brand in a green bag", sound: "TATES" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "Fifty make one.")
+      hints: buildLevelHints(5, "Give me a hint", "Fifty make one.", "Fifty stars on one flag.")
     },
     {
       level: 50,
@@ -1370,7 +1373,7 @@
         { type: "text", content: "A digit on your foot, unlike a finger", sound: "TOE" },
         { type: "big", content: "S", sound: "S" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "They leave your fingertips orange.")
+      hints: buildLevelHints(3, "Give me a hint", "They leave your fingertips orange.", "Leaves orange dust on your fingers.")
     },
     {
       level: 51,
@@ -1382,7 +1385,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "The ___ of the project", sound: "SCOPE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Reach for the stars without leaving your yard.")
+      hints: buildLevelHints(3, "Give me a hint", "Reach for the stars without leaving your yard.", "Galileo pointed one at the sky.")
     },
     {
       level: 52,
@@ -1394,7 +1397,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Vision, one of the five senses", sound: "SIGHT" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "A poor family moves into a rich one, in Korean.")
+      hints: buildLevelHints(3, "Give me a hint", "A poor family moves into a rich one, in Korean.", "2019's Best Picture winner.")
     },
     {
       level: 53,
@@ -1407,7 +1410,7 @@
         { type: "emoji", content: "🏈", sound: "THROWN" },
         { type: "big", content: "S", sound: "S" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Everyone wants the iron chair.")
+      hints: buildLevelHints(4, "Give me a hint", "Everyone wants the iron chair.", "Winter is coming.")
     },
     {
       level: 54,
@@ -1419,7 +1422,7 @@
         { type: "struck", content: "NIGHT", sound: "DAY" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "She goes by one name, like Cher.")
+      hints: buildLevelHints(3, "Give me a hint", "She goes by one name, like Cher.", "She played MJ to Tom Holland's web-slinger.")
     },
     {
       level: 55,
@@ -1431,7 +1434,7 @@
         { type: "big", content: "K", sound: "K" },
         { type: "emoji", content: "🤧", sound: "ACHOO" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It mostly just says its own name.")
+      hints: buildLevelHints(3, "Give me a hint", "It mostly just says its own name.", "A yellow electric mouse from a Nintendo series.")
     },
     {
       level: 56,
@@ -1445,7 +1448,7 @@
         { type: "emoji", content: "2️⃣", sound: "TWO" },
         { type: "text", content: "\"I'm a ___ bit tired\"", sound: "WEE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "A five-inch chef under a hat.")
+      hints: buildLevelHints(4, "Give me a hint", "A five-inch chef under a hat.", "Anyone can cook.")
     },
     {
       level: 57,
@@ -1457,7 +1460,7 @@
         { type: "text", content: "Bump on a toad's skin", sound: "WART" },
         { type: "big", content: "S", sound: "S" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Platform 9¾ leads here.")
+      hints: buildLevelHints(3, "Give me a hint", "Platform 9¾ leads here.", "Here, a talking hat picks your house.")
     },
     {
       level: 58,
@@ -1469,7 +1472,7 @@
         { type: "struck", content: "FRONT", sound: "BACK" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "A walking carpet and the best co-pilot.")
+      hints: buildLevelHints(3, "Give me a hint", "A walking carpet and the best co-pilot.", "He roars; he doesn't talk.")
     },
     {
       level: 59,
@@ -1482,7 +1485,7 @@
         { type: "emoji", content: "🥱", sound: "YAWN" },
         { type: "text", content: "\"___ cheese!\"", sound: "SAY" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "Sasha Fierce's alter ego, or the other way around.")
+      hints: buildLevelHints(3, "Give me a hint", "Sasha Fierce's alter ego, or the other way around.", "Destiny's Child's breakout star.")
     },
     {
       level: 60,
@@ -1496,7 +1499,7 @@
         { type: "struck", content: "OUT", sound: "IN" },
         { type: "big", content: "S", sound: "S" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "Eleventy-one at his birthday party.")
+      hints: buildLevelHints(5, "Give me a hint", "Eleventy-one at his birthday party.", "He went there and back again.")
     },
     {
       level: 61,
@@ -1510,7 +1513,7 @@
         { type: "big", content: "A", sound: "AH" },
         { type: "emoji", content: "🌙", sound: "MOON" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "His curse made headlines in the 1920s.")
+      hints: buildLevelHints(4, "Give me a hint", "His curse made headlines in the 1920s.", "A boy king with a golden mask.")
     },
     {
       level: 62,
@@ -1524,7 +1527,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "struck", content: "YES", sound: "NO" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Named after the color of a monk's robe.")
+      hints: buildLevelHints(4, "Give me a hint", "Named after the color of a monk's robe.", "Foam art lives on top of it.")
     },
     {
       level: 63,
@@ -1538,7 +1541,7 @@
         { type: "text", content: "City of Angels, for short", sound: "LA" },
         { type: "emoji", content: "😈", sound: "DEVIL" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Ninety-nine puppies short of a coat.")
+      hints: buildLevelHints(4, "Give me a hint", "Ninety-nine puppies short of a coat.", "She had a thing for spotted coats.")
     },
     {
       level: 64,
@@ -1551,7 +1554,7 @@
         { type: "text", content: "Annoy, get on your nerves", sound: "IRK" },
         { type: "emoji", content: "🔑", sound: "KEY" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Walter White cooked here.")
+      hints: buildLevelHints(4, "Give me a hint", "Walter White cooked here.", "Bugs Bunny should have taken a left turn here.")
     },
     {
       level: 65,
@@ -1564,7 +1567,7 @@
         { type: "emoji", content: "👼", sound: "ANGEL" },
         { type: "emoji", content: "⭕", sound: "OH" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "The pizza-loving turtle borrowed his name.")
+      hints: buildLevelHints(4, "Give me a hint", "The pizza-loving turtle borrowed his name.", "He painted a ceiling lying on his back.")
     },
     {
       level: 66,
@@ -1577,7 +1580,7 @@
         { type: "emoji", content: "8️⃣", sound: "EIGHT" },
         { type: "text", content: "Paddle for a rowboat", sound: "OAR" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "See you later...")
+      hints: buildLevelHints(4, "Give me a hint", "See you later...", "A big, toothy reptile that lives in Florida swamps.")
     },
     {
       level: 67,
@@ -1591,7 +1594,7 @@
         { type: "text", content: "Poles clowns walk on", sound: "STILTS" },
         { type: "text", content: "Next of ___", sound: "KIN" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Name him and you keep your baby.")
+      hints: buildLevelHints(4, "Give me a hint", "Name him and you keep your baby.", "Guess his name and you win.")
     },
     {
       level: 68,
@@ -1604,7 +1607,7 @@
         { type: "big", content: "N", sound: "N" },
         { type: "text", content: "Tic-tac-___", sound: "TOE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "A Gold Rush town that ended up running the state.")
+      hints: buildLevelHints(4, "Give me a hint", "A Gold Rush town that ended up running the state.", "Not LA, not San Francisco: it's the capital.")
     },
     {
       level: 69,
@@ -1618,7 +1621,7 @@
         { type: "emoji", content: "⭕", sound: "OH" },
         { type: "text", content: "___ Armstrong, first man on the moon", sound: "NEIL" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Seven foot one, size-22 shoes.")
+      hints: buildLevelHints(4, "Give me a hint", "Seven foot one, size-22 shoes.", "A 7-footer who also sells a lot of pizza.")
     },
     {
       level: 70,
@@ -1631,7 +1634,7 @@
         { type: "text", content: "What ghosts do to a house", sound: "HAUNT" },
         { type: "struck", content: "THEM", sound: "US" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "A real person, reimagined by Disney at Jamestown.")
+      hints: buildLevelHints(4, "Give me a hint", "A real person, reimagined by Disney at Jamestown.", "She sang about the colors of the wind.")
     },
     {
       level: 71,
@@ -1646,7 +1649,7 @@
         { type: "text", content: "How muscles feel after a workout", sound: "SORE" },
         { type: "struck", content: "THEM", sound: "US" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "Tiny arms, huge reputation.")
+      hints: buildLevelHints(5, "Give me a hint", "Tiny arms, huge reputation.", "The most famous meat-eating dinosaur of all.")
     },
     {
       level: 72,
@@ -1660,7 +1663,7 @@
         { type: "big", content: "G", sound: "G" },
         { type: "text", content: "Where your leg bends", sound: "KNEE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It started out making tractors.")
+      hints: buildLevelHints(4, "Give me a hint", "It started out making tractors.", "Its logo is a raging bull.")
     },
     {
       level: 73,
@@ -1673,7 +1676,7 @@
         { type: "text", content: "Mind your ___ business", sound: "OWN" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "Gaudí left it unfinished.")
+      hints: buildLevelHints(4, "Give me a hint", "Gaudí left it unfinished.", "Messi's old club calls it home.")
     },
     {
       level: 74,
@@ -1686,7 +1689,7 @@
         { type: "text", content: "Dried grass fed to horses", sound: "HAY" },
         { type: "emoji", content: "🔫", sound: "GUN" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "LEGO's home country's capital.")
+      hints: buildLevelHints(4, "Give me a hint", "LEGO's home country's capital.", "The Little Mermaid statue sits here.")
     },
     {
       level: 75,
@@ -1700,7 +1703,7 @@
         { type: "text", content: "Steal from", sound: "ROB" },
         { type: "emoji", content: "🐝", sound: "BEE" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "From an Aussie soap all the way to Barbieland.")
+      hints: buildLevelHints(5, "Give me a hint", "From an Aussie soap all the way to Barbieland.", "Harley Quinn on screen, and later a famous doll.")
     }
   ];
 
@@ -1987,6 +1990,8 @@
       revealedClueIdx: new Set(),
       hintsUsedIdx: new Set(),
       hintText: null,
+      hintText2: null,
+      secondHintUsed: false,
       categoryRevealed: false,
       shake: false,
       startTime: Date.now(),
@@ -2309,7 +2314,7 @@
         progress.results[src.difficulty] = {
           solved: !!state.play.solved,
           ms: state.play.elapsedMs || 0,
-          hints: state.play.hintsUsedIdx.size + (state.play.categoryRevealed ? 1 : 0)
+          hints: hintTapCount(state.play) + (state.play.categoryRevealed ? 1 : 0)
         };
       }
       progress[src.difficulty] = "complete";
@@ -2389,12 +2394,24 @@
     render();
   }
 
+  // Every hint tap counts, including the second tap on "Give me a hint".
+  function hintTapCount(play){ return play.hintsUsedIdx.size + (play.secondHintUsed ? 1 : 0); }
+  function hintTotal(puzzle){ return puzzle.hints.length + (puzzle.hints.some(function(h){ return h.ci === -1 && h.text2; }) ? 1 : 0); }
+
   function useHint(hintIndex){
     const play = state.play;
     if (!play || play.solved || play.revealedAnswer) return;
-    if (play.hintsUsedIdx.has(hintIndex)) return;
     const hint = play.puzzle.hints[hintIndex];
     if (!hint) return;
+    if (play.hintsUsedIdx.has(hintIndex)) {
+      // Second tap on "Give me a hint": the clearer second hint.
+      if (hint.ci === -1 && hint.text2 && !play.secondHintUsed) {
+        play.secondHintUsed = true;
+        play.hintText2 = hint.text2;
+        render();
+      }
+      return;
+    }
 
     play.hintsUsedIdx.add(hintIndex);
 
@@ -2826,8 +2843,12 @@
     if (!solvedOrRevealed) {
       let hintBtns = "";
       puzzle.hints.forEach(function(hint, i){
-        const used = play.hintsUsedIdx.has(i);
+        let used = play.hintsUsedIdx.has(i);
         let label = hint.label;
+        if (used && hint.ci === -1 && hint.text2 && !play.secondHintUsed) {
+          used = false;
+          label = "Give me a second hint";
+        }
         if (used) {
           if (hint.ci >= 0) {
             const clue = puzzle.clues[hint.ci];
@@ -2846,10 +2867,11 @@
         '<div class="card hints-card">' +
           '<div class="hints-head">' +
             '<h3>Hints</h3>' +
-            '<span class="hints-counter">Used <b>' + play.hintsUsedIdx.size + '</b> / ' + puzzle.hints.length + '</span>' +
+            '<span class="hints-counter">Used <b>' + hintTapCount(play) + '</b> / ' + hintTotal(puzzle) + '</span>' +
           '</div>' +
           '<div class="hint-grid">' + hintBtns + '</div>' +
           (play.hintText ? '<div class="hint-revealed-text">' + escapeHtml(play.hintText) + '</div>' : '') +
+          (play.hintText2 ? '<div class="hint-revealed-text hint-second">' + escapeHtml(play.hintText2) + '</div>' : '') +
         '</div>';
     }
 
@@ -2858,7 +2880,7 @@
       // Revealing the category is its own hint-like assist, even though it's
       // a separate button from the Hints panel — count it toward the total
       // shown at the end.
-      const hintCount = play.hintsUsedIdx.size + (play.categoryRevealed ? 1 : 0);
+      const hintCount = hintTapCount(play) + (play.categoryRevealed ? 1 : 0);
       completionModal =
         '<div class="modal-backdrop">' +
           '<div class="modal-card">' +

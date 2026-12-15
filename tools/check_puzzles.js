@@ -113,9 +113,15 @@ function check(entry, all) {
   // retired "Reveal all sounds" hint must not come back.
   (p.hints || []).forEach(h => {
     if (h.ci === -2) errors.push('has a "Reveal all sounds" hint (retired; remove it)');
-    if (h.ci === -1 && h.text) {
-      const hw = words(h.text).map(w => norm(w));
-      answerWords.filter(w => w.length > 2 && !STOPWORDS.includes(w) && hw.includes(w)).forEach(w => errors.push('"Give me a hint" text names the answer word ' + w + ': "' + h.text + '"'));
+    if (h.ci === -1) {
+      // Two levels on one button: a cryptic first hint, then a clearer one.
+      if (!h.text) errors.push('"Give me a hint" has no first (cryptic) hint text');
+      if (!h.text2) errors.push('"Give me a hint" has no second (clearer) hint, text2');
+      [['first', h.text], ['second', h.text2]].forEach(([which, t]) => {
+        if (!t) return;
+        const hw = words(t).map(w => norm(w));
+        answerWords.filter(w => w.length > 2 && !STOPWORDS.includes(w) && hw.includes(w)).forEach(w => errors.push('the ' + which + ' hint names the answer word ' + w + ': "' + t + '"'));
+      });
     }
   });
   // ANSWER (18)
