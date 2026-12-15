@@ -284,9 +284,14 @@
   .pack-card.current{border-color:rgba(200,241,53,0.45);box-shadow:0 0 0 1px rgba(200,241,53,0.15);}
   .pack-card.done{border-color:rgba(61,220,132,0.35);}
   .pack-glyph{
-    width:52px;height:52px;flex:0 0 auto;border-radius:14px;
-    background:var(--elev-2);display:flex;align-items:center;justify-content:center;font-size:26px;
+    width:64px;height:64px;flex:0 0 auto;
+    display:flex;align-items:center;justify-content:center;position:relative;
   }
+  .pack-glyph svg{width:64px;height:64px;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,0.45));}
+  .pack-card.locked .pack-glyph svg{filter:grayscale(1) brightness(0.55);}
+  .pack-lock{position:absolute;right:-2px;bottom:-2px;width:24px;height:24px;border-radius:50%;
+    background:var(--elev-3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:12px;}
+  .pack-badge-sm svg{width:38px;height:38px;display:block;}
   .pack-body{flex:1;min-width:0;}
   .pack-title{font-family:var(--font-head);font-weight:700;font-size:16px;margin-bottom:2px;}
   .pack-num{font-family:var(--font-head);font-weight:800;font-size:22px;color:var(--accent);}
@@ -1802,11 +1807,39 @@
      run easy -> medium -> hard, so each pack ramps up to its hardest levels
      at the end (neighbouring levels avoid sharing a category where they
      can). Packs have plain names, never themes, so they can't give answers
-     away. Pack 1 is always open; each later pack opens once PACK_UNLOCK
-     levels of the pack before it are solved (or as soon as the player has
+     away. Packs are tiers (Bronze, Silver, Gold, Platinum, Diamond); all
+     are shown, Bronze is open, and each later tier opens once the whole
+     tier before it is solved (or as soon as the player has
      solved anything in it). Finishing a pack earns its star. */
   const PACK_SIZE = 15;
-  const PACK_UNLOCK = 10;
+  const PACK_TIERS = [
+    { name: "Bronze",   light: "#f3c79b", mid: "#c9824a", dark: "#7a4520" },
+    { name: "Silver",   light: "#ffffff", mid: "#c3cad4", dark: "#6c7683" },
+    { name: "Gold",     light: "#fff2a8", mid: "#f2c230", dark: "#9a6b06" },
+    { name: "Platinum", light: "#f4fbff", mid: "#a9d6e5", dark: "#4f7d8f" },
+    { name: "Diamond",  light: "#e9fbff", mid: "#5fd4ff", dark: "#2a5bd7" }
+  ];
+  function tierOf(idx){ return PACK_TIERS[idx] || { name: "Bonus " + (idx - PACK_TIERS.length + 1), light: "#f0e6ff", mid: "#a78bfa", dark: "#5b3fc4" }; }
+  // Badge for a tier: a medal (shield) in the tier's metal, with a star;
+  // Diamond gets a cut gem instead of the star.
+  function packBadgeSvg(idx){
+    const t = tierOf(idx), id = "tg" + idx;
+    const gem = idx === 4
+      ? '<path d="M22 27 L28 21 H36 L42 27 L32 41 Z" fill="#ffffff" opacity="0.92"/><path d="M22 27 H42 M28 21 L32 27 L36 21 M32 27 L32 41" stroke="' + t.dark + '" stroke-width="1.4" fill="none" stroke-linejoin="round"/>'
+      : '<path d="M32 18 L35.5 26.2 L44.4 26.9 L37.6 32.7 L39.7 41.4 L32 36.7 L24.3 41.4 L26.4 32.7 L19.6 26.9 L28.5 26.2 Z" fill="#ffffff" opacity="0.92"/>';
+    return (
+      '<svg viewBox="0 0 64 64" aria-hidden="true">' +
+        '<defs><linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1">' +
+          '<stop offset="0" stop-color="' + t.light + '"/><stop offset="0.5" stop-color="' + t.mid + '"/><stop offset="1" stop-color="' + t.dark + '"/>' +
+        '</linearGradient></defs>' +
+        '<path d="M22 46 L16 62 L24 58 L28 63 L32 50 Z" fill="' + t.dark + '"/>' +
+        '<path d="M42 46 L48 62 L40 58 L36 63 L32 50 Z" fill="' + t.dark + '"/>' +
+        '<path d="M32 3 L54 11 V30 C54 44 44 52 32 57 C20 52 10 44 10 30 V11 Z" fill="url(#' + id + ')" stroke="' + t.dark + '" stroke-width="2"/>' +
+        '<path d="M32 9 L48 15 V30 C48 40 41 46 32 50 C23 46 16 40 16 30 V15 Z" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5"/>' +
+        gem +
+      '</svg>'
+    );
+  }
   const DIFF_RANK = { easy: 0, medium: 1, hard: 2 };
   let packCache = null;
   function buildClassicPacks(){
@@ -1839,7 +1872,7 @@
           }
         }
       }
-      return { idx: idx, name: "Pack " + (idx + 1), levels: ordered };
+      return { idx: idx, name: tierOf(idx).name, levels: ordered };
     });
   }
   function classicPacks(){
@@ -1862,7 +1895,9 @@
       pk.total = pk.levels.length;
       pk.complete = pk.solved === pk.total;
       const prev = packs[i - 1];
-      pk.unlocked = i === 0 || pk.solved > 0 || (prev.unlocked && prev.solved >= Math.min(PACK_UNLOCK, prev.total));
+      // Open: the first tier, any tier the player has already played in
+      // (keeps older progress reachable), or the tier after a finished one.
+      pk.unlocked = i === 0 || pk.solved > 0 || (prev.unlocked && prev.complete);
       pk.next = pk.levels.find(function(l){ return !done.has(l.answer); }) || null;
     });
     return packs;
@@ -2577,7 +2612,8 @@
         render();
       } else if (unlockedAfter > unlockedBefore) {
         // A new pack just opened: show it off on the packs screen.
-        state.classicBanner = "🔓 " + packsNow[unlockedAfter - 1].name + " unlocked!";
+        const doneTier = packsNow[packIndexOfLevel(src.level)];
+        state.classicBanner = "★ " + doneTier.name + " complete! " + packsNow[unlockedAfter - 1].name + " is now unlocked.";
         goClassicSelect();
       } else {
         // Next unsolved level in this pack (after this one, then wrapping),
@@ -2758,11 +2794,11 @@
         '<p>A hand-made puzzle from Phoneticle\'s creator. Sound out the clues, say them out loud, and guess the answer.</p>' +
       '</div>' +
       '<div class="mode-grid">' +
-        '<div class="mode-card" data-action="continue-classic">' +
+        '<div class="mode-card" data-action="go-classic">' +
           '<span class="glyph">🧩</span>' +
           '<h3>Classic Mode</h3>' +
-          '<p>' + CLASSIC_LEVELS.length + ' handcrafted levels in ' + classicPacks().length + ' packs. Finish a pack to earn its star and unlock the next.</p>' +
-          '<div class="progress-mini">' + (classicDone ? classicDone + ' / ' + CLASSIC_LEVELS.length + ' solved &middot; Continue &rarr;' : 'Start playing &rarr;') + '</div>' +
+          '<p>' + CLASSIC_LEVELS.length + ' handcrafted levels in ' + classicPacks().length + ' packs, Bronze to Diamond. Finish a pack to earn its star and unlock the next.</p>' +
+          '<div class="progress-mini">' + (classicDone ? classicDone + ' / ' + CLASSIC_LEVELS.length + ' solved &middot; ' + classicPackStatus(progress).filter(function(p){ return p.complete; }).length + ' &#9733;' : 'Start with Bronze &rarr;') + '</div>' +
         '</div>' +
         '<div class="mode-card" data-action="go-daily">' +
           '<span class="glyph">🔤</span>' +
@@ -2806,11 +2842,11 @@
       else if (next && packIndexOfLevel(next) === i) cls += " current";
       const prev = packs[i - 1];
       const sub = !pk.unlocked
-        ? "&#128274; Solve " + Math.max(0, Math.min(PACK_UNLOCK, prev.total) - prev.solved) + " more in " + escapeHtml(prev.name) + " to unlock"
-        : pk.complete ? "Complete! Star earned." : "Starts easier, ends with its hardest levels.";
+        ? "&#128274; Finish " + escapeHtml(prev.name) + " to unlock"
+        : pk.complete ? "Complete! Star earned." : (pk.solved ? "Keep going: " + (pk.total - pk.solved) + " to go" : "Open. Tap to see its levels.");
       cards +=
         '<div class="' + cls + '"' + (pk.unlocked ? ' data-action="open-pack" data-pack="' + i + '"' : '') + '>' +
-          '<div class="pack-glyph">' + (pk.unlocked ? '<span class="pack-num">' + (i + 1) + '</span>' : "&#128274;") + '</div>' +
+          '<div class="pack-glyph">' + packBadgeSvg(i) + (pk.unlocked ? '' : '<span class="pack-lock">&#128274;</span>') + '</div>' +
           '<div class="pack-body">' +
             '<div class="pack-title">' + escapeHtml(pk.name) + '</div>' +
             '<div class="pack-sub">' + sub + '</div>' +
@@ -2828,7 +2864,7 @@
       '<div class="section-head"><h2>Classic Mode</h2><span class="pack-stars" style="font-size:14px;" aria-label="' + stars + ' of ' + packs.length + ' stars">&#9733; ' + stars + ' / ' + packs.length + '</span></div>' +
       banner + cont +
       '<div class="pack-list">' + cards + '</div>' +
-      '<div class="empty-note" style="margin-top:16px;">Solve ' + PACK_UNLOCK + ' levels in a pack to open the next one. Finish a pack to earn its star.</div>'
+      '<div class="empty-note" style="margin-top:16px;">Finish a pack to earn its star and unlock the next tier. Each pack starts easier and ends with its hardest levels.</div>'
     );
   }
 
@@ -2855,7 +2891,7 @@
         '<button class="icon-btn" data-action="go-classic">&larr; All packs</button>' +
         '<span class="pack-stars">' + (pk.complete ? "&#9733;" : '<span class="off">&#9733;</span>') + '</span>' +
       '</div>' +
-      '<div class="section-head"><h2>' + escapeHtml(pk.name) + '</h2><span class="pack-count">' + pk.solved + '/' + pk.total + ' solved</span></div>' +
+      '<div class="section-head"><h2 style="display:flex;align-items:center;gap:10px;"><span class="pack-badge-sm">' + packBadgeSvg(pk.idx) + '</span>' + escapeHtml(pk.name) + '</h2><span class="pack-count">' + pk.solved + '/' + pk.total + ' solved</span></div>' +
       '<div class="empty-note" style="margin-top:-10px;margin-bottom:16px;">Starts easier and builds to the hardest levels at the end. Dots show difficulty: <span class="tile-dot easy" style="display:inline-block"></span> easy, <span class="tile-dot medium" style="display:inline-block"></span> medium, <span class="tile-dot hard" style="display:inline-block"></span> hard.</div>' +
       '<div class="level-tiles">' + tiles + '</div>'
     );
@@ -3346,7 +3382,7 @@
         '</ul>' +
         '<b style="font-size:13px;">Modes</b>' +
         '<ul style="color:var(--text-dim);font-size:13.5px;line-height:1.8;padding-left:20px;margin:8px 0 0;">' +
-          '<li><b style="color:var(--text);">Classic</b> — ' + CLASSIC_LEVELS.length + ' handcrafted levels in packs of ' + PACK_SIZE + '. Each pack starts easier and ends with its hardest levels. Solve ' + PACK_UNLOCK + ' in a pack to unlock the next, and finish a pack to earn its star.</li>' +
+          '<li><b style="color:var(--text);">Classic</b> — ' + CLASSIC_LEVELS.length + ' handcrafted levels in 5 packs: Bronze, Silver, Gold, Platinum and Diamond. Each pack starts easier and ends with its hardest levels. Finish a pack to earn its star and unlock the next.</li>' +
           '<li><b style="color:var(--text);">Author\'s Daily Puzzle</b> — hand-made by Phoneticle\'s creator. The newest one is always waiting on the home screen.</li>' +
           '<li><b style="color:var(--text);">Daily Warm-Ups</b> — 3 fresh puzzles every day (easy, medium, hard), solved in order. Resets at midnight Eastern.</li>' +
         '</ul>' +
