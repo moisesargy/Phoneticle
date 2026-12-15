@@ -4,7 +4,6 @@ function buildHints(n, hintText) {
   const hints = [];
   for (let i = 0; i < n; i++) hints.push({ label: "Reveal clue " + (i + 1) + " sound", ci: i });
   hints.push({ label: "Give me a hint", ci: -1, text: hintText });
-  hints.push({ label: "Reveal all sounds", ci: -2 });
   return hints;
 }
 function pz(answer, category, difficulty, clues, hint) {

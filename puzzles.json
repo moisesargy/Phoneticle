@@ -38,11 +38,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's a violent, spinning funnel of wind."
-      },
-      {
-        "label": "Reveal all sounds",
-        "ci": -2
+        "text": "It starts with \"T\" and has 7 letters."
       }
     ]
   },
@@ -83,11 +79,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the U.S. state whose capital is Little Rock."
-      },
-      {
-        "label": "Reveal all sounds",
-        "ci": -2
+        "text": "It starts with \"A\" and has 8 letters."
       }
     ]
   },
@@ -137,11 +129,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It's the woman who led enslaved people to freedom on the Underground Railroad."
-      },
-      {
-        "label": "Reveal all sounds",
-        "ci": -2
+        "text": "Two words, starting with \"H\" and \"T\"."
       }
     ]
   }

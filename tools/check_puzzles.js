@@ -109,6 +109,15 @@ function check(entry, all) {
       });
     }
   }
+  // HINTS: "Give me a hint" is an oblique nudge, never the answer; and the
+  // retired "Reveal all sounds" hint must not come back.
+  (p.hints || []).forEach(h => {
+    if (h.ci === -2) errors.push('has a "Reveal all sounds" hint (retired; remove it)');
+    if (h.ci === -1 && h.text) {
+      const hw = words(h.text).map(w => norm(w));
+      answerWords.filter(w => w.length > 2 && !STOPWORDS.includes(w) && hw.includes(w)).forEach(w => errors.push('"Give me a hint" text names the answer word ' + w + ': "' + h.text + '"'));
+    }
+  });
   // ANSWER (18)
   if (!p.category || VAGUE_CATEGORIES.includes(String(p.category).toLowerCase())) errors.push('category "' + p.category + '" is too vague');
   // TILES (7)

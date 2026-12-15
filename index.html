@@ -748,7 +748,6 @@
 
   function h(clueIdx, label){ return { label, ci: clueIdx }; }
   function textHint(label, text){ return { label, ci: -1, text }; }
-  function allHint(){ return { label: "Reveal all sounds", ci: -2 }; }
 
   function buildLevelHints(clueCount, flavorLabel, flavorText){
     const hints = [];
@@ -756,7 +755,6 @@
       hints.push(h(i, "Reveal clue " + (i+1) + " sound"));
     }
     hints.push(textHint(flavorLabel, flavorText));
-    hints.push(allHint());
     return hints;
   }
 
@@ -771,7 +769,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Actor Gibson's first name", sound: "MEL" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a chewy, golden-brown candy made from melted sugar.")
+      hints: buildLevelHints(3, "Give me a hint", "Sometimes salted, often drizzled.")
     },
     {
       level: 2,
@@ -783,7 +781,7 @@
         { type: "text", content: "Get ___ of it", sound: "RID" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the U.S. state shaped like a peninsula, home to Disney World and Miami.")
+      hints: buildLevelHints(3, "Give me a hint", "Retirees and theme parks both love it here.")
     },
     {
       level: 3,
@@ -796,7 +794,7 @@
         { type: "text", content: "Actor Gibson's first name", sound: "MEL" },
         { type: "struck", content: "OFF", sound: "ON" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's a large, juicy summer fruit with a green rind and red flesh.")
+      hints: buildLevelHints(4, "Give me a hint", "Seed-spitting contests start with one.")
     },
     {
       level: 4,
@@ -808,7 +806,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Run with long, easy strides", sound: "LOPE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a fast, horned grazing animal found in Africa.")
+      hints: buildLevelHints(3, "Give me a hint", "A lion's lunch that can really sprint.")
     },
     {
       level: 5,
@@ -820,7 +818,7 @@
         { type: "struck", content: "SUBTRACT", sound: "ADD" },
         { type: "big", content: "O", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the U.S. state home to the Rocky Mountains.")
+      hints: buildLevelHints(3, "Give me a hint", "Its capital is exactly a mile high.")
     },
     {
       level: 6,
@@ -832,7 +830,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Monday, abbreviated", sound: "MON" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a warm, reddish-brown spice often sprinkled on toast.")
+      hints: buildLevelHints(3, "Give me a hint", "Smells like holiday baking.")
     },
     {
       level: 7,
@@ -844,7 +842,7 @@
         { type: "struck", content: "PRO", sound: "CON" },
         { type: "text", content: "A wrongdoing", sound: "SIN" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the U.S. state famous for cheese and dairy farms.")
+      hints: buildLevelHints(3, "Give me a hint", "Its football fans wear cheese on their heads.")
     },
     {
       level: 8,
@@ -856,7 +854,7 @@
         { type: "big", content: "D", sound: "DEE" },
         { type: "emoji", content: "🐛", sound: "BUG" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a small red beetle with black spots.")
+      hints: buildLevelHints(3, "Give me a hint", "Gardeners love this spotted helper.")
     },
     {
       level: 9,
@@ -868,7 +866,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "To use your eyes", sound: "SEE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the U.S. state home to Nashville and Memphis, birthplace of country music.")
+      hints: buildLevelHints(3, "Give me a hint", "Country music and whiskey both call it home.")
     },
     {
       level: 10,
@@ -880,7 +878,7 @@
         { type: "text", content: "Barney's best friend on The Flintstones", sound: "FRED" },
         { type: "big", content: "O", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a creamy white pasta sauce made with butter and parmesan.")
+      hints: buildLevelHints(3, "Give me a hint", "Fettuccine's favorite partner.")
     },
     {
       level: 11,
@@ -892,7 +890,7 @@
         { type: "emoji", content: "🔑", sound: "KEY" },
         { type: "text", content: "Digit on your foot", sound: "TOE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a tiny flying insect whose bite leaves an itchy bump.")
+      hints: buildLevelHints(3, "Give me a hint", "It's why you slap your own arm on summer nights.")
     },
     {
       level: 12,
@@ -904,7 +902,7 @@
         { type: "struck", content: "LOW", sound: "HIGH" },
         { type: "emoji", content: "⭕", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the U.S. state home to Cleveland and Cincinnati.")
+      hints: buildLevelHints(3, "Give me a hint", "Home of the Rock and Roll Hall of Fame.")
     },
     {
       level: 13,
@@ -916,7 +914,7 @@
         { type: "text", content: "Chinese dynasty famous for vases", sound: "MING" },
         { type: "struck", content: "STOP", sound: "GO" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a tall pink wading bird known for standing on one leg.")
+      hints: buildLevelHints(3, "Give me a hint", "It's pink because of what it eats.")
     },
     {
       level: 14,
@@ -928,7 +926,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "text", content: "Digit on your foot", sound: "TOE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a Mexican dish of a tortilla wrapped around rice, beans, and meat.")
+      hints: buildLevelHints(3, "Give me a hint", "A meal you hold like a baby and eat.")
     },
     {
       level: 15,
@@ -940,7 +938,7 @@
         { type: "struck", content: "YES", sound: "NO" },
         { type: "text", content: "Achy after a workout", sound: "SORE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's an ancient reptile that went extinct millions of years ago.")
+      hints: buildLevelHints(3, "Give me a hint", "Museums keep its bones on display.")
     },
     {
       level: 16,
@@ -953,7 +951,7 @@
         { type: "text", content: "A no-parking ___", sound: "ZONE" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the U.S. state home to the Grand Canyon.")
+      hints: buildLevelHints(4, "Give me a hint", "Hot, dry, and home to a very big hole.")
     },
     {
       level: 17,
@@ -965,7 +963,7 @@
         { type: "text", content: "Obtain, receive", sound: "GET" },
         { type: "big", content: "E", sound: "EE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a long, thin type of pasta often served with tomato sauce.")
+      hints: buildLevelHints(3, "Give me a hint", "Lady and the Tramp shared one strand.")
     },
     {
       level: 18,
@@ -977,7 +975,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "emoji", content: "📱", sound: "PHONE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a device you use to talk to someone far away.")
+      hints: buildLevelHints(3, "Give me a hint", "Kids whisper a message down a line in a game named after it.")
     },
     {
       level: 19,
@@ -989,7 +987,7 @@
         { type: "text", content: "Actor Gibson's first name", sound: "MEL" },
         { type: "struck", content: "HIGH", sound: "LOW" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a squishy white treat you roast over a campfire.")
+      hints: buildLevelHints(3, "Give me a hint", "A campfire treat that catches fire if you're not careful.")
     },
     {
       level: 20,
@@ -1001,7 +999,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Slice with scissors", sound: "CUT" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a small U.S. state in New England, home to Yale University.")
+      hints: buildLevelHints(3, "Give me a hint", "Squeezed between New York and Massachusetts.")
     },
     {
       level: 21,
@@ -1013,7 +1011,7 @@
         { type: "big", content: "Z", sound: "Z" },
         { type: "emoji", content: "🎨", sound: "ART" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the Austrian child-prodigy composer who wrote symphonies as a kid.")
+      hints: buildLevelHints(3, "Give me a hint", "A famous Amadeus.")
     },
     {
       level: 22,
@@ -1025,7 +1023,7 @@
         { type: "big", content: "T", sound: "T" },
         { type: "struck", content: "INTERESTED", sound: "BORED" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's something you write on with a dry-erase marker.")
+      hints: buildLevelHints(3, "Give me a hint", "Teachers need a special marker for it.")
     },
     {
       level: 23,
@@ -1038,7 +1036,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "struck", content: "OUT", sound: "IN" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's a famous reality-TV family surname.")
+      hints: buildLevelHints(4, "Give me a hint", "A family famous for being famous.")
     },
     {
       level: 24,
@@ -1051,7 +1049,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Cinderella's chubby mouse friend", sound: "GUS" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's a long green vegetable known for what it does to the smell of your urine.")
+      hints: buildLevelHints(4, "Give me a hint", "Green spears, often grilled.")
     },
     {
       level: 25,
@@ -1063,7 +1061,7 @@
         { type: "text", content: "Home ___ with the flu", sound: "SICK" },
         { type: "big", content: "L", sound: "EL" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a two-wheeled ride you pedal.")
+      hints: buildLevelHints(3, "Give me a hint", "The training wheels come off eventually.")
     },
     {
       level: 26,
@@ -1075,7 +1073,7 @@
         { type: "text", content: "___ in your shirt", sound: "TUCK" },
         { type: "emoji", content: "🔑", sound: "KEY" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the U.S. state famous for fried chicken and the Kentucky Derby.")
+      hints: buildLevelHints(3, "Give me a hint", "Bourbon and horse races.")
     },
     {
       level: 27,
@@ -1087,7 +1085,7 @@
         { type: "text", content: "Zodiac sign of the lion", sound: "LEO" },
         { type: "emoji", content: "📁", sound: "FILE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a word for someone who loves and collects books.")
+      hints: buildLevelHints(3, "Give me a hint", "Their shelves are never full enough.")
     },
     {
       level: 28,
@@ -1099,7 +1097,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Column holding up a building", sound: "PILLAR" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a crawling insect larva that transforms into a butterfly or moth.")
+      hints: buildLevelHints(3, "Give me a hint", "A very hungry one starred in a picture book.")
     },
     {
       level: 29,
@@ -1111,7 +1109,7 @@
         { type: "text", content: "Young boy", sound: "LAD" },
         { type: "struck", content: "OUT", sound: "IN" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a street urchin who finds a magic lamp with a genie inside.")
+      hints: buildLevelHints(3, "Give me a hint", "His best friend lives in a lamp.")
     },
     {
       level: 30,
@@ -1124,7 +1122,7 @@
         { type: "text", content: "The loud sound a donkey makes", sound: "BRAY" },
         { type: "text", content: "Give the cold shoulder to", sound: "SHUN" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's what you do at a party to mark something wonderful happening.")
+      hints: buildLevelHints(4, "Give me a hint", "Cue the confetti.")
     },
     {
       level: 31,
@@ -1136,7 +1134,7 @@
         { type: "text", content: "Russian word for yes", sound: "DA" },
         { type: "text", content: "Garden tool for weeding", sound: "HOE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the U.S. state famous for growing potatoes.")
+      hints: buildLevelHints(3, "Give me a hint", "Famous for spuds.")
     },
     {
       level: 32,
@@ -1148,7 +1146,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "text", content: "Digits on your feet", sound: "TOES" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a brand of crunchy triangular tortilla chips.")
+      hints: buildLevelHints(3, "Give me a hint", "Cool Ranch or Nacho Cheese?")
     },
     {
       level: 33,
@@ -1160,7 +1158,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Rotary phone's number wheel", sound: "DIAL" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a large reptile with powerful jaws that lurks in rivers.")
+      hints: buildLevelHints(3, "Give me a hint", "Captain Hook's ticking enemy.")
     },
     {
       level: 34,
@@ -1172,7 +1170,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Russian word for yes", sound: "DA" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the second-largest country in the world, known for maple syrup and hockey.")
+      hints: buildLevelHints(3, "Give me a hint", "There's a maple leaf on its flag.")
     },
     {
       level: 35,
@@ -1185,7 +1183,7 @@
         { type: "text", content: "Herb used in pickles", sound: "DILL" },
         { type: "emoji", content: "⭕", sound: "OH" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's an armored mammal that can roll itself into a ball.")
+      hints: buildLevelHints(4, "Give me a hint", "Texas's armor-plated critter.")
     },
     {
       level: 36,
@@ -1198,7 +1196,7 @@
         { type: "big", content: "O", sound: "OH" },
         { type: "text", content: "Joint in the middle of your leg", sound: "KNEE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the brightest witch of her age in a famous book series.")
+      hints: buildLevelHints(4, "Give me a hint", "Harry's smartest friend.")
     },
     {
       level: 37,
@@ -1211,7 +1209,7 @@
         { type: "text", content: "Grandma, informally", sound: "GRAN" },
         { type: "text", content: "Tag, you're ___!", sound: "IT" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's a red fruit full of juicy, seed-filled little pockets called arils.")
+      hints: buildLevelHints(4, "Give me a hint", "Persephone ate six of its seeds.")
     },
     {
       level: 38,
@@ -1223,7 +1221,7 @@
         { type: "text", content: "Digit on your foot", sound: "TOE" },
         { type: "text", content: "Kitchen appliance for baking", sound: "OVEN" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the deaf German composer famous for his Fifth Symphony.")
+      hints: buildLevelHints(3, "Give me a hint", "Da-da-da-DUM.")
     },
     {
       level: 39,
@@ -1236,7 +1234,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Opening in a fence", sound: "GATE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's what detectives and reporters do to uncover the truth behind a mystery.")
+      hints: buildLevelHints(4, "Give me a hint", "Look into it, closely.")
     },
     {
       level: 40,
@@ -1248,7 +1246,7 @@
         { type: "text", content: "Icy region around the North Pole", sound: "ARCTIC" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the icy, mostly-uninhabited continent at the South Pole.")
+      hints: buildLevelHints(3, "Give me a hint", "Penguins rule here.")
     },
     {
       level: 41,
@@ -1261,7 +1259,7 @@
         { type: "text", content: "Drink in small amounts", sound: "SIP" },
         { type: "emoji", content: "🫛", sound: "PEA" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the U.S. state that shares its name with the country's longest river.")
+      hints: buildLevelHints(4, "Give me a hint", "Kids love spelling it out loud.")
     },
     {
       level: 42,
@@ -1273,7 +1271,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "struck", content: "LESS", sound: "MORE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the snake-faced dark wizard who must not be named.")
+      hints: buildLevelHints(3, "Give me a hint", "Even saying his name was too scary.")
     },
     {
       level: 43,
@@ -1285,7 +1283,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "struck", content: "OFF", sound: "ON" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a lizard famous for changing colors to match its surroundings.")
+      hints: buildLevelHints(3, "Give me a hint", "A master of disguise with a long, sticky tongue.")
     },
     {
       level: 44,
@@ -1297,7 +1295,7 @@
         { type: "struck", content: "HEALTHY", sound: "SICK" },
         { type: "big", content: "L", sound: "EL" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a frozen fruity treat on a stick, perfect for summer.")
+      hints: buildLevelHints(3, "Give me a hint", "Leaves your fingers sticky in July.")
     },
     {
       level: 45,
@@ -1309,7 +1307,7 @@
         { type: "emoji", content: "🥫", sound: "CAN" },
         { type: "big", content: "O", sound: "OH" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a mountain that can erupt with lava.")
+      hints: buildLevelHints(3, "Give me a hint", "Pompeii's very bad day.")
     },
     {
       level: 46,
@@ -1321,7 +1319,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Walking stick", sound: "CANE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a massive rotating storm that forms over warm ocean water.")
+      hints: buildLevelHints(3, "Give me a hint", "It gets a human name every season.")
     },
     {
       level: 47,
@@ -1334,7 +1332,7 @@
         { type: "text", content: "Grammar Nazi's favorite word", sound: "THEIR" },
         { type: "emoji", content: "👁️", sound: "EYE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's a classic coming-of-age novel by J.D. Salinger.")
+      hints: buildLevelHints(4, "Give me a hint", "Holden Caulfield's story.")
     },
     {
       level: 48,
@@ -1346,7 +1344,7 @@
         { type: "big", content: "A", sound: "AH" },
         { type: "text", content: "Hot drink brewed from leaves", sound: "TEA" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a Japanese martial art known for chops and kicks.")
+      hints: buildLevelHints(3, "Give me a hint", "Wax on, wax off.")
     },
     {
       level: 49,
@@ -1360,7 +1358,7 @@
         { type: "big", content: "S", sound: "S" },
         { type: "text", content: "Cookie brand in a green bag", sound: "TATES" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "It's a country in North America made up of 50 of these.")
+      hints: buildLevelHints(5, "Give me a hint", "Fifty stars on one flag.")
     },
     {
       level: 50,
@@ -1372,7 +1370,7 @@
         { type: "text", content: "A digit on your foot, unlike a finger", sound: "TOE" },
         { type: "big", content: "S", sound: "S" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's a brand of crunchy, cheesy orange snacks.")
+      hints: buildLevelHints(3, "Give me a hint", "Leaves orange dust on your fingers.")
     },
     {
       level: 51,
@@ -1384,7 +1382,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "The ___ of the project", sound: "SCOPE" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the instrument astronomers use to see distant stars and planets.")
+      hints: buildLevelHints(3, "Give me a hint", "Galileo pointed one at the sky.")
     },
     {
       level: 52,
@@ -1396,7 +1394,7 @@
         { type: "big", content: "A", sound: "A" },
         { type: "text", content: "Vision, one of the five senses", sound: "SIGHT" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's an Oscar-winning South Korean film about class divide.")
+      hints: buildLevelHints(3, "Give me a hint", "2019's Best Picture winner.")
     },
     {
       level: 53,
@@ -1409,7 +1407,7 @@
         { type: "emoji", content: "🏈", sound: "THROWN" },
         { type: "big", content: "S", sound: "S" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's a hit fantasy book series and TV show full of political intrigue and dragons.")
+      hints: buildLevelHints(4, "Give me a hint", "Winter is coming.")
     },
     {
       level: 54,
@@ -1421,7 +1419,7 @@
         { type: "struck", content: "NIGHT", sound: "DAY" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the first name of a Spider-Man and Dune actress.")
+      hints: buildLevelHints(3, "Give me a hint", "She played MJ to Tom Holland's web-slinger.")
     },
     {
       level: 55,
@@ -1433,7 +1431,7 @@
         { type: "big", content: "K", sound: "K" },
         { type: "emoji", content: "🤧", sound: "ACHOO" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the yellow electric Pokémon who rides on Ash's shoulder.")
+      hints: buildLevelHints(3, "Give me a hint", "It mostly just says its own name.")
     },
     {
       level: 56,
@@ -1447,7 +1445,7 @@
         { type: "emoji", content: "2️⃣", sound: "TWO" },
         { type: "text", content: "\"I'm a ___ bit tired\"", sound: "WEE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the Pixar movie about a rat who becomes a chef in Paris.")
+      hints: buildLevelHints(4, "Give me a hint", "Anyone can cook.")
     },
     {
       level: 57,
@@ -1459,7 +1457,7 @@
         { type: "text", content: "Bump on a toad's skin", sound: "WART" },
         { type: "big", content: "S", sound: "S" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the school of witchcraft and wizardry Harry Potter attends.")
+      hints: buildLevelHints(3, "Give me a hint", "Here, a talking hat picks your house.")
     },
     {
       level: 58,
@@ -1471,7 +1469,7 @@
         { type: "struck", content: "FRONT", sound: "BACK" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's Han Solo's tall, furry Wookiee co-pilot.")
+      hints: buildLevelHints(3, "Give me a hint", "He roars; he doesn't talk.")
     },
     {
       level: 59,
@@ -1484,7 +1482,7 @@
         { type: "emoji", content: "🥱", sound: "YAWN" },
         { type: "text", content: "\"___ cheese!\"", sound: "SAY" }
       ],
-      hints: buildLevelHints(3, "Give me a hint", "It's the singer of 'Single Ladies' and 'Crazy in Love.'")
+      hints: buildLevelHints(3, "Give me a hint", "Destiny's Child's breakout star.")
     },
     {
       level: 60,
@@ -1498,7 +1496,7 @@
         { type: "struck", content: "OUT", sound: "IN" },
         { type: "big", content: "S", sound: "S" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "It's the hobbit who finds the One Ring in The Hobbit.")
+      hints: buildLevelHints(5, "Give me a hint", "He went there and back again.")
     },
     {
       level: 61,
@@ -1512,7 +1510,7 @@
         { type: "big", content: "A", sound: "AH" },
         { type: "emoji", content: "🌙", sound: "MOON" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the boy pharaoh of Egypt whose tomb was found full of gold.")
+      hints: buildLevelHints(4, "Give me a hint", "A boy king with a golden mask.")
     },
     {
       level: 62,
@@ -1526,7 +1524,7 @@
         { type: "big", content: "E", sound: "EE" },
         { type: "struck", content: "YES", sound: "NO" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's an espresso drink topped with foamed milk.")
+      hints: buildLevelHints(4, "Give me a hint", "Foam art lives on top of it.")
     },
     {
       level: 63,
@@ -1540,7 +1538,7 @@
         { type: "text", content: "City of Angels, for short", sound: "LA" },
         { type: "emoji", content: "😈", sound: "DEVIL" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the Disney villain who wants a coat made of Dalmatian puppies.")
+      hints: buildLevelHints(4, "Give me a hint", "She had a thing for spotted coats.")
     },
     {
       level: 64,
@@ -1553,7 +1551,7 @@
         { type: "text", content: "Annoy, get on your nerves", sound: "IRK" },
         { type: "emoji", content: "🔑", sound: "KEY" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the New Mexico city famous for hot-air balloons and Breaking Bad.")
+      hints: buildLevelHints(4, "Give me a hint", "Bugs Bunny should have taken a left turn here.")
     },
     {
       level: 65,
@@ -1566,7 +1564,7 @@
         { type: "emoji", content: "👼", sound: "ANGEL" },
         { type: "emoji", content: "⭕", sound: "OH" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the Renaissance artist who painted the Sistine Chapel ceiling.")
+      hints: buildLevelHints(4, "Give me a hint", "He painted a ceiling lying on his back.")
     },
     {
       level: 66,
@@ -1579,7 +1577,7 @@
         { type: "emoji", content: "8️⃣", sound: "EIGHT" },
         { type: "text", content: "Paddle for a rowboat", sound: "OAR" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's a big, toothy reptile found in Florida swamps.")
+      hints: buildLevelHints(4, "Give me a hint", "See you later...")
     },
     {
       level: 67,
@@ -1593,7 +1591,7 @@
         { type: "text", content: "Poles clowns walk on", sound: "STILTS" },
         { type: "text", content: "Next of ___", sound: "KIN" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the fairy-tale imp who spins straw into gold and dares you to guess his name.")
+      hints: buildLevelHints(4, "Give me a hint", "Guess his name and you win.")
     },
     {
       level: 68,
@@ -1606,7 +1604,7 @@
         { type: "big", content: "N", sound: "N" },
         { type: "text", content: "Tic-tac-___", sound: "TOE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the capital city of California.")
+      hints: buildLevelHints(4, "Give me a hint", "Not LA, not San Francisco: it's the capital.")
     },
     {
       level: 69,
@@ -1620,7 +1618,7 @@
         { type: "emoji", content: "⭕", sound: "OH" },
         { type: "text", content: "___ Armstrong, first man on the moon", sound: "NEIL" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the giant Lakers center nicknamed Shaq.")
+      hints: buildLevelHints(4, "Give me a hint", "A 7-footer who also sells a lot of pizza.")
     },
     {
       level: 70,
@@ -1633,7 +1631,7 @@
         { type: "text", content: "What ghosts do to a house", sound: "HAUNT" },
         { type: "struck", content: "THEM", sound: "US" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the Powhatan woman from the Disney movie who befriends John Smith.")
+      hints: buildLevelHints(4, "Give me a hint", "She sang about the colors of the wind.")
     },
     {
       level: 71,
@@ -1648,7 +1646,7 @@
         { type: "text", content: "How muscles feel after a workout", sound: "SORE" },
         { type: "struck", content: "THEM", sound: "US" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "It's the giant meat-eating dinosaur, T. rex for short.")
+      hints: buildLevelHints(5, "Give me a hint", "Tiny arms, huge reputation.")
     },
     {
       level: 72,
@@ -1662,7 +1660,7 @@
         { type: "big", content: "G", sound: "G" },
         { type: "text", content: "Where your leg bends", sound: "KNEE" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the Italian supercar brand with a raging-bull logo.")
+      hints: buildLevelHints(4, "Give me a hint", "Its logo is a raging bull.")
     },
     {
       level: 73,
@@ -1675,7 +1673,7 @@
         { type: "text", content: "Mind your ___ business", sound: "OWN" },
         { type: "big", content: "A", sound: "A" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the Spanish city famous for Gaudi's Sagrada Familia.")
+      hints: buildLevelHints(4, "Give me a hint", "Messi's old club calls it home.")
     },
     {
       level: 74,
@@ -1688,7 +1686,7 @@
         { type: "text", content: "Dried grass fed to horses", sound: "HAY" },
         { type: "emoji", content: "🔫", sound: "GUN" }
       ],
-      hints: buildLevelHints(4, "Give me a hint", "It's the capital of Denmark, home of the Little Mermaid statue.")
+      hints: buildLevelHints(4, "Give me a hint", "The Little Mermaid statue sits here.")
     },
     {
       level: 75,
@@ -1702,7 +1700,7 @@
         { type: "text", content: "Steal from", sound: "ROB" },
         { type: "emoji", content: "🐝", sound: "BEE" }
       ],
-      hints: buildLevelHints(5, "Give me a hint", "It's the actress who played Barbie in the 2023 movie.")
+      hints: buildLevelHints(5, "Give me a hint", "Harley Quinn on screen, and later a famous doll.")
     }
   ];
 
@@ -1979,6 +1977,9 @@
   };
 
   function freshPlayState(puzzle){
+    // "Reveal all sounds" was retired (owner, Dec 2026); drop it from any
+    // older data, e.g. a cached puzzles.json.
+    if (puzzle && Array.isArray(puzzle.hints)) puzzle.hints = puzzle.hints.filter(function(h){ return h.ci !== -2; });
     return {
       puzzle: puzzle,
       solved: false,
@@ -2399,9 +2400,7 @@
 
     play.hintsUsedIdx.add(hintIndex);
 
-    if (hint.ci === -2) {
-      play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
-    } else if (hint.ci === -1) {
+    if (hint.ci === -1) {
       play.hintText = hint.text || "No extra info for this one.";
     } else if (hint.ci >= 0) {
       play.revealedClueIdx.add(hint.ci);
@@ -2835,8 +2834,6 @@
           if (hint.ci >= 0) {
             const clue = puzzle.clues[hint.ci];
             label = "Clue " + (hint.ci + 1) + ": " + (clue ? clue.sound : "?");
-          } else if (hint.ci === -2) {
-            label = "All sounds revealed";
           } else {
             label = "Hint used";
           }

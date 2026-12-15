@@ -71,6 +71,19 @@ Author's Puzzle). Write new puzzles the same way:
   VAULT+A+MORE (Rowling's own silent T) all land on the answer when
   said quickly.
 
+## Hints (owner, Dec 2026)
+
+- Each puzzle has one "Reveal clue N sound" hint per clue, plus one
+  **"Give me a hint"**. There is no "Reveal all sounds" hint any more (the
+  owner removed it); `check_puzzles.js` errors if one comes back.
+- "Give me a hint" must be an **oblique nudge**, not the answer: a famous
+  quote, a related fact or a lateral association the player has to think
+  about. Never a definition that hands it over ("It's the yellow electric
+  Pokémon who rides on Ash's shoulder" was the old, too-easy style).
+  Good: Pikachu: "It mostly just says its own name." Ratatouille: "Anyone
+  can cook." Alligator: "See you later..." Never use the answer's own
+  words (checker error).
+
 ## The golden rule
 
 **Every clue must be something an ordinary player can read once and
