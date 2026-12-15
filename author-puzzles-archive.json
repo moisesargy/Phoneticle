@@ -137,6 +137,55 @@
           "ci": 3
         }
       ]
+    },
+    {
+      "answer": "Lord of the Rings",
+      "category": "Book",
+      "difficulty": "hard",
+      "clues": [
+        {
+          "type": "text",
+          "content": "Cool experience, dad ___",
+          "sound": "LORE"
+        },
+        {
+          "type": "image",
+          "content": "images/dove-logo.svg",
+          "alt": "A gold dove on a navy badge, like a soap brand's logo",
+          "sound": "DOVE"
+        },
+        {
+          "type": "text",
+          "content": "A lisper's S",
+          "sound": "THE"
+        },
+        {
+          "type": "text",
+          "content": "Jewelry worn on the lobe",
+          "sound": "EARRINGS"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ],
+      "alternates": [
+        "The Lord of the Rings"
+      ]
     }
   ]
 }
