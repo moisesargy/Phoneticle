@@ -772,6 +772,14 @@
     color:var(--text-faint);
     font-weight:700;
   }
+  .rank-box{background:var(--elev-2);border:1px solid var(--border);border-radius:16px;padding:12px 12px 10px;margin:0 0 18px;text-align:left;}
+  .rank-head{font-size:13px;color:var(--text-dim);line-height:1.5;margin:0 0 8px;}
+  .rank-head b{color:var(--text);}
+  .rank-head .rank-pct{color:var(--accent);}
+  .rank-svg{display:block;width:100%;height:auto;}
+  .rank-legend{display:flex;gap:14px;font-size:11px;color:var(--text-faint);margin-top:4px;}
+  .rank-legend i{display:inline-block;width:10px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px;}
+  .rank-note{font-size:12.5px;color:var(--text-faint);margin:0 0 18px;line-height:1.5;}
   .modal-summary{
     color:var(--text-dim);
     font-size:13.5px;
@@ -2269,6 +2277,112 @@
 
   function authorKeyFor(puzzle){ return normalizeAnswer(puzzle.answer); }
 
+  /* ---------- Author's Puzzle: how your time compares ----------
+     Hint-free solves are sent once per puzzle to /api/author-times (a
+     Cloudflare Pages Function backed by KV). Players who used any hint,
+     revealed the category or revealed the answer aren't counted and see a
+     short note instead of the graph. If the API isn't available the
+     comparison is simply hidden. */
+  const AUTHOR_TIMES_API = "/api/author-times";
+  function lsAuthorTimeKey(key){ return "phoneticle_author_time_" + key; }
+  function authorAssistCount(play){ return hintTapCount(play) + (play.categoryRevealed ? 1 : 0); }
+
+  function loadAuthorStats(play){
+    const key = authorKeyFor(play.puzzle);
+    let mine = null;
+    try { mine = JSON.parse(localStorage.getItem(lsAuthorTimeKey(key)) || "null"); } catch (e) { mine = null; }
+    const firstSolve = !mine;
+    if (firstSolve) {
+      mine = { ms: play.elapsedMs };
+      try { localStorage.setItem(lsAuthorTimeKey(key), JSON.stringify(mine)); } catch (e) {}
+    }
+    state.authorStats = { key: key, status: "loading", myMs: mine.ms, data: null };
+    const req = firstSolve
+      ? fetch(AUTHOR_TIMES_API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key: key, ms: mine.ms }) })
+      : fetch(AUTHOR_TIMES_API + "?key=" + encodeURIComponent(key), { cache: "no-store" });
+    req.then(function(r){ if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function(data){
+        if (!state.authorStats || state.authorStats.key !== key) return;
+        state.authorStats.status = "ready";
+        state.authorStats.data = data;
+        render();
+      })
+      .catch(function(){
+        if (!state.authorStats || state.authorStats.key !== key) return;
+        state.authorStats.status = "off";
+        render();
+      });
+  }
+
+  function fmtSecs(sec){
+    sec = Math.round(sec);
+    if (sec < 60) return sec + "s";
+    const m = Math.floor(sec / 60), r = sec % 60;
+    return m + "m" + (r ? " " + r + "s" : "");
+  }
+
+  function renderAuthorRank(play){
+    if (!play.solved || authorAssistCount(play) > 0) {
+      return '<p class="rank-note">' + (play.solved ? 'You used a hint, so this solve isn\'t ranked against other players. Solve one with no hints to see how you compare.' : 'Revealed answers aren\'t ranked against other players.') + '</p>';
+    }
+    const st = state.authorStats;
+    if (!st || st.status === "off") return "";
+    if (st.status === "loading") return '<p class="rank-note">Comparing your time with other players&hellip;</p>';
+    const data = st.data || {};
+    const hist = data.hist || {};
+    const n = data.n || 0;
+    const mySec = Math.max(1, Math.round(st.myMs / 1000));
+    if (n <= 1) {
+      return '<p class="rank-note">You\'re the first to finish this one with no hints (' + fmtSecs(mySec) + '). Check back later to see how you compare.</p>';
+    }
+    const avg = data.sum / n;
+    let slower = 0;
+    const secs = [];
+    Object.keys(hist).forEach(function(k){
+      const sec = Number(k), c = hist[k];
+      if (sec > mySec) slower += c;
+      for (let i = 0; i < Math.min(c, 500); i++) secs.push(sec);
+    });
+    secs.sort(function(a, b){ return a - b; });
+    const pct = Math.max(0, Math.min(100, Math.round(100 * slower / (n - 1))));
+    const p95 = secs[Math.floor(0.95 * (secs.length - 1))] || mySec;
+    const maxX = Math.max(10, Math.ceil(Math.max(p95, mySec, avg) * 1.15));
+    const BINS = 12, W = 300, H = 92, top = 16, base = H - 14;
+    const counts = new Array(BINS).fill(0);
+    Object.keys(hist).forEach(function(k){
+      const b = Math.min(BINS - 1, Math.floor(Number(k) / maxX * BINS));
+      counts[b] += hist[k];
+    });
+    const peak = Math.max.apply(null, counts) || 1;
+    const bw = W / BINS;
+    const myBin = Math.min(BINS - 1, Math.floor(mySec / maxX * BINS));
+    let bars = "";
+    counts.forEach(function(c, i){
+      const h = c ? Math.max(3, (base - top) * c / peak) : 0;
+      bars += '<rect x="' + (i * bw + 2).toFixed(1) + '" y="' + (base - h).toFixed(1) + '" width="' + (bw - 4).toFixed(1) + '" height="' + h.toFixed(1) + '" rx="3" fill="' + (i === myBin ? 'var(--accent)' : 'var(--elev-3)') + '"/>';
+    });
+    const xOf = function(sec){ return Math.min(W - 2, Math.max(2, sec / maxX * W)); };
+    const xa = xOf(avg), xm = xOf(mySec);
+    const svg =
+      '<svg class="rank-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Solve times of all players; you ' + fmtSecs(mySec) + ', average ' + fmtSecs(avg) + '">' +
+        bars +
+        '<line x1="0" y1="' + base + '" x2="' + W + '" y2="' + base + '" stroke="var(--border)" stroke-width="1"/>' +
+        '<line x1="' + xa.toFixed(1) + '" y1="' + (top - 4) + '" x2="' + xa.toFixed(1) + '" y2="' + base + '" stroke="var(--purple)" stroke-width="2" stroke-dasharray="4 3"/>' +
+        '<line x1="' + xm.toFixed(1) + '" y1="' + (top - 4) + '" x2="' + xm.toFixed(1) + '" y2="' + base + '" stroke="var(--accent)" stroke-width="2.5"/>' +
+        '<text x="' + Math.min(W - 24, Math.max(24, xm)).toFixed(1) + '" y="9" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">YOU</text>' +
+        '<text x="2" y="' + (H - 2) + '" font-size="9" fill="var(--text-faint)">0s</text>' +
+        '<text x="' + (W - 2) + '" y="' + (H - 2) + '" text-anchor="end" font-size="9" fill="var(--text-faint)">' + fmtSecs(maxX) + '+</text>' +
+      '</svg>';
+    return (
+      '<div class="rank-box">' +
+        '<div class="rank-head">You: <b>' + fmtSecs(mySec) + '</b> &middot; Average: <b>' + fmtSecs(avg) + '</b><br>' +
+          'Faster than <b class="rank-pct">' + pct + '%</b> of ' + (n - 1) + ' other player' + (n - 1 === 1 ? '' : 's') + ' (no-hint solves)</div>' +
+        svg +
+        '<div class="rank-legend"><span><i style="background:var(--accent)"></i>You</span><span><i style="background:var(--purple)"></i>Average</span></div>' +
+      '</div>'
+    );
+  }
+
   // Author's Puzzle has no difficulty picker — there's only one puzzle — so
   // unlike Daily Mode's select screen, landing here should never require a
   // second tap. Once a puzzle is loaded (or was already cached from an
@@ -2503,6 +2617,7 @@
       play.elapsedMs = Date.now() - play.startTime;
       play.showCompletionModal = true;
       play.feedback = { type: "right", msg: soundAlike ? "Correct! 🎉 (spelled " + play.puzzle.answer + ")" : "Correct! 🎉" };
+      if (state.puzzleSource && state.puzzleSource.mode === "author" && authorAssistCount(play) === 0) loadAuthorStats(play);
       play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
     } else if (isCloseGuess(guess, answer)) {
       play.feedback = { type: "close", msg: "So close! Check your spelling." };
@@ -3074,6 +3189,7 @@
                 '<span class="stat-label">Hint' + (hintCount === 1 ? "" : "s") + ' used</span>' +
               '</div>' +
             '</div>' +
+            (state.puzzleSource && state.puzzleSource.mode === "author" ? renderAuthorRank(play) : '') +
             '<p class="modal-summary">' +
               (play.solved
                 ? 'You finished it in <b>' + formatElapsed(play.elapsedMs) + '</b> with <b>' + hintCount + ' hint' + (hintCount === 1 ? "" : "s") + '</b>.'
