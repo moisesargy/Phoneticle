@@ -80,9 +80,15 @@ Author's Puzzle). Write new puzzles the same way:
   quote, a related fact or a lateral association the player has to think
   about. Never a definition that hands it over ("It's the yellow electric
   Pokémon who rides on Ash's shoulder" was the old, too-easy style).
-  Good: Pikachu: "It mostly just says its own name." Ratatouille: "Anyone
-  can cook." Alligator: "See you later..." Never use the answer's own
-  words (checker error).
+  Good: Pikachu: "It mostly just says its own name." Alligator: "See you
+  later..." Cappuccino: "Named after the color of a monk's robe."
+  Spatula: "Lift, turn, repeat. It never cooks anything itself." Never
+  use the answer's own words (checker error).
+- **Calibration (owner, round 2):** "Pancakes need one to flip" (Spatula),
+  "He never grows up", "Don't open the box" and "88 keys" were still too
+  easy: they state the thing's function, definition or famous catchphrase.
+  Aim for a lateral fact or wordplay the player has to connect, but keep
+  it fair (it should click once you know the answer).
 
 ## The golden rule
 
