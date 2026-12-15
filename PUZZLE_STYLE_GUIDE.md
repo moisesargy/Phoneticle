@@ -38,7 +38,12 @@ be asked to update it.
   nothing around it pulls the player to another word. Owner's example
   (Lord of the Rings, Dec 2026): for EARRINGS, show a close-up of just
   the earlobe with the earrings as the focus, never the whole ear, or
-  players say "ear" (`images/earlobe-earrings.svg`).
+  players say "ear" (`images/earrings-lobe.jpg`). Show plurals plainly:
+  EARRINGS needs two earrings in the picture.
+- Prefer a real photo or the real logo over a drawing (owner, Dec 2026:
+  "don't generate new pictures that look weird"). Use a free-to-use photo
+  (Pexels, Unsplash, Wikimedia Commons) cropped to the thing, and record
+  its source and license in `images/CREDITS.md`.
 - First one: Classic level 53 (`images/lgbt-arrow-g.svg`: "LGBT" with an
   arrow at the G, sound GAY).
 - Text clue wording: **max ~8 words**. Cut long "as in ___" examples
