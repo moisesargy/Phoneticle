@@ -3,7 +3,40 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-<title>Phoneticle — Daily Rebus Puzzle</title>
+<title>Phoneticle: Free Daily Rebus Puzzle Game (Say It Out Loud)</title>
+<meta name="description" content="Phoneticle is a free daily rebus puzzle game. Sound out emoji, letters and clues, say them out loud, and guess the word. 3 new puzzles every day." />
+<link rel="canonical" href="https://phoneticle.pages.dev/" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#0a0a0c" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Phoneticle" />
+<meta property="og:title" content="Phoneticle: Say It Out Loud Rebus Puzzle Game" />
+<meta property="og:description" content="Sound out the clues, say them out loud, and guess the word. 3 free new puzzles every day." />
+<meta property="og:url" content="https://phoneticle.pages.dev/" />
+<meta property="og:image" content="https://phoneticle.pages.dev/images/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Phoneticle: car emoji plus the letter D plus a bee emoji equals Cardi B" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Phoneticle: Say It Out Loud Rebus Puzzle Game" />
+<meta name="twitter:description" content="Sound out the clues, say them out loud, and guess the word. 3 free new puzzles every day." />
+<meta name="twitter:image" content="https://phoneticle.pages.dev/images/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Phoneticle",
+  "url": "https://phoneticle.pages.dev/",
+  "description": "A free say-it-out-loud rebus puzzle game: sound out emoji, letters and short clues to guess the answer. Three new Daily puzzles every day, plus Classic levels.",
+  "applicationCategory": "GameApplication",
+  "genre": "Word puzzle",
+  "operatingSystem": "Any",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "image": "https://phoneticle.pages.dev/images/og-image.png",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔤</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -440,6 +473,12 @@
     margin-top:4px;
   }
 
+  /* ---------- About (static, crawlable) ---------- */
+  .about{max-width:760px;margin:8px auto 40px;padding:0 16px;color:var(--text-faint);font-size:13px;line-height:1.6;}
+  .about h2{font-size:14px;color:var(--text-dim);margin:0 0 6px;font-weight:700;}
+  .about p{margin:0 0 8px;}
+  .about[hidden]{display:none;}
+
   /* ---------- Daily stats ---------- */
   .daily-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0 4px;}
   .daily-stats .stat-pill{min-width:72px;}
@@ -692,6 +731,12 @@
 </head>
 <body>
 <div id="app"></div>
+<section id="about" class="about">
+  <h2>What is Phoneticle?</h2>
+  <p>Phoneticle is a free &ldquo;say it out loud&rdquo; rebus puzzle game. Each puzzle is a row of clues: emoji, single letters, short definitions and crossed-out words whose opposite is the sound. Say each clue&rsquo;s sound in order and together they spell the answer, like 🚗 + D + 🐝 = Cardi B.</p>
+  <p>Play three new Daily puzzles every day (easy, medium and hard, resetting at midnight Eastern), work through dozens of handcrafted Classic levels, or try the Author&rsquo;s Puzzle. Hints help when you&rsquo;re stuck, and you can share your Daily results without spoilers. No sign-up, no download: it runs in your browser.</p>
+</section>
+<noscript><p class="about">Phoneticle needs JavaScript to play. Please turn it on and reload the page.</p></noscript>
 
 <script>
 (function(){
@@ -2976,6 +3021,9 @@
 
   function render(){
     const app = document.getElementById("app");
+    // The "What is Phoneticle?" text sits under the home screen only.
+    const about = document.getElementById("about");
+    if (about) about.hidden = state.screen !== "home";
     let html = "";
     switch (state.screen) {
       case "classicSelect": html = renderClassicSelect(); break;

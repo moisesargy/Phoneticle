@@ -168,6 +168,21 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
 - Automated checks cannot confirm that a clue sequence actually *sounds*
   like the answer. Read every new puzzle aloud, clue by clue, yourself.
 
+## Search engines (SEO)
+
+- `index.html` head: title, meta description, canonical
+  (`https://phoneticle.pages.dev/`), Open Graph / Twitter tags with
+  `images/og-image.png` (1200x630), and WebApplication JSON-LD. Keep
+  "Phoneticle" in the title and description.
+- A static "What is Phoneticle?" section after `#app` gives crawlers real
+  text; `render()` shows it on the home screen only.
+- `robots.txt` allows everything and points to `sitemap.xml` (one URL:
+  the home page; the game is a single page).
+- Google Search Console / Bing Webmaster Tools verification is done by the
+  owner while signed in. If Google gives an HTML-tag token, it goes in the
+  head as `<meta name="google-site-verification" content="...">`; an HTML
+  file token goes at the repo root, unchanged.
+
 ## Running it locally
 
 `npx serve -l 5173 .` (also configured as `phoneticle-static` in
