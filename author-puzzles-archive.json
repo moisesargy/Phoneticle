@@ -149,8 +149,9 @@
           "sound": "LORE"
         },
         {
-          "type": "text",
-          "content": "Shampoo brand with a bird logo",
+          "type": "image",
+          "content": "images/dove-logo.png",
+          "alt": "Shampoo brand with a bird logo",
           "sound": "DOVE"
         },
         {
