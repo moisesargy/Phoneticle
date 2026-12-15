@@ -186,8 +186,10 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
   answer (lowercase a-z0-9). It only accepts keys of puzzles in
   `author-puzzles-archive.json`, times from 1s to 3h, and counts one solve
   per visitor (hashed IP, 3 days).
-- The KV binding is set up by the owner in the Cloudflare dashboard. Until
-  it exists the API answers 503 and the app just hides the comparison.
+- The KV binding is set up by the owner in the Cloudflare dashboard (done
+  Dec 15, 2026: namespace "phoneticle-author-times", bound as
+  `AUTHOR_TIMES` for production). Without it the API answers 503 and the
+  app just hides the comparison. A binding change needs a new deploy.
 
 ## Search engines (SEO)
 
