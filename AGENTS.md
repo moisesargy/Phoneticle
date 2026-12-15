@@ -176,10 +176,16 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
 
 ## Author's Puzzle time comparison
 
-- After a hint-free solve of the Author's Puzzle, the completion box shows
-  the player's time against everyone else's (bar chart, "you", average,
-  "faster than X%"). Any hint, category reveal or answer reveal means the
-  time isn't sent and a short note shows instead.
+- After a hint-free solve of the Author's Puzzle, the completion box
+  shows, once a puzzle has 25+ timed solves (`RANK_MIN` in the function),
+  the player's time against everyone's (bar chart, "you", average,
+  "faster than X%"). Below that, or if the API is down, it shows a solo
+  speed rating on a gauge: Lightning (<30s), Quick (<1m), Steady (<2m),
+  Thoughtful (`SPEED_TIERS`). Any hint, category reveal or answer reveal
+  means the time isn't sent and a short note shows instead.
+- **Never show a player count** (owner, Dec 2026: a new game shouldn't
+  reveal how few people play). Percentages only; the API returns only
+  `{ enough: false }` below 25 solves. No fake players or invented data.
 - Server side: `functions/api/author-times.js`, a Cloudflare Pages Function
   (deploys with the site). It stores a per-puzzle histogram of whole
   seconds in a KV namespace bound as **`AUTHOR_TIMES`**, keyed by the

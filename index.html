@@ -786,6 +786,13 @@
   .rank-svg{display:block;width:100%;height:auto;}
   .rank-legend{display:flex;gap:14px;font-size:11px;color:var(--text-faint);margin-top:4px;}
   .rank-legend i{display:inline-block;width:10px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px;}
+  .speed-tier{font-family:var(--font-head);font-weight:800;font-size:20px;color:var(--accent);margin:2px 0 10px;}
+  .speed-gauge{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 6px;}
+  .speed-seg{height:10px;border-radius:999px;background:var(--elev-3);}
+  .speed-seg.on{background:var(--accent);}
+  .speed-marker{position:absolute;top:-5px;width:4px;height:20px;border-radius:2px;background:var(--text);box-shadow:0 0 0 2px var(--elev-2);transform:translateX(-2px);}
+  .speed-labels{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:10.5px;color:var(--text-faint);text-align:center;}
+  .speed-labels .on{color:var(--text);font-weight:700;}
   .rank-note{font-size:12.5px;color:var(--text-faint);margin:0 0 18px;line-height:1.5;}
   .modal-summary{
     color:var(--text-dim);
@@ -2388,20 +2395,50 @@
     return m + "m" + (r ? " " + r + "s" : "");
   }
 
+  // Fixed speed brackets for a solo rating (no other players implied).
+  const SPEED_TIERS = [
+    { name: "Lightning", max: 30,  emoji: "⚡" },
+    { name: "Quick",     max: 60,  emoji: "🏃" },
+    { name: "Steady",    max: 120, emoji: "🚶" },
+    { name: "Thoughtful", max: 300, emoji: "🤔" }
+  ];
+  function renderSpeedRating(mySec){
+    let ti = SPEED_TIERS.findIndex(function(t){ return mySec < t.max; });
+    if (ti < 0) ti = SPEED_TIERS.length - 1;
+    const lo = ti ? SPEED_TIERS[ti - 1].max : 0, hi = SPEED_TIERS[ti].max;
+    const frac = Math.min(1, (mySec - lo) / (hi - lo));
+    const left = ((ti + frac) / SPEED_TIERS.length) * 100;
+    let segs = "", labels = "";
+    SPEED_TIERS.forEach(function(t, i){
+      segs += '<div class="speed-seg' + (i <= ti ? ' on' : '') + '"></div>';
+      labels += '<span' + (i === ti ? ' class="on"' : '') + '>' + t.name + '</span>';
+    });
+    return (
+      '<div class="rank-box">' +
+        '<div class="rank-head">Your speed: <b>' + fmtSecs(mySec) + '</b> with no hints</div>' +
+        '<div class="speed-tier">' + SPEED_TIERS[ti].emoji + ' ' + SPEED_TIERS[ti].name + '</div>' +
+        '<div class="speed-gauge" role="img" aria-label="Speed rating: ' + SPEED_TIERS[ti].name + '">' + segs +
+          '<span class="speed-marker" style="left:' + Math.max(1, Math.min(99, left)).toFixed(1) + '%"></span></div>' +
+        '<div class="speed-labels">' + labels + '</div>' +
+      '</div>'
+    );
+  }
+
   function renderAuthorRank(play){
     if (!play.solved || authorAssistCount(play) > 0) {
-      return '<p class="rank-note">' + (play.solved ? 'You used a hint, so this solve isn\'t ranked against other players. Solve one with no hints to see how you compare.' : 'Revealed answers aren\'t ranked against other players.') + '</p>';
+      return '<p class="rank-note">' + (play.solved ? 'You used a hint, so this solve isn\'t timed. Solve one with no hints to get your speed rating.' : 'Revealed answers aren\'t timed.') + '</p>';
     }
     const st = state.authorStats;
-    if (!st || st.status === "off") return "";
-    if (st.status === "loading") return '<p class="rank-note">Comparing your time with other players&hellip;</p>';
+    if (!st) return "";
+    const mySec = Math.max(1, Math.floor(st.myMs / 1000));
+    if (st.status === "loading") return '<p class="rank-note">Working out your speed&hellip;</p>';
     const data = st.data || {};
+    // Until a puzzle has enough timed solves (the server decides, see
+    // RANK_MIN in functions/api/author-times.js), or if the API is down,
+    // rate the player's own time instead of comparing. Never show counts.
+    if (st.status === "off" || !data.enough) return renderSpeedRating(mySec);
     const hist = data.hist || {};
     const n = data.n || 0;
-    const mySec = Math.max(1, Math.round(st.myMs / 1000));
-    if (n <= 1) {
-      return '<p class="rank-note">You\'re the first to finish this one with no hints (' + fmtSecs(mySec) + '). Check back later to see how you compare.</p>';
-    }
     const avg = data.sum / n;
     let slower = 0;
     const secs = [];
@@ -2431,7 +2468,7 @@
     const xOf = function(sec){ return Math.min(W - 2, Math.max(2, sec / maxX * W)); };
     const xa = xOf(avg), xm = xOf(mySec);
     const svg =
-      '<svg class="rank-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Solve times of all players; you ' + fmtSecs(mySec) + ', average ' + fmtSecs(avg) + '">' +
+      '<svg class="rank-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="How no-hint solve times are spread; you ' + fmtSecs(mySec) + ', average ' + fmtSecs(avg) + '">' +
         bars +
         '<line x1="0" y1="' + base + '" x2="' + W + '" y2="' + base + '" stroke="var(--border)" stroke-width="1"/>' +
         '<line x1="' + xa.toFixed(1) + '" y1="' + (top - 4) + '" x2="' + xa.toFixed(1) + '" y2="' + base + '" stroke="var(--purple)" stroke-width="2" stroke-dasharray="4 3"/>' +
@@ -2443,7 +2480,7 @@
     return (
       '<div class="rank-box">' +
         '<div class="rank-head">You: <b>' + fmtSecs(mySec) + '</b> &middot; Average: <b>' + fmtSecs(avg) + '</b><br>' +
-          'Faster than <b class="rank-pct">' + pct + '%</b> of ' + (n - 1) + ' other player' + (n - 1 === 1 ? '' : 's') + ' (no-hint solves)</div>' +
+          'Faster than <b class="rank-pct">' + pct + '%</b> of no-hint solves</div>' +
         svg +
         '<div class="rank-legend"><span><i style="background:var(--accent)"></i>You</span><span><i style="background:var(--purple)"></i>Average</span></div>' +
       '</div>'
