@@ -271,6 +271,61 @@
   .progress-dot.filled{background:var(--accent);}
   .progress-dot.current{background:var(--purple);box-shadow:0 0 0 3px var(--purple-soft);}
 
+  /* ---------- Classic packs ---------- */
+  .pack-list{display:flex;flex-direction:column;gap:12px;}
+  .pack-card{
+    display:flex;align-items:center;gap:14px;
+    background:var(--elev-1);border:1px solid var(--border);
+    border-radius:var(--radius-md);padding:16px;cursor:pointer;
+    transition:border-color .15s,background .15s,transform .15s;
+  }
+  .pack-card:hover:not(.locked){border-color:#3c3c4c;background:var(--elev-2);transform:translateY(-1px);}
+  .pack-card.locked{cursor:not-allowed;opacity:0.5;}
+  .pack-card.current{border-color:rgba(200,241,53,0.45);box-shadow:0 0 0 1px rgba(200,241,53,0.15);}
+  .pack-card.done{border-color:rgba(61,220,132,0.35);}
+  .pack-glyph{
+    width:52px;height:52px;flex:0 0 auto;border-radius:14px;
+    background:var(--elev-2);display:flex;align-items:center;justify-content:center;font-size:26px;
+  }
+  .pack-body{flex:1;min-width:0;}
+  .pack-title{font-family:var(--font-head);font-weight:700;font-size:16px;margin-bottom:2px;}
+  .pack-sub{font-size:12px;color:var(--text-faint);margin-bottom:8px;}
+  .pack-bar{height:6px;border-radius:999px;background:var(--elev-3);overflow:hidden;}
+  .pack-bar-fill{height:100%;background:var(--accent);border-radius:999px;}
+  .pack-card.done .pack-bar-fill{background:var(--green);}
+  .pack-side{flex:0 0 auto;text-align:right;}
+  .pack-stars{font-size:15px;letter-spacing:1px;color:var(--yellow);white-space:nowrap;}
+  .pack-stars .off{color:var(--elev-3);}
+  .pack-count{font-size:12px;color:var(--text-dim);margin-top:4px;font-weight:700;}
+  .continue-card{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    background:linear-gradient(135deg,rgba(200,241,53,0.12),rgba(167,139,250,0.10));
+    border:1px solid rgba(200,241,53,0.35);border-radius:var(--radius-md);
+    padding:16px;margin-bottom:18px;
+  }
+  .continue-card .cc-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);}
+  .continue-card .cc-title{font-family:var(--font-head);font-weight:700;font-size:17px;margin-top:2px;}
+  .pack-banner{
+    background:var(--green-soft);color:var(--green);border-radius:var(--radius-md);
+    padding:12px 14px;font-weight:700;font-size:14px;margin-bottom:16px;text-align:center;
+  }
+  .level-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;}
+  .level-tile{
+    aspect-ratio:1/1;border-radius:14px;background:var(--elev-1);border:1px solid var(--border);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    font-family:var(--font-head);font-weight:700;font-size:18px;color:var(--text-dim);
+    cursor:pointer;transition:border-color .15s,background .15s;position:relative;
+  }
+  .level-tile:hover{border-color:#3c3c4c;background:var(--elev-2);}
+  .level-tile .tile-mark{font-size:11px;line-height:1;}
+  .level-tile.complete{background:var(--green-soft);color:var(--green);border-color:transparent;}
+  .level-tile.current{background:var(--purple-soft);color:var(--purple);border-color:var(--purple);box-shadow:0 0 14px rgba(167,139,250,0.35);}
+  .tile-dot{width:6px;height:6px;border-radius:50%;}
+  .tile-dot.easy{background:var(--green);}
+  .tile-dot.medium{background:var(--yellow);}
+  .tile-dot.hard{background:#ff5d6c;}
+  .pack-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;}
+
   /* ---------- Level / difficulty list ---------- */
   .level-list, .diff-list{
     display:flex;
@@ -1730,6 +1785,58 @@
     localStorage.setItem(LS_CLASSIC, JSON.stringify(p));
   }
 
+  /* ---------- Classic packs ----------
+     Levels are grouped, in level order, into packs of PACK_SIZE (the level
+     order already ramps from easy to hard). Pack 1 is always open; each
+     later pack opens once PACK_UNLOCK levels of the pack before it are
+     solved (or as soon as the player has solved anything in it). */
+  const PACK_SIZE = 15;
+  const PACK_UNLOCK = 10;
+  const PACK_META = [
+    { name: "Warm Up", glyph: "🌱", blurb: "Gentle starters to tune your ear." },
+    { name: "Sound Check", glyph: "🎧", blurb: "A little trickier. Keep saying it out loud." },
+    { name: "Say It Loud", glyph: "📣", blurb: "Longer answers, sneakier sounds." },
+    { name: "Tongue Twisters", glyph: "🌀", blurb: "Mostly medium and hard." },
+    { name: "Master Mouth", glyph: "🏆", blurb: "The hardest levels in the game." }
+  ];
+  function classicPacks(){
+    const packs = [];
+    for (let i = 0; i < CLASSIC_LEVELS.length; i += PACK_SIZE){
+      const idx = packs.length;
+      const meta = PACK_META[idx] || { name: "Bonus Pack " + (idx - PACK_META.length + 1), glyph: "✨", blurb: "Extra levels." };
+      packs.push({ idx: idx, name: meta.name, glyph: meta.glyph, blurb: meta.blurb, levels: CLASSIC_LEVELS.slice(i, i + PACK_SIZE) });
+    }
+    return packs;
+  }
+  function packIndexOfLevel(levelNum){
+    const i = CLASSIC_LEVELS.findIndex(function(l){ return l.level === levelNum; });
+    return i < 0 ? 0 : Math.floor(i / PACK_SIZE);
+  }
+  // Per-pack status: solved count, stars (one per third), unlocked.
+  function classicPackStatus(progress){
+    const done = new Set((progress || loadClassicProgress()).completed);
+    const packs = classicPacks();
+    packs.forEach(function(pk, i){
+      pk.solved = pk.levels.filter(function(l){ return done.has(l.answer); }).length;
+      pk.total = pk.levels.length;
+      pk.stars = Math.floor(3 * pk.solved / pk.total);
+      pk.complete = pk.solved === pk.total;
+      const prev = packs[i - 1];
+      pk.unlocked = i === 0 || pk.solved > 0 || (prev.unlocked && prev.solved >= Math.min(PACK_UNLOCK, prev.total));
+      pk.next = pk.levels.find(function(l){ return !done.has(l.answer); }) || null;
+    });
+    return packs;
+  }
+  // The level a player should play next: the first unsolved level in the
+  // earliest open pack that still has one.
+  function nextClassicLevel(progress){
+    const packs = classicPackStatus(progress);
+    for (let i = 0; i < packs.length; i++){
+      if (packs[i].unlocked && packs[i].next) return packs[i].next.level;
+    }
+    return null;
+  }
+
   // Daily puzzle CONTENT is no longer cached client-side — puzzles.json is a
   // free static fetch (generated once a day by GitHub Actions), not a
   // metered API call, so there's no cost benefit to caching it. Only
@@ -1958,7 +2065,9 @@
   ========================================================= */
 
   const state = {
-    screen: "home",          // home | classicSelect | dailySelect | authorSelect | authorArchive | puzzle | classicComplete | dailyComplete | authorComplete
+    classicPackIdx: 0,       // pack shown on the classicPack screen
+    classicBanner: null,     // one-time message on the packs screen ("Pack unlocked!")
+    screen: "home",          // home | classicSelect | classicPack | dailySelect | authorSelect | authorArchive | puzzle | classicComplete | dailyComplete | authorComplete
     puzzleSource: null,      // { mode: 'classic', level } | { mode: 'daily', difficulty } | { mode: 'author' }
     daily: {
       date: easternDateKey(),
@@ -2219,7 +2328,25 @@
   }
 
   function goClassicSelect(){
+    stopPuzzleTimer();
     state.screen = "classicSelect";
+    state.play = null;
+    render();
+  }
+
+  // Home card: drop straight into the next unplayed level.
+  function continueClassic(){
+    const next = nextClassicLevel();
+    if (next) startClassicLevel(next); else goClassicSelect();
+  }
+
+  function goClassicPack(idx){
+    const packs = classicPackStatus();
+    if (!packs[idx] || !packs[idx].unlocked) return;
+    stopPuzzleTimer();
+    state.classicPackIdx = idx;
+    state.screen = "classicPack";
+    state.play = null;
     render();
   }
 
@@ -2288,6 +2415,7 @@
 
     if (src.mode === "classic") {
       const progress = loadClassicProgress();
+      const unlockedBefore = classicPackStatus(progress).filter(function(p){ return p.unlocked; }).length;
       // Keyed by answer, not level number — level numbers shift whenever
       // levels are reordered/added, which would otherwise silently point
       // old saved progress at the wrong puzzle.
@@ -2295,16 +2423,30 @@
       if (progress.completed.indexOf(solvedId) === -1) progress.completed.push(solvedId);
       saveClassicProgress(progress);
 
+      const packsNow = classicPackStatus(progress);
+      const unlockedAfter = packsNow.filter(function(p){ return p.unlocked; }).length;
       if (progress.completed.length >= CLASSIC_LEVELS.length) {
         state.screen = "classicComplete";
         state.play = null;
         render();
-      } else if (src.level < CLASSIC_LEVELS.length) {
-        startClassicLevel(src.level + 1);
-      } else {
-        // Last-numbered level, but other levels are still unfinished since
-        // all levels are playable in any order — send them back to pick one.
+      } else if (unlockedAfter > unlockedBefore) {
+        // A new pack just opened: show it off on the packs screen.
+        state.classicBanner = "🔓 " + packsNow[unlockedAfter - 1].glyph + " " + packsNow[unlockedAfter - 1].name + " unlocked!";
         goClassicSelect();
+      } else {
+        // Next unsolved level in this pack (after this one, then wrapping),
+        // else the next level anywhere that's open.
+        const pack = packsNow[packIndexOfLevel(src.level)];
+        const done = new Set(progress.completed);
+        const pos = pack.levels.findIndex(function(l){ return l.level === src.level; });
+        const order = pack.levels.slice(pos + 1).concat(pack.levels.slice(0, pos));
+        const inPack = order.find(function(l){ return !done.has(l.answer); });
+        const next = inPack ? inPack.level : nextClassicLevel(progress);
+        if (!inPack && pack.complete) {
+          state.classicBanner = "⭐⭐⭐ " + pack.name + " complete!";
+          goClassicSelect();
+        } else if (next) startClassicLevel(next);
+        else goClassicSelect();
       }
     } else if (src.mode === "daily") {
       const idx = DAILY_DIFFS.indexOf(src.difficulty);
@@ -2443,22 +2585,6 @@
     );
   }
 
-  function renderClassicProgressBar(progress){
-    const completedSet = new Set(progress.completed);
-    let nextUp = null;
-    for (let i = 0; i < CLASSIC_LEVELS.length; i++){
-      if (!completedSet.has(CLASSIC_LEVELS[i].answer)) { nextUp = CLASSIC_LEVELS[i].level; break; }
-    }
-    let segs = "";
-    CLASSIC_LEVELS.forEach(function(lvl){
-      let cls = "progress-seg";
-      if (completedSet.has(lvl.answer)) cls += " filled";
-      else if (lvl.level === nextUp) cls += " current";
-      segs += '<div class="' + cls + '"></div>';
-    });
-    return '<div class="progress-track">' + segs + '</div>';
-  }
-
   function renderProgressDots(total, currentIdx, isFilledFn){
     let dots = "";
     for (let i = 0; i < total; i++){
@@ -2485,11 +2611,11 @@
         '<p>A hand-made puzzle from Phoneticle\'s creator. Sound out the clues, say them out loud, and guess the answer.</p>' +
       '</div>' +
       '<div class="mode-grid">' +
-        '<div class="mode-card" data-action="go-classic">' +
+        '<div class="mode-card" data-action="continue-classic">' +
           '<span class="glyph">🧩</span>' +
           '<h3>Classic Mode</h3>' +
-          '<p>' + CLASSIC_LEVELS.length + ' handcrafted levels — play any of them, any order.</p>' +
-          '<div class="progress-mini">' + classicDone + ' / ' + CLASSIC_LEVELS.length + ' levels complete</div>' +
+          '<p>' + CLASSIC_LEVELS.length + ' handcrafted levels in ' + classicPacks().length + ' packs, from easy to hard. Earn stars and unlock the next pack.</p>' +
+          '<div class="progress-mini">' + (classicDone ? classicDone + ' / ' + CLASSIC_LEVELS.length + ' solved &middot; Continue &rarr;' : 'Start playing &rarr;') + '</div>' +
         '</div>' +
         '<div class="mode-card" data-action="go-daily">' +
           '<span class="glyph">🔤</span>' +
@@ -2505,43 +2631,89 @@
      RENDER — Classic select
   ========================================================= */
 
+  function packStarsHtml(n){
+    let h = "";
+    for (let i = 0; i < 3; i++) h += i < n ? "&#9733;" : '<span class="off">&#9733;</span>';
+    return '<span class="pack-stars" aria-label="' + n + ' of 3 stars">' + h + '</span>';
+  }
+
   function renderClassicSelect(){
     const progress = loadClassicProgress();
-    const completedSet = new Set(progress.completed);
-    let nextUp = null;
-    for (let i = 0; i < CLASSIC_LEVELS.length; i++){
-      if (!completedSet.has(CLASSIC_LEVELS[i].answer)) { nextUp = CLASSIC_LEVELS[i].level; break; }
+    const packs = classicPackStatus(progress);
+    const next = nextClassicLevel(progress);
+    const totalStars = packs.reduce(function(a, p){ return a + p.stars; }, 0);
+    const banner = state.classicBanner ? '<div class="pack-banner">' + escapeHtml(state.classicBanner) + '</div>' : "";
+    state.classicBanner = null;
+
+    let cont = "";
+    if (next) {
+      const pk = packs[packIndexOfLevel(next)];
+      const pos = pk.levels.findIndex(function(l){ return l.level === next; }) + 1;
+      cont =
+        '<div class="continue-card">' +
+          '<div><div class="cc-label">' + (progress.completed.length ? "Up next" : "Start here") + '</div>' +
+          '<div class="cc-title">' + pk.glyph + ' ' + escapeHtml(pk.name) + ' &middot; Level ' + pos + '</div></div>' +
+          '<button class="btn btn-primary" data-action="start-classic" data-level="' + next + '">Play &rarr;</button>' +
+        '</div>';
     }
-    let items = "";
-    CLASSIC_LEVELS.forEach(function(lvl){
-      const isComplete = completedSet.has(lvl.answer);
-      const isCurrent = !isComplete && lvl.level === nextUp;
-      let cls = "level-item";
-      if (isComplete) cls += " complete";
-      if (isCurrent) cls += " current";
 
-      const icon = isComplete ? "&#10003;" : "&#9654;";
-
-      items +=
-        '<div class="' + cls + '" data-action="start-classic" data-level="' + lvl.level + '">' +
-          '<div class="level-num">' + lvl.level + '</div>' +
-          '<div class="level-body">' +
-            '<div class="level-title">Level ' + lvl.level + '</div>' +
-            '<div class="level-sub">' + badgeHtml(lvl.difficulty) + '</div>' +
+    let cards = "";
+    packs.forEach(function(pk, i){
+      let cls = "pack-card";
+      if (!pk.unlocked) cls += " locked";
+      else if (pk.complete) cls += " done";
+      else if (next && packIndexOfLevel(next) === i) cls += " current";
+      const prev = packs[i - 1];
+      const sub = pk.unlocked
+        ? escapeHtml(pk.blurb)
+        : "&#128274; Solve " + Math.max(0, Math.min(PACK_UNLOCK, prev.total) - prev.solved) + " more in " + escapeHtml(prev.name) + " to unlock";
+      cards +=
+        '<div class="' + cls + '"' + (pk.unlocked ? ' data-action="open-pack" data-pack="' + i + '"' : '') + '>' +
+          '<div class="pack-glyph">' + (pk.unlocked ? pk.glyph : "&#128274;") + '</div>' +
+          '<div class="pack-body">' +
+            '<div class="pack-title">Pack ' + (i + 1) + ': ' + escapeHtml(pk.name) + '</div>' +
+            '<div class="pack-sub">' + sub + '</div>' +
+            '<div class="pack-bar"><div class="pack-bar-fill" style="width:' + Math.round(100 * pk.solved / pk.total) + '%"></div></div>' +
           '</div>' +
-          '<div class="level-status-icon">' + icon + '</div>' +
+          '<div class="pack-side">' + packStarsHtml(pk.stars) + '<div class="pack-count">' + pk.solved + '/' + pk.total + '</div></div>' +
         '</div>';
     });
 
     return (
       renderTopbar(true) +
-      '<div class="section-head"><h2>Classic Mode</h2></div>' +
-      renderClassicProgressBar(progress) +
-      '<div class="empty-note" style="margin-top:-14px;margin-bottom:18px;">All levels are unlocked — play them in any order.</div>' +
-      '<div class="level-list">' + items + '</div>' +
-      (progress.completed.length === CLASSIC_LEVELS.length
-        ? '<div class="empty-note">You\'ve completed every classic level. Nice work!</div>'
-        : '')
+      '<div class="section-head"><h2>Classic Mode</h2><span class="pack-stars" style="font-size:14px;">&#9733; ' + totalStars + ' / ' + (packs.length * 3) + '</span></div>' +
+      banner + cont +
+      '<div class="pack-list">' + cards + '</div>' +
+      '<div class="empty-note" style="margin-top:16px;">Solve ' + PACK_UNLOCK + ' levels in a pack to open the next one. Every 5 solved earns a star.</div>'
+    );
+  }
+
+  function renderClassicPack(){
+    const progress = loadClassicProgress();
+    const packs = classicPackStatus(progress);
+    const pk = packs[state.classicPackIdx] || packs[0];
+    const done = new Set(progress.completed);
+    let tiles = "";
+    pk.levels.forEach(function(lvl, j){
+      const isDone = done.has(lvl.answer);
+      const isNext = !isDone && pk.next && pk.next.level === lvl.level;
+      let cls = "level-tile";
+      if (isDone) cls += " complete"; else if (isNext) cls += " current";
+      tiles +=
+        '<div class="' + cls + '" data-action="start-classic" data-level="' + lvl.level + '" aria-label="Level ' + (j + 1) + ', ' + lvl.difficulty + (isDone ? ', solved' : '') + '">' +
+          (j + 1) +
+          '<span class="tile-mark">' + (isDone ? "&#10003;" : '<span class="tile-dot ' + lvl.difficulty + '" style="display:inline-block"></span>') + '</span>' +
+        '</div>';
+    });
+    return (
+      renderTopbar(true) +
+      '<div class="pack-nav">' +
+        '<button class="icon-btn" data-action="go-classic">&larr; All packs</button>' +
+        packStarsHtml(pk.stars) +
+      '</div>' +
+      '<div class="section-head"><h2>' + pk.glyph + ' ' + escapeHtml(pk.name) + '</h2><span class="pack-count">' + pk.solved + '/' + pk.total + ' solved</span></div>' +
+      '<div class="empty-note" style="margin-top:-10px;margin-bottom:16px;">' + escapeHtml(pk.blurb) + ' Dots show difficulty: <span class="tile-dot easy" style="display:inline-block"></span> easy, <span class="tile-dot medium" style="display:inline-block"></span> medium, <span class="tile-dot hard" style="display:inline-block"></span> hard.</div>' +
+      '<div class="level-tiles">' + tiles + '</div>'
     );
   }
 
@@ -2765,9 +2937,12 @@
     if (src.mode === "classic") {
       const progress = loadClassicProgress();
       const completedSet = new Set(progress.completed);
+      const pk = classicPacks()[packIndexOfLevel(src.level)];
+      const pos = pk.levels.findIndex(function(l){ return l.level === src.level; });
       left =
-        '<span class="puzzle-title">Level ' + src.level + ' / ' + CLASSIC_LEVELS.length + '</span>' +
-        renderProgressDots(CLASSIC_LEVELS.length, src.level - 1, function(i){ return completedSet.has(CLASSIC_LEVELS[i].answer); });
+        '<span class="puzzle-title">' + pk.glyph + ' ' + escapeHtml(pk.name) + ' &middot; ' + (pos + 1) + '/' + pk.levels.length + '</span>' +
+        '<button class="icon-btn" data-action="open-pack" data-pack="' + pk.idx + '">Levels</button>' +
+        renderProgressDots(pk.levels.length, pos, function(i){ return completedSet.has(pk.levels[i].answer); });
     } else if (src.mode === "author") {
       left = '<span class="puzzle-title">Author\'s Daily Puzzle</span>' +
         '<button class="icon-btn" data-action="author-archive">Past puzzles</button>';
@@ -3026,7 +3201,7 @@
         '</ul>' +
         '<b style="font-size:13px;">Modes</b>' +
         '<ul style="color:var(--text-dim);font-size:13.5px;line-height:1.8;padding-left:20px;margin:8px 0 0;">' +
-          '<li><b style="color:var(--text);">Classic</b> — ' + CLASSIC_LEVELS.length + ' handcrafted levels, all unlocked from the start. Play them in any order.</li>' +
+          '<li><b style="color:var(--text);">Classic</b> — ' + CLASSIC_LEVELS.length + ' handcrafted levels in packs of ' + PACK_SIZE + ', from easy to hard. Solve ' + PACK_UNLOCK + ' in a pack to unlock the next, and earn a star for every 5 you solve.</li>' +
           '<li><b style="color:var(--text);">Author\'s Daily Puzzle</b> — hand-made by Phoneticle\'s creator. The newest one is always waiting on the home screen.</li>' +
           '<li><b style="color:var(--text);">Daily Warm-Ups</b> — 3 fresh puzzles every day (easy, medium, hard), solved in order. Resets at midnight Eastern.</li>' +
         '</ul>' +
@@ -3046,6 +3221,7 @@
     let html = "";
     switch (state.screen) {
       case "classicSelect": html = renderClassicSelect(); break;
+      case "classicPack": html = renderClassicPack(); break;
       case "dailySelect": html = renderDailySelect(); break;
       case "authorSelect": html = renderAuthorSelect(); break;
       case "howToPlay": html = renderHowToPlay(); break;
@@ -3084,6 +3260,8 @@
     switch (action) {
       case "go-home": goHome(); break;
       case "go-classic": goClassicSelect(); break;
+      case "continue-classic": continueClassic(); break;
+      case "open-pack": goClassicPack(parseInt(target.getAttribute("data-pack"), 10)); break;
       case "go-daily": goDailySelect(); break;
       case "go-author": goAuthorSelect(); break;
       case "start-classic": startClassicLevel(parseInt(target.getAttribute("data-level"), 10)); break;
