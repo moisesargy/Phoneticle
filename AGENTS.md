@@ -202,14 +202,19 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
 - **Visits:** Cloudflare Web Analytics, switched on by the owner in the
   Cloudflare dashboard (Workers & Pages > phoneticle > Metrics > Web
   Analytics). Cloudflare injects its script; nothing in the repo.
-- **Plays:** `functions/api/stats.js`. The app batches "a visit", "first
-  visit today in this browser" and puzzles started / solved / revealed per
-  mode, and sends one beacon when the tab is hidden or closed (about one
-  KV write per visit; KV free tier is 1,000 writes a day, so move this to
-  D1 or Analytics Engine if traffic grows). Stored per Eastern day as
-  `stats:<date>` in the `AUTHOR_TIMES` KV namespace. Nothing personal.
+- **Plays:** `functions/api/stats.js`. Anonymous only: a random browser
+  ID in localStorage (`phoneticle_pid`), never a name, IP or location. The
+  app batches one beacon per visit (tab hidden or closed): visit, first
+  visit today, new browser, visible time, and per puzzle started / solved
+  / revealed / left with time spent and hints. Stored per Eastern day as
+  one KV value `stats:<date>` (totals, per puzzle, per browser) in the
+  `AUTHOR_TIMES` namespace, so about one KV write per visit (free tier
+  1,000 writes a day, shared with the speed chart; move to D1 if traffic
+  grows).
 - **Owner's view:** https://phoneticle.pages.dev/api/stats?key=<STATS_KEY>
-  (add `&format=json` for raw data). `STATS_KEY` is a secret the owner
+  (`&days=7|30|90`, `&format=json` for raw data). Sections: by day (new vs
+  returning, average visit), by puzzle (solve rate, hints, median solve
+  time), by anonymous player (what they played, time). `STATS_KEY` is a secret the owner
   sets in the Pages project (Settings > Variables and Secrets), then
   redeploys. Never show these numbers to players (see the player-count
   rule above).

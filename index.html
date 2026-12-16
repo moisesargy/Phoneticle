@@ -2180,6 +2180,7 @@
   };
 
   function freshPlayState(puzzle){
+    if (typeof statsLeave === "function") statsLeave();
     // "Reveal all sounds" was retired (owner, Dec 2026); drop it from any
     // older data, e.g. a cached puzzles.json.
     if (puzzle && Array.isArray(puzzle.hints)) puzzle.hints = puzzle.hints.filter(function(h){ return h.ci !== -2; });
@@ -2549,6 +2550,7 @@
   ========================================================= */
 
   function goHome(){
+    statsLeave();
     stopPuzzleTimer();
     state.screen = "home";
     state.puzzleSource = null;
@@ -2562,6 +2564,7 @@
   }
 
   function goClassicSelect(){
+    statsLeave();
     stopPuzzleTimer();
     state.screen = "classicSelect";
     state.play = null;
@@ -2577,6 +2580,7 @@
   function goClassicPack(idx){
     const packs = classicPackStatus();
     if (!packs[idx] || !packs[idx].unlocked) return;
+    statsLeave();
     stopPuzzleTimer();
     state.classicPackIdx = idx;
     state.screen = "classicPack";
@@ -2585,12 +2589,14 @@
   }
 
   function goDailySelect(){
+    statsLeave();
     state.screen = "dailySelect";
     render();
     ensureDailyLoaded(false);
   }
 
   function goAuthorArchive(){
+    statsLeave();
     state.screen = "authorArchive";
     state.play = null;
     render();
@@ -2609,6 +2615,7 @@
     state.puzzleSource = { mode: "classic", level: levelNum };
     statsBump("start", "classic");
     state.play = freshPlayState(puzzle);
+    statsPuzzleEvent(state.play, "start");
     state.screen = "puzzle";
     render();
     startPuzzleTimer();
@@ -2623,6 +2630,7 @@
     state.puzzleSource = { mode: "daily", difficulty: difficulty };
     statsBump("start", "daily");
     state.play = freshPlayState(puzzle);
+    statsPuzzleEvent(state.play, "start");
     state.screen = "puzzle";
     render();
     startPuzzleTimer();
@@ -2641,6 +2649,7 @@
     state.puzzleSource = { mode: "author" };
     statsBump("start", "author");
     state.play = freshPlayState(state.author.puzzle);
+    statsPuzzleEvent(state.play, "start");
     state.screen = "puzzle";
     render();
     startPuzzleTimer();
@@ -2743,6 +2752,7 @@
       play.feedback = { type: "right", msg: soundAlike ? "Correct! 🎉 (spelled " + play.puzzle.answer + ")" : "Correct! 🎉" };
       if (state.puzzleSource && state.puzzleSource.mode === "author" && authorAssistCount(play) === 0) loadAuthorStats(play);
       statsBump("solve", state.puzzleSource && state.puzzleSource.mode);
+      statsPuzzleEvent(play, "solve");
       play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
     } else if (isCloseGuess(guess, answer)) {
       play.feedback = { type: "close", msg: "So close! Check your spelling." };
@@ -2760,6 +2770,7 @@
     play.revealedAnswer = true;
     play.elapsedMs = Date.now() - play.startTime;
     statsBump("reveal", state.puzzleSource && state.puzzleSource.mode);
+    statsPuzzleEvent(play, "reveal");
     play.showCompletionModal = true;
     play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
     render();
@@ -3551,25 +3562,55 @@
 
   /* =========================================================
      PRIVATE PLAY STATS
-     Counts for the owner only (functions/api/stats.js; view needs the
-     STATS_KEY secret). Batched and sent once when the tab is hidden or
-     closed, so a visit costs about one request. Nothing personal is sent:
-     just "a visit", "first visit today in this browser", and how many
-     puzzles were started, solved and revealed per mode. Players never see
-     any of these numbers.
+     For the owner only (functions/api/stats.js; the view needs the
+     STATS_KEY secret). Anonymous: a random browser ID kept in
+     localStorage, never a name, IP or location. Batched and sent once when
+     the tab is hidden or closed, so a visit costs about one request.
+     Sends: visit / first visit today / new browser, time the tab was
+     visible, and per puzzle: started, solved, revealed or left, time spent
+     and hints used. Players never see any of these numbers.
   ========================================================= */
   const STATS_API = "/api/stats";
-  let statsBuf = null;
-  function statsReset(){ statsBuf = { visit: false, visitor: false, start: {}, solve: {}, reveal: {} }; }
+  let statsBuf = null, statsDirty = false, statsVisibleSince = null;
+  function statsReset(){ statsBuf = { pid: null, newPlayer: false, visit: false, visitor: false, activeMs: 0, start: {}, solve: {}, reveal: {}, puzzles: [] }; }
   statsReset();
-  let statsDirty = false;
+  const statsPid = (function(){
+    let id = null, fresh = false;
+    try {
+      id = localStorage.getItem("phoneticle_pid");
+      if (!id) { id = Math.random().toString(36).slice(2, 8) + Date.now().toString(36).slice(-4); localStorage.setItem("phoneticle_pid", id); fresh = true; }
+    } catch (e) { id = "anon"; }
+    return { id: id, fresh: fresh };
+  })();
   function statsBump(kind, mode){
     if (!mode || !statsBuf[kind]) return;
     statsBuf[kind][mode] = (statsBuf[kind][mode] || 0) + 1;
     statsDirty = true;
   }
+  function statsMode(){ return state.puzzleSource && state.puzzleSource.mode; }
+  function statsPuzzleEvent(play, outcome){
+    if (!play || !play.puzzle) return;
+    const mode = play._statsMode || statsMode();
+    if (!mode) return;
+    play._statsMode = mode;
+    const total = outcome === "solve" || outcome === "reveal" ? (play.elapsedMs || 0) : (Date.now() - play.startTime);
+    const ms = Math.max(0, total - (play._statsMs || 0));
+    play._statsMs = (play._statsMs || 0) + ms;
+    statsBuf.puzzles.push({ m: mode, a: play.puzzle.answer, o: outcome, ms: ms, t: total,
+      h: hintTapCount(play) + (play.categoryRevealed ? 1 : 0) });
+    if (outcome === "solve" || outcome === "reveal") play._statsDone = true;
+    statsDirty = true;
+  }
+  // A puzzle the player walks away from unfinished: count its time.
+  function statsLeave(){
+    const play = state.play;
+    if (play && !play._statsDone && !play.solved && !play.revealedAnswer) statsPuzzleEvent(play, "open");
+  }
   function statsFlush(){
+    statsLeave();
+    if (statsVisibleSince) { statsBuf.activeMs += Date.now() - statsVisibleSince; statsVisibleSince = document.visibilityState === "visible" ? Date.now() : null; statsDirty = true; }
     if (!statsDirty) return;
+    statsBuf.pid = statsPid.id;
     try {
       const blob = new Blob([JSON.stringify(statsBuf)], { type: "application/json" });
       if (!(navigator.sendBeacon && navigator.sendBeacon(STATS_API, blob))) {
@@ -3581,6 +3622,7 @@
   }
   (function statsInitVisit(){
     statsBuf.visit = true;
+    statsBuf.newPlayer = statsPid.fresh;
     try {
       const today = easternDateKey();
       if (localStorage.getItem("phoneticle_seen_day") !== today) {
@@ -3589,7 +3631,11 @@
       }
     } catch (e) {}
     statsDirty = true;
-    document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "hidden") statsFlush(); });
+    statsVisibleSince = document.visibilityState === "visible" ? Date.now() : null;
+    document.addEventListener("visibilitychange", function(){
+      if (document.visibilityState === "hidden") statsFlush();
+      else statsVisibleSince = Date.now();
+    });
     window.addEventListener("pagehide", statsFlush);
   })();
 
