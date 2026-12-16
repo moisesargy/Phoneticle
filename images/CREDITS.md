@@ -7,3 +7,6 @@
 - `earrings-lobe.jpg`: Pexels photo 4857708 by Vie Studio (Pexels
   license: free to use, no attribution required). Cropped to the earlobe
   with two hoop earrings, 240x200. Lord of the Rings clue 4 (EARRINGS).
+- `baby-bear.svg`: original drawing made for Phoneticle at the owner's
+  request (mama bear, baby bear, arrow at the baby). Barack Obama Author's
+  Puzzle, clue 3 (CUB).

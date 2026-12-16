@@ -205,8 +205,9 @@
           "sound": "A"
         },
         {
-          "type": "text",
-          "content": "Baby bear",
+          "type": "image",
+          "content": "images/baby-bear.svg",
+          "alt": "Baby bear: a mama bear and a baby bear, with an arrow pointing at the baby",
           "sound": "CUB"
         },
         {
