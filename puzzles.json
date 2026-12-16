@@ -1,25 +1,26 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T21:48:08.651Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-16T00:49:18.996Z",
+  "archiveIndex": 26,
   "easy": {
-    "answer": "Tornado",
-    "category": "Weather",
+    "answer": "Hercules",
+    "category": "Character",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "text",
-        "content": "Ripped apart",
-        "sound": "TORE"
-      },
-      {
         "type": "struck",
-        "content": "YEA",
-        "sound": "NAY"
+        "content": "HIM",
+        "sound": "HER"
+      },
+      {
+        "type": "big",
+        "content": "Q",
+        "sound": "Q"
       },
       {
         "type": "text",
-        "content": "Pizza ___ you knead",
-        "sound": "DOUGH"
+        "content": "Sign a ___ to rent an apartment",
+        "sound": "LEASE"
       }
     ],
     "hints": [
@@ -38,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It starts with \"T\" and has 7 letters.",
-        "text2": "Category: Weather."
+        "text": "A demigod with a dozen chores.",
+        "text2": "Twelve labors, one strongman."
       }
     ]
   },
   "medium": {
-    "answer": "Arkansas",
-    "category": "U.S. State",
+    "answer": "Spatula",
+    "category": "Object",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "big",
-        "content": "R",
-        "sound": "R"
+        "type": "text",
+        "content": "A petty quarrel",
+        "sound": "SPAT"
       },
       {
-        "type": "emoji",
-        "content": "🥫",
-        "sound": "CAN"
+        "type": "struck",
+        "content": "ME",
+        "sound": "YOU"
       },
       {
-        "type": "emoji",
-        "content": "🪚",
-        "sound": "SAW"
+        "type": "text",
+        "content": "Los Angeles, briefly",
+        "sound": "LA"
       }
     ],
     "hints": [
@@ -80,35 +81,40 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It starts with \"A\" and has 8 letters.",
-        "text2": "Category: U.S. State."
+        "text": "Lift, turn, repeat. It never cooks anything itself.",
+        "text2": "Pancakes need one to flip."
       }
     ]
   },
   "hard": {
-    "answer": "Harriet Tubman",
-    "category": "Historical Figure",
+    "answer": "Hippopotamus",
+    "category": "Animal",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "Covered in fur",
-        "sound": "HAIRY"
-      },
-      {
-        "type": "text",
-        "content": "Stephen King's killer-clown movie",
-        "sound": "IT"
+        "content": "Joint where your leg meets your body",
+        "sound": "HIP"
       },
       {
         "type": "emoji",
-        "content": "🛁",
-        "sound": "TUB"
+        "content": "⭕",
+        "sound": "OH"
       },
       {
         "type": "text",
-        "content": "Ladies and gentle___",
-        "sound": "MEN"
+        "content": "Cooking ___ for soup",
+        "sound": "POT"
+      },
+      {
+        "type": "big",
+        "content": "A",
+        "sound": "A"
+      },
+      {
+        "type": "text",
+        "content": "Mess up, like hair",
+        "sound": "MUSS"
       }
     ],
     "hints": [
@@ -129,11 +135,18 @@
         "ci": 3
       },
       {
+        "label": "Reveal clue 5 sound",
+        "ci": 4
+      },
+      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Two words, starting with \"H\" and \"T\".",
-        "text2": "Category: Historical Figure."
+        "text": "Africa's deadliest big animal sweats red.",
+        "text2": "Its name means 'river horse.'"
       }
+    ],
+    "alternates": [
+      "Hippo"
     ]
   }
 }
