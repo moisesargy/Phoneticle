@@ -3,7 +3,7 @@
 const PATTERNS = [
   [/rhymes? with|rhyming/i, '"rhymes with" clue'],
   [/\b(indefinite|definite) article\b|\barticle\b/i, 'grammar jargon (article)'],
-  [/\b(suffix|prefix|comparative|superlative|conjunction|preposition|pronoun|modal verb|adverb|adjective|interjection|syllable|phoneme|consonant|vowel|latin root)\b/i, 'grammar/linguistics jargon'],
+  [/\b(suffix|prefix|comparative|superlative|conjunction|preposition|pronoun|modal verb|adverb|adjective|past tense|present tense|future tense|plural of|singular of|interjection|syllable|phoneme|consonant|vowel|latin root)\b/i, 'grammar/linguistics jargon'],
   [/\bthe letter (after|before|that comes|right after)\b|\b(first|last|\d+(st|nd|rd|th)) letter of the alphabet\b/i, 'alphabet riddle'],
   [/exclamation of|hesitation sound|sound you make when/i, 'exclamation/filler'],
   [/sounds? like the letter|like the letter [A-Z]\b/i, 'letter-sound confirmation'],

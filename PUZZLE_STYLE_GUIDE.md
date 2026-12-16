@@ -176,6 +176,12 @@ The owner plays every day and sends screenshots of bad puzzles. Each
 fix adds a line here: what was wrong, and the general rule it taught.
 Check new puzzles against this list.
 
+- **Quality audit (Dec 16, 2026):** "Past tense of 'get'" (GOT) and "Moved
+  fast; past tense of run" (RAN) are grammar jargon; "past tense",
+  "plural of" and similar are now banned in `tools/banned_clues.js`. Also
+  don't reuse the same clue wording within a few days ("Hens ___ eggs",
+  "Finished, all ___" appeared twice in a week).
+
 - **Celine Dion (Dec 16, 2026): "Have your ___" -> SAY was "way too
   broad".** Say, way, cake, turn and fun all fit. **Open blanks rule:** a
   fill-in-the-blank must have one obvious filler. Before using one, list

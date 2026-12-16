@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Phoneticle: Free Daily Rebus Puzzle Game (Say It Out Loud)</title>
 <meta name="description" content="Phoneticle is a free daily rebus puzzle game. Sound out emoji, letters and clues, say them out loud, and guess the word. 3 new puzzles every day." />
 <link rel="canonical" href="https://phoneticle.pages.dev/" />
@@ -1732,7 +1732,7 @@
       alternates: ["T rex","T-rex","Tyrannosaurus rex"],
       clues: [
         { type: "emoji", content: "👔", sound: "TIE" },
-        { type: "text", content: "Moved fast; past tense of run", sound: "RAN" },
+        { type: "text", content: "Sprinted", sound: "RAN" },
         { type: "emoji", content: "⭕", sound: "OH" },
         { type: "text", content: "How muscles feel after a workout", sound: "SORE" },
         { type: "struck", content: "THEM", sound: "US" }
@@ -1961,6 +1961,12 @@
       return dot[diff] + " " + (r.solved ? "✅" : "👀") + " " + formatElapsed(r.ms).replace(/^0(\d:)/, "$1") + " · 💡" + r.hints;
     });
     return "Phoneticle #" + dailyNumber(state.daily.date) + " 🔊\n" + lines.join("\n") + "\nphoneticle.pages.dev";
+  }
+  // True when every tier was solved (not revealed) today.
+  function dailyAllSolved(){
+    const progress = state.daily.progress || loadDailyProgress(state.daily.date);
+    const results = progress.results || {};
+    return DAILY_DIFFS.every(function(d){ return !results[d] || results[d].solved; });
   }
   function shareDailyResults(){
     const text = buildDailyShareText();
@@ -3386,7 +3392,7 @@
         '<div class="completion-pane">' +
           '<span class="glyph">🎉</span>' +
           '<h2>Daily Warm-Ups complete!</h2>' +
-          '<p>You solved easy, medium, and hard for ' + escapeHtml(state.daily.date) + '. Come back at ' + getDailyResetTimeEastern() + ' Eastern for 3 new ones.</p>' +
+          '<p>You ' + (dailyAllSolved() ? 'solved' : 'finished') + ' easy, medium, and hard for ' + escapeHtml(state.daily.date) + '. Come back at ' + getDailyResetTimeEastern() + ' Eastern for 3 new ones.</p>' +
           renderDailyStats() +
           renderShareBlock() +
           '<div class="action-row" style="justify-content:center;">' +

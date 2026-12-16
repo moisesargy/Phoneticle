@@ -4698,7 +4698,7 @@
           },
           {
             "type": "text",
-            "content": "Hens ___ eggs, every morning",
+            "content": "Set something down flat",
             "sound": "LAY"
           },
           {
@@ -5524,7 +5524,7 @@
           },
           {
             "type": "text",
-            "content": "Finished, all ___",
+            "content": "Cooked enough, like a steak",
             "sound": "DONE"
           },
           {
@@ -6167,7 +6167,7 @@
           },
           {
             "type": "text",
-            "content": "Past tense of 'get'",
+            "content": "Received, like a gift",
             "sound": "GOT"
           },
           {
