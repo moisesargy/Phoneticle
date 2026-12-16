@@ -643,6 +643,11 @@
     border-radius:0 8px 8px 0;
   }
 
+  .hint-gif{
+    display:block;max-width:100%;max-height:220px;width:auto;height:auto;
+    margin-top:10px;border-radius:10px;border:1px solid var(--border);background:var(--elev-2);
+  }
+
   /* ---------- Loading / error ---------- */
   .center-pane{
     text-align:center;
@@ -826,16 +831,21 @@
   ========================================================= */
 
   function h(clueIdx, label){ return { label, ci: clueIdx }; }
-  function textHint(label, text, text2){ return text2 ? { label, ci: -1, text, text2 } : { label, ci: -1, text }; }
+  // extra (optional): { gif, gifAlt, gif2, gif2Alt } -- a GIF shown with the
+  // first hint and/or the second hint (see "GIF hints" in the style guide).
+  function textHint(label, text, text2, extra){
+    const hint = text2 ? { label, ci: -1, text, text2 } : { label, ci: -1, text };
+    return extra ? Object.assign(hint, extra) : hint;
+  }
 
   // flavorText: the cryptic first hint; secondText: a clearer second hint
   // that the same button offers after the first tap.
-  function buildLevelHints(clueCount, flavorLabel, flavorText, secondText){
+  function buildLevelHints(clueCount, flavorLabel, flavorText, secondText, extra){
     const hints = [];
     for (let i = 0; i < clueCount; i++){
       hints.push(h(i, "Reveal clue " + (i+1) + " sound"));
     }
-    hints.push(textHint(flavorLabel, flavorText, secondText));
+    hints.push(textHint(flavorLabel, flavorText, secondText, extra));
     return hints;
   }
 
@@ -2173,6 +2183,10 @@
     // "Reveal all sounds" was retired (owner, Dec 2026); drop it from any
     // older data, e.g. a cached puzzles.json.
     if (puzzle && Array.isArray(puzzle.hints)) puzzle.hints = puzzle.hints.filter(function(h){ return h.ci !== -2; });
+    // Warm the cache for any GIF hint so it shows instantly when tapped.
+    if (puzzle && Array.isArray(puzzle.hints)) puzzle.hints.forEach(function(h){
+      [h.gif, h.gif2].forEach(function(src){ if (src) { try { const im = new Image(); im.decoding = "async"; im.src = src; } catch (e) {} } });
+    });
     return {
       puzzle: puzzle,
       solved: false,
@@ -2183,6 +2197,8 @@
       hintsUsedIdx: new Set(),
       hintText: null,
       hintText2: null,
+      hintGif: null,           // { src, alt } shown with the first hint
+      hintGif2: null,          // { src, alt } shown with the second hint
       secondHintUsed: false,
       categoryRevealed: false,
       shake: false,
@@ -2761,6 +2777,11 @@
   function hintTapCount(play){ return play.hintsUsedIdx.size + (play.secondHintUsed ? 1 : 0); }
   function hintTotal(puzzle){ return puzzle.hints.length + (puzzle.hints.some(function(h){ return h.ci === -1 && h.text2; }) ? 1 : 0); }
 
+  function hintGifHtml(g){
+    if (!g || !g.src) return "";
+    return '<img class="hint-gif" src="' + escapeHtml(g.src) + '" alt="' + escapeHtml(g.alt) + '" decoding="async" draggable="false">';
+  }
+
   function useHint(hintIndex){
     const play = state.play;
     if (!play || play.solved || play.revealedAnswer) return;
@@ -2771,6 +2792,7 @@
       if (hint.ci === -1 && hint.text2 && !play.secondHintUsed) {
         play.secondHintUsed = true;
         play.hintText2 = hint.text2;
+        play.hintGif2 = hint.gif2 ? { src: hint.gif2, alt: hint.gif2Alt || "Hint animation" } : null;
         render();
       }
       return;
@@ -2780,6 +2802,7 @@
 
     if (hint.ci === -1) {
       play.hintText = hint.text || "No extra info for this one.";
+      play.hintGif = hint.gif ? { src: hint.gif, alt: hint.gifAlt || "Hint animation" } : null;
     } else if (hint.ci >= 0) {
       play.revealedClueIdx.add(hint.ci);
     }
@@ -3263,8 +3286,8 @@
             '<span class="hints-counter">Used <b>' + hintTapCount(play) + '</b> / ' + hintTotal(puzzle) + '</span>' +
           '</div>' +
           '<div class="hint-grid">' + hintBtns + '</div>' +
-          (play.hintText ? '<div class="hint-revealed-text">' + escapeHtml(play.hintText) + '</div>' : '') +
-          (play.hintText2 ? '<div class="hint-revealed-text hint-second">' + escapeHtml(play.hintText2) + '</div>' : '') +
+          (play.hintText ? '<div class="hint-revealed-text">' + escapeHtml(play.hintText) + hintGifHtml(play.hintGif) + '</div>' : '') +
+          (play.hintText2 ? '<div class="hint-revealed-text hint-second">' + escapeHtml(play.hintText2) + hintGifHtml(play.hintGif2) + '</div>' : '') +
         '</div>';
     }
 

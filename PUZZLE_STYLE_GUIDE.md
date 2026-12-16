@@ -110,6 +110,21 @@ Author's Puzzle). Write new puzzles the same way:
   Aim for a lateral fact or wordplay the player has to connect, but keep
   it fair (it should click once you know the answer).
 
+### GIF hints (owner asked, Dec 2026)
+
+- A "Give me a hint" can carry a GIF: `gif` + `gifAlt` show with the
+  first tap, `gif2` + `gif2Alt` with the second tap. Daily/Author: add the
+  fields to the hint object (`ci: -1`). Classic: pass them as the 5th
+  argument, `buildLevelHints(n, "Give me a hint", "...", "...", { gif:
+  "images/x.gif", gifAlt: "..." })`.
+- The file lives in `images/` as `.gif` or `.webp` (webp is smaller), under
+  1500 KB (aim under 700 KB), with alt text saying what it shows. The app
+  preloads it when the puzzle opens. `check_puzzles.js` enforces all this.
+- Same rules as the hint text: it nudges, it never shows or spells the
+  answer. The first-tap GIF stays cryptic; save the obvious one for
+  `gif2`. Prefer a real, free-to-use clip (record the source in
+  `images/CREDITS.md`), not a generated one.
+
 ## The golden rule
 
 **Every clue must be something an ordinary player can read once and

@@ -123,6 +123,22 @@ function check(entry, all) {
         answerWords.filter(w => w.length > 2 && !STOPWORDS.includes(w) && hw.includes(w)).forEach(w => errors.push('the ' + which + ' hint names the answer word ' + w + ': "' + t + '"'));
       });
     }
+    // GIF hints: a local, small .gif/.webp with alt text, on the
+    // "Give me a hint" button only (gif = first tap, gif2 = second tap).
+    [['gif', 'gifAlt'], ['gif2', 'gif2Alt']].forEach(([k, altK]) => {
+      if (!h[k]) return;
+      if (h.ci !== -1) { errors.push(k + ' is only allowed on the "Give me a hint" hint'); return; }
+      if (k === 'gif2' && !h.text2) errors.push('gif2 needs a second hint (text2) to show with');
+      if (!/^images\/[\w.-]+\.(gif|webp)$/i.test(h[k])) { errors.push(k + ' must be a .gif or .webp in images/ (got "' + h[k] + '")'); return; }
+      const f = path.join(ROOT, h[k]);
+      if (!fs.existsSync(f)) errors.push(k + ' file is missing: ' + h[k]);
+      else {
+        const kb = fs.statSync(f).size / 1024;
+        if (kb > 1500) errors.push(k + ' is ' + Math.round(kb) + ' KB; keep GIF hints under 1500 KB so they load fast on phones');
+        else if (kb > 700) warnings.push(k + ' is ' + Math.round(kb) + ' KB; under 700 KB loads faster');
+      }
+      if (!h[altK] || String(h[altK]).trim().length < 5) errors.push(k + ' needs alt text (' + altK + ') describing what it shows');
+    });
   });
   // ANSWER (18)
   if (!p.category || VAGUE_CATEGORIES.includes(String(p.category).toLowerCase())) errors.push('category "' + p.category + '" is too vague');
