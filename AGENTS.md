@@ -197,6 +197,23 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
   `AUTHOR_TIMES` for production). Without it the API answers 503 and the
   app just hides the comparison. A binding change needs a new deploy.
 
+## Visitor and play stats (private, owner only)
+
+- **Visits:** Cloudflare Web Analytics, switched on by the owner in the
+  Cloudflare dashboard (Workers & Pages > phoneticle > Metrics > Web
+  Analytics). Cloudflare injects its script; nothing in the repo.
+- **Plays:** `functions/api/stats.js`. The app batches "a visit", "first
+  visit today in this browser" and puzzles started / solved / revealed per
+  mode, and sends one beacon when the tab is hidden or closed (about one
+  KV write per visit; KV free tier is 1,000 writes a day, so move this to
+  D1 or Analytics Engine if traffic grows). Stored per Eastern day as
+  `stats:<date>` in the `AUTHOR_TIMES` KV namespace. Nothing personal.
+- **Owner's view:** https://phoneticle.pages.dev/api/stats?key=<STATS_KEY>
+  (add `&format=json` for raw data). `STATS_KEY` is a secret the owner
+  sets in the Pages project (Settings > Variables and Secrets), then
+  redeploys. Never show these numbers to players (see the player-count
+  rule above).
+
 ## Search engines (SEO)
 
 - `index.html` head: title, meta description, canonical

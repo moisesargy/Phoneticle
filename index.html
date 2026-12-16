@@ -2607,6 +2607,7 @@
     const puzzle = CLASSIC_LEVELS.find(function(l){ return l.level === levelNum; });
     if (!puzzle) return;
     state.puzzleSource = { mode: "classic", level: levelNum };
+    statsBump("start", "classic");
     state.play = freshPlayState(puzzle);
     state.screen = "puzzle";
     render();
@@ -2620,6 +2621,7 @@
     const puzzle = state.daily.puzzles[difficulty];
     if (!puzzle) return;
     state.puzzleSource = { mode: "daily", difficulty: difficulty };
+    statsBump("start", "daily");
     state.play = freshPlayState(puzzle);
     state.screen = "puzzle";
     render();
@@ -2637,6 +2639,7 @@
     state.author.key = authorKeyFor(state.author.puzzle);
     state.author.progress = loadAuthorProgress(state.author.key);
     state.puzzleSource = { mode: "author" };
+    statsBump("start", "author");
     state.play = freshPlayState(state.author.puzzle);
     state.screen = "puzzle";
     render();
@@ -2739,6 +2742,7 @@
       play.showCompletionModal = true;
       play.feedback = { type: "right", msg: soundAlike ? "Correct! 🎉 (spelled " + play.puzzle.answer + ")" : "Correct! 🎉" };
       if (state.puzzleSource && state.puzzleSource.mode === "author" && authorAssistCount(play) === 0) loadAuthorStats(play);
+      statsBump("solve", state.puzzleSource && state.puzzleSource.mode);
       play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
     } else if (isCloseGuess(guess, answer)) {
       play.feedback = { type: "close", msg: "So close! Check your spelling." };
@@ -2755,6 +2759,7 @@
     if (!play || play.solved || play.revealedAnswer) return;
     play.revealedAnswer = true;
     play.elapsedMs = Date.now() - play.startTime;
+    statsBump("reveal", state.puzzleSource && state.puzzleSource.mode);
     play.showCompletionModal = true;
     play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
     render();
@@ -3543,6 +3548,50 @@
       }
     }
   });
+
+  /* =========================================================
+     PRIVATE PLAY STATS
+     Counts for the owner only (functions/api/stats.js; view needs the
+     STATS_KEY secret). Batched and sent once when the tab is hidden or
+     closed, so a visit costs about one request. Nothing personal is sent:
+     just "a visit", "first visit today in this browser", and how many
+     puzzles were started, solved and revealed per mode. Players never see
+     any of these numbers.
+  ========================================================= */
+  const STATS_API = "/api/stats";
+  let statsBuf = null;
+  function statsReset(){ statsBuf = { visit: false, visitor: false, start: {}, solve: {}, reveal: {} }; }
+  statsReset();
+  let statsDirty = false;
+  function statsBump(kind, mode){
+    if (!mode || !statsBuf[kind]) return;
+    statsBuf[kind][mode] = (statsBuf[kind][mode] || 0) + 1;
+    statsDirty = true;
+  }
+  function statsFlush(){
+    if (!statsDirty) return;
+    try {
+      const blob = new Blob([JSON.stringify(statsBuf)], { type: "application/json" });
+      if (!(navigator.sendBeacon && navigator.sendBeacon(STATS_API, blob))) {
+        fetch(STATS_API, { method: "POST", body: blob, keepalive: true }).catch(function(){});
+      }
+    } catch (e) {}
+    statsReset();
+    statsDirty = false;
+  }
+  (function statsInitVisit(){
+    statsBuf.visit = true;
+    try {
+      const today = easternDateKey();
+      if (localStorage.getItem("phoneticle_seen_day") !== today) {
+        statsBuf.visitor = true;
+        localStorage.setItem("phoneticle_seen_day", today);
+      }
+    } catch (e) {}
+    statsDirty = true;
+    document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "hidden") statsFlush(); });
+    window.addEventListener("pagehide", statsFlush);
+  })();
 
   /* =========================================================
      INIT
