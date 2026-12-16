@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-16T00:49:18.996Z",
-  "archiveIndex": 26,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T15:41:42.493Z",
+  "archiveIndex": 27,
   "easy": {
-    "answer": "Hercules",
-    "category": "Character",
+    "answer": "Spotify",
+    "category": "App",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "struck",
-        "content": "HIM",
-        "sound": "HER"
-      },
-      {
-        "type": "big",
-        "content": "Q",
-        "sound": "Q"
+        "type": "text",
+        "content": "Small mark or stain",
+        "sound": "SPOT"
       },
       {
         "type": "text",
-        "content": "Sign a ___ to rent an apartment",
-        "sound": "LEASE"
+        "content": "\"What ___ it rains?\"",
+        "sound": "IF"
+      },
+      {
+        "type": "emoji",
+        "content": "👁️",
+        "sound": "EYE"
       }
     ],
     "hints": [
@@ -39,62 +39,20 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "A demigod with a dozen chores.",
-        "text2": "Twelve labors, one strongman."
+        "text": "Every December it tells you too much about yourself.",
+        "text2": "'Wrapped' arrives every December."
       }
     ]
   },
   "medium": {
-    "answer": "Spatula",
-    "category": "Object",
+    "answer": "Kaleidoscope",
+    "category": "Toy",
     "difficulty": "medium",
     "clues": [
       {
         "type": "text",
-        "content": "A petty quarrel",
-        "sound": "SPAT"
-      },
-      {
-        "type": "struck",
-        "content": "ME",
-        "sound": "YOU"
-      },
-      {
-        "type": "text",
-        "content": "Los Angeles, briefly",
-        "sound": "LA"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "Lift, turn, repeat. It never cooks anything itself.",
-        "text2": "Pancakes need one to flip."
-      }
-    ]
-  },
-  "hard": {
-    "answer": "Hippopotamus",
-    "category": "Animal",
-    "difficulty": "hard",
-    "clues": [
-      {
-        "type": "text",
-        "content": "Joint where your leg meets your body",
-        "sound": "HIP"
+        "content": "Crash into each other",
+        "sound": "COLLIDE"
       },
       {
         "type": "emoji",
@@ -103,18 +61,55 @@
       },
       {
         "type": "text",
-        "content": "Cooking ___ for soup",
-        "sound": "POT"
+        "content": "Rifle ___ for aiming",
+        "sound": "SCOPE"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
       },
       {
-        "type": "big",
-        "content": "A",
-        "sound": "A"
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "Mirrors and beads in a tube, never the same twice.",
+        "text2": "Turn the tube and the pattern changes."
+      }
+    ]
+  },
+  "hard": {
+    "answer": "Celine Dion",
+    "category": "Celebrity",
+    "difficulty": "hard",
+    "clues": [
+      {
+        "type": "text",
+        "content": "Simon ___s",
+        "sound": "SAY"
       },
       {
         "type": "text",
-        "content": "Mess up, like hair",
-        "sound": "MUSS"
+        "content": "Not fat; thin and fit",
+        "sound": "LEAN"
+      },
+      {
+        "type": "big",
+        "content": "D",
+        "sound": "DEE"
+      },
+      {
+        "type": "struck",
+        "content": "OFF",
+        "sound": "ON"
       }
     ],
     "hints": [
@@ -135,18 +130,11 @@
         "ci": 3
       },
       {
-        "label": "Reveal clue 5 sound",
-        "ci": 4
-      },
-      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Africa's deadliest big animal sweats red.",
-        "text2": "Its name means 'river horse.'"
+        "text": "Her heart went on, and on.",
+        "text2": "Her heart will go on."
       }
-    ],
-    "alternates": [
-      "Hippo"
     ]
   }
 }
