@@ -187,6 +187,56 @@
       "alternates": [
         "The Lord of the Rings"
       ]
+    },
+    {
+      "answer": "Barack Obama",
+      "category": "President",
+      "difficulty": "hard",
+      "date": "2026-12-16",
+      "clues": [
+        {
+          "type": "text",
+          "content": "Lawyer exam",
+          "sound": "BAR"
+        },
+        {
+          "type": "big",
+          "content": "A",
+          "sound": "A"
+        },
+        {
+          "type": "text",
+          "content": "Baby bear",
+          "sound": "CUB"
+        },
+        {
+          "type": "text",
+          "content": "Contraction of \"I'm gonna\"",
+          "sound": "IMMA"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ],
+      "alternates": [
+        "Obama",
+        "President Obama"
+      ]
     }
   ]
 }
