@@ -176,6 +176,19 @@ The owner plays every day and sends screenshots of bad puzzles. Each
 fix adds a line here: what was wrong, and the general rule it taught.
 Check new puzzles against this list.
 
+- **Celine Dion (Dec 16, 2026): "Have your ___" -> SAY was "way too
+  broad".** Say, way, cake, turn and fun all fit. **Open blanks rule:** a
+  fill-in-the-blank must have one obvious filler. Before using one, list
+  every common word that fits; if there's more than one, narrow it ("Simon
+  ___s") or use a definition instead ("Ledge under a window" for SILL, not
+  "Window ___"). Shapes that are usually open: one word then the blank
+  ("Hockey ___", "Window ___"), and a verb + "your/my" then the blank
+  ("Have your ___"). Same sweep fixed "It's ___ turn!" (MY -> "Oh ___
+  gosh!"), "Guys and ___s" (GAL; "dolls" also fits), "Gym ___, a fitness
+  fan" (BUFF; "rat"), "Hockey ___" (STICK; puck, rink). Known open blanks
+  are errors via `OPEN_BLANKS` in `tools/qc_lists.js` (add each new one);
+  the open shapes above are checker warnings to judge.
+
 - **Gladiator (Daily):** SAD crossed out with sound GLAD. The
   opposite of SAD isn't clearly GLAD, and the app's old antonym
   "auto-correct" changed the shown sound to HAPPY, which made the

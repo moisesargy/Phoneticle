@@ -92,4 +92,14 @@ const ANTONYMS = {
 // Categories too vague to help a player.
 const VAGUE_CATEGORIES = ['word', 'words', 'thing', 'things', 'mystery', 'misc', 'other', 'phrase', 'stuff', 'random', 'general'];
 
-module.exports = { EMOJI_WORDS, EMOJI_AMBIGUOUS, ANTONYMS, VAGUE_CATEGORIES };
+// Fill-in-the-blank clues whose blank has several common answers (owner,
+// Dec 2026: "Have your ___" -> SAY was "way too broad": say, way, cake,
+// turn...). Lowercased, punctuation and quotes stripped, blank = "_".
+// A clue in this list is an error; add every new one the owner catches.
+const OPEN_BLANKS = [
+  'have your _', 'window _', 'its _ turn', 'guys and _ s', 'gym _', 'hockey _',
+  'gym _ a fitness fan', 'take a _', 'make a _', 'give it a _', 'on the _',
+  'in the _', 'big _', 'good _', 'come _', 'go _', 'get _', 'all _'
+];
+
+module.exports = { EMOJI_WORDS, EMOJI_AMBIGUOUS, ANTONYMS, VAGUE_CATEGORIES, OPEN_BLANKS };

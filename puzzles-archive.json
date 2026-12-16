@@ -3854,7 +3854,7 @@
         "clues": [
           {
             "type": "text",
-            "content": "Have your ___",
+            "content": "Simon ___s",
             "sound": "SAY"
           },
           {
@@ -3949,7 +3949,7 @@
         "clues": [
           {
             "type": "text",
-            "content": "Window ___",
+            "content": "Ledge under a window",
             "sound": "SILL"
           },
           {
@@ -4006,7 +4006,7 @@
           },
           {
             "type": "text",
-            "content": "\"It's ___ turn!\"",
+            "content": "\"Oh ___ gosh!\"",
             "sound": "MY"
           },
           {
@@ -4137,7 +4137,7 @@
         "clues": [
           {
             "type": "text",
-            "content": "Guys and ___s",
+            "content": "Cowboy word for a girl",
             "sound": "GAL"
           },
           {
@@ -4467,7 +4467,7 @@
         "clues": [
           {
             "type": "text",
-            "content": "Gym ___, a fitness fan",
+            "content": "Muscular and toned",
             "sound": "BUFF"
           },
           {
@@ -5582,7 +5582,7 @@
           },
           {
             "type": "text",
-            "content": "Hockey ___",
+            "content": "Hockey ___ for hitting the puck",
             "sound": "STICK"
           }
         ],

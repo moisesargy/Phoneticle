@@ -14,7 +14,7 @@ const fs = require('fs');
 const path = require('path');
 const { loadAll, ROOT } = require('./load_all');
 const { lookup, words, soundMatch, LETTER_NAMES } = require('./phonetics');
-const { EMOJI_WORDS, EMOJI_AMBIGUOUS, ANTONYMS, VAGUE_CATEGORIES } = require('./qc_lists');
+const { EMOJI_WORDS, EMOJI_AMBIGUOUS, ANTONYMS, VAGUE_CATEGORIES, OPEN_BLANKS } = require('./qc_lists');
 
 // Sound-match cost above which a puzzle fails. 0 = identical phonemes. Small
 // costs come from unstressed vowels (A as "uh"), voicing (S/Z) and dropped
@@ -72,6 +72,21 @@ function check(entry, all) {
       // CLUES (10, 11)
       if (PRONOUNCE_HINT.test(content)) errors.push(n + ': clue explains its own pronunciation');
       if (TRIVIA.test(content)) warnings.push(n + ': brand/magazine clue; fine only if most players know it');
+      // Open blanks: a "___" that many common words fill. Known ones are
+      // errors; a short blank with no narrowing words is a warning to judge.
+      if (/_{2,}/.test(content)) {
+        const blankKey = content.toLowerCase().replace(/_{2,}/g, ' _ ').replace(/[^a-z_ ]/g, '').replace(/\s+/g, ' ').trim();
+        if (OPEN_BLANKS.includes(blankKey)) errors.push(n + ': the blank has several common answers; use a clue that only ' + c.sound + ' fits (see "Open blanks" in the style guide)');
+        else {
+          // "Window ___", "Bowling ___" (one word then the blank) and
+          // "Have your ___" (verb + possessive then the blank) are the shapes
+          // that usually take many answers.
+          const t = blankKey.split(' ');
+          const endsInBlank = /^_/.test(t[t.length - 1]);
+          const openShape = endsInBlank && (t.length === 2 || (t.length === 3 && /^(your|my|his|her|their|our|a|the)$/.test(t[1])));
+          if (openShape && !/[,;:(]|\bfor\b/i.test(content)) warnings.push(n + ': open fill-in-the-blank; check only ' + c.sound + ' fits (if several common words fit, rewrite it)');
+        }
+      }
     }
     // CLUES (9): a clue must never just show its own word. Emoji with
     // letters printed on them (🔙 BACK, 🆓 FREE, 🆗 OK, 🔝 TOP) and text
