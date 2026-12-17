@@ -1980,7 +1980,7 @@
       if (!r) return dot[diff] + " " + (progress[diff] === "complete" ? "✅" : "⬜");
       return dot[diff] + " " + (r.solved ? "✅" : "👀") + " " + formatElapsed(r.ms).replace(/^0(\d:)/, "$1") + " · 💡" + r.hints;
     });
-    return "Phoneticle #" + dailyNumber(state.daily.date) + " 🔊\n" + lines.join("\n") + "\nphoneticle.pages.dev";
+    return "Phoneticle #" + dailyNumber(state.daily.date) + " 🔊\n" + lines.join("\n") + "\nhttps://phoneticle.pages.dev";
   }
   // True when every tier was solved (not revealed) today.
   function dailyAllSolved(){
@@ -3143,7 +3143,7 @@
       '<div class="diff-list">' + items + '</div>' +
       (allDone ? renderShareBlock() : "") +
       renderDailyStats() +
-      '<div class="empty-note">Resets at midnight &middot; complete easy before medium, medium before hard.</div>'
+      '<div class="empty-note">New puzzles at midnight Eastern &middot; complete easy before medium, medium before hard.</div>'
     );
   }
 
