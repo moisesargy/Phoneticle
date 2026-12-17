@@ -68,6 +68,7 @@ const EMOJI_AMBIGUOUS = {
 
 // Crossed-out word -> the ONE opposite an ordinary player says first.
 const ANTONYMS = {
+  PM: 'AM', AM: 'PM', YOUR: 'MY', MY: 'YOUR', OUTS: 'INS', INS: 'OUTS', STAYS: 'GOES', GOES: 'STAYS', "ISN'T": 'IS',
   INTERESTED: 'BORED', BORED: 'INTERESTED', HEALTHY: 'SICK', SICK: 'HEALTHY',
   HIM: 'HER', HER: 'HIM', HE: 'SHE', SHE: 'HE', OFF: 'ON', ON: 'OFF', OUT: 'IN', IN: 'OUT',
   UP: 'DOWN', DOWN: 'UP', SUBTRACT: 'ADD', ADD: 'SUBTRACT', PRO: 'CON', CON: 'PRO',

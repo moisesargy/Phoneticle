@@ -260,7 +260,9 @@ console for errors and test at phone width (375px) as well as desktop.
 
 ## Known loose ends
 
-- Daily archive: 46 days, anchored at day 25 = 2026-12-14, so it runs to
-  2027-01-03; the weekly routine should keep it ahead. Strong hard answers
-  are the scarce resource.
+- Daily archive: 74 days, anchored at day 25 = 2026-12-14, so it runs to
+  2027-01-31 (Jan 4-31 added Dec 17, 2026, spaced so no tile sound other
+  than OH/TOE/KNEE/EYE/AIR repeats within 7 days and no day has two answers
+  from the same group). The weekly routine should keep it ahead. Strong
+  hard answers are the scarce resource.
 - Classic mediums with only 3 clues were deferred by the owner.
