@@ -247,7 +247,7 @@
       "clues": [
         {
           "type": "image",
-          "content": "images/marble-minus-bull.svg",
+          "content": "images/marble-minus-bull.webp",
           "wide": true,
           "alt": "Marble minus bull",
           "sound": "MAR"
