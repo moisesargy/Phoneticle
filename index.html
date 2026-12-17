@@ -1991,7 +1991,8 @@
       const r = results[diff];
       if (!r) return dot[diff] + " " + name[diff] + "  " + (progress[diff] === "complete" ? "✅" : "⬜");
       totalMs += r.ms || 0; totalHints += r.hints || 0;
-      return dot[diff] + " " + name[diff] + "  " + (r.solved ? "✅" : "👀") + " " + shareTime(r.ms) + " · 💡" + r.hints;
+      const tier = speedTierFor(Math.max(1, Math.floor((r.ms || 0) / 1000)), tiersFor(diff));
+      return dot[diff] + " " + name[diff] + "  " + (r.solved ? tier.emoji + " " + tier.name : "👀 Revealed") + " · " + shareTime(r.ms) + " · 💡" + r.hints;
     });
     rows.push("⏱ " + shareTime(totalMs) + " total · 💡 " + hintsWord(totalHints));
     return { title: "Daily Warm-Ups #" + dailyNumber(state.daily.date), day: shareDay(state.daily.date), rows: rows };
@@ -2029,7 +2030,11 @@
         const boxY = 490, rowH = 92, boxH = spec.rows.length * rowH + 50;
         if (g.roundRect) { g.beginPath(); g.roundRect(70, boxY, W - 140, boxH, 36); g.fill(); g.stroke(); }
         else { g.fillRect(70, boxY, W - 140, boxH); }
-        g.font = "600 50px Inter, system-ui, sans-serif"; g.fillStyle = "#f3f3f1";
+        let fs = 50;
+        g.font = "600 " + fs + "px Inter, system-ui, sans-serif";
+        const widest = Math.max.apply(null, spec.rows.map(function(r){ return g.measureText(r).width; }));
+        if (widest > W - 220) { fs = Math.floor(fs * (W - 220) / widest); g.font = "600 " + fs + "px Inter, system-ui, sans-serif"; }
+        g.fillStyle = "#f3f3f1";
         spec.rows.forEach(function(r, i){ g.fillText(r, 110, boxY + 85 + i * rowH); });
         g.font = "700 44px 'Space Grotesk', system-ui, sans-serif"; g.fillStyle = "#c8f135";
         g.fillText("▶ phoneticle.pages.dev", 90, H - 90);
@@ -2564,9 +2569,18 @@
     { name: "Steady",    max: 120, emoji: "🚶" },
     { name: "Thoughtful", max: 300, emoji: "🤔" }
   ];
-  function speedTierFor(sec){
-    const t = SPEED_TIERS.find(function(t){ return sec < t.max; });
-    return t || SPEED_TIERS[SPEED_TIERS.length - 1];
+  // Warm-Up speed brackets, tuned per difficulty (seconds, upper bounds).
+  // Same names and emoji as the Author's Puzzle rating.
+  const WARMUP_TIER_MAX = { easy: [15, 30, 60, 300], medium: [20, 45, 90, 300], hard: [30, 60, 120, 300] };
+  function tiersFor(diff){
+    const m = WARMUP_TIER_MAX[diff];
+    if (!m) return SPEED_TIERS;
+    return SPEED_TIERS.map(function(t, i){ return { name: t.name, emoji: t.emoji, max: m[i] }; });
+  }
+  function speedTierFor(sec, tiers){
+    tiers = tiers || SPEED_TIERS;
+    const t = tiers.find(function(t){ return sec < t.max; });
+    return t || tiers[tiers.length - 1];
   }
 
   /* Author's Puzzle result, spoiler-free: rating, full time, hints. */
@@ -2601,7 +2615,11 @@
     );
   }
 
-  function renderSpeedRating(mySec){
+  function renderSpeedRating(mySec, tiers, hints){
+    const SPEED_TIERS_ = tiers || SPEED_TIERS;
+    return renderSpeedGauge(mySec, SPEED_TIERS_, hints || 0);
+  }
+  function renderSpeedGauge(mySec, SPEED_TIERS, hints){
     let ti = SPEED_TIERS.findIndex(function(t){ return mySec < t.max; });
     if (ti < 0) ti = SPEED_TIERS.length - 1;
     const lo = ti ? SPEED_TIERS[ti - 1].max : 0, hi = SPEED_TIERS[ti].max;
@@ -2614,7 +2632,7 @@
     });
     return (
       '<div class="rank-box">' +
-        '<div class="rank-head">Your speed: <b>' + fmtSecs(mySec) + '</b> with no hints</div>' +
+        '<div class="rank-head">Your speed: <b>' + fmtSecs(mySec) + '</b> with ' + (hints ? hints + ' hint' + (hints === 1 ? '' : 's') : 'no hints') + '</div>' +
         '<div class="speed-tier">' + SPEED_TIERS[ti].emoji + ' ' + SPEED_TIERS[ti].name + '</div>' +
         '<div class="speed-gauge" role="img" aria-label="Speed rating: ' + SPEED_TIERS[ti].name + '">' + segs +
           '<span class="speed-marker" style="left:' + Math.max(1, Math.min(99, left)).toFixed(1) + '%"></span></div>' +
@@ -3582,6 +3600,9 @@
               '</div>' +
             '</div>' +
             (state.puzzleSource && state.puzzleSource.mode === "author" ? renderAuthorRank(play) + renderAuthorShareBlock() : '') +
+            (state.puzzleSource && state.puzzleSource.mode === "daily" && play.solved
+              ? renderSpeedRating(Math.max(1, Math.floor((play.elapsedMs || 0) / 1000)), tiersFor(state.puzzleSource.difficulty), hintCount)
+              : '') +
             '<p class="modal-summary">' +
               (play.solved
                 ? 'You finished it in <b>' + formatElapsed(play.elapsedMs) + '</b> with <b>' + hintCount + ' hint' + (hintCount === 1 ? "" : "s") + '</b>.'
