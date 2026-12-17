@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="The word PIG inside a red circle with a slash through it">
+  <!-- Original drawing for Phoneticle (owner's card): a "no PIG" sign = CON. -->
+  <rect x="4" y="4" width="192" height="192" rx="26" fill="#ffffff"/>
+  <text x="100" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="64" fill="#1b1b1b" letter-spacing="2">PIG</text>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#d62828" stroke-width="16"/>
+  <line x1="45" y1="45" x2="155" y2="155" stroke="#d62828" stroke-width="16" stroke-linecap="round"/>
+</svg>

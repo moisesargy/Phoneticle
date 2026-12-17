@@ -298,6 +298,67 @@
       "alternates": [
         "Zuckerberg"
       ]
+    },
+    {
+      "answer": "Abraham Lincoln",
+      "category": "U.S. President",
+      "difficulty": "hard",
+      "date": "2026-12-18",
+      "clues": [
+        {
+          "type": "text",
+          "content": "Nickname for the father of Isaac and Ishmael",
+          "sound": "ABE"
+        },
+        {
+          "type": "text",
+          "content": "Egyptian sun god",
+          "sound": "RAH"
+        },
+        {
+          "type": "text",
+          "content": "Pig meat",
+          "sound": "HAM"
+        },
+        {
+          "type": "text",
+          "content": "Jeremy ___, famous Asian NBA player",
+          "sound": "LIN"
+        },
+        {
+          "type": "image",
+          "content": "images/no-pig-sign.svg",
+          "alt": "The word PIG in a red no sign",
+          "sound": "CON"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        },
+        {
+          "label": "Reveal clue 5 sound",
+          "ci": 4
+        }
+      ],
+      "alternates": [
+        "Lincoln",
+        "Abe Lincoln",
+        "Honest Abe"
+      ]
     }
   ]
 }

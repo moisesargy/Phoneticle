@@ -13,3 +13,5 @@
 - `marble-minus-bull.svg`: original drawing made for Phoneticle from the
   owner's card (marble minus bull = MAR). Mark Zuckerberg Author's Puzzle,
   clue 1.
+- `no-pig-sign.svg`: original drawing made for Phoneticle from the owner's
+  card (a "no PIG" sign = CON). Abraham Lincoln Author's Puzzle, clue 5.
