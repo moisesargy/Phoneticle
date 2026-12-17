@@ -1972,16 +1972,93 @@
     const n = Math.round((toUtc(dateStr) - toUtc(DAILY_EPOCH)) / 86400000) + 1;
     return n > 0 ? n : 1;
   }
-  function buildDailyShareText(){
+  const SHARE_URL = "https://phoneticle.pages.dev";
+  function shareTime(ms){ return formatElapsed(ms).replace(/^0(\d:)/, "$1"); }
+  function shareDay(dateStr){
+    const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    const p = String(dateStr || "").split("-");
+    return p.length === 3 ? months[+p[1] - 1] + " " + (+p[2]) : "";
+  }
+  function hintsWord(n){ return n + " hint" + (n === 1 ? "" : "s"); }
+  // Warm-Ups result, spoiler-free: one row per tier plus a total.
+  function dailyShareSpec(){
     const progress = state.daily.progress || loadDailyProgress(state.daily.date);
     const results = progress.results || {};
     const dot = { easy: "🟢", medium: "🟡", hard: "🔴" };
-    const lines = DAILY_DIFFS.map(function(diff){
+    const name = { easy: "Easy", medium: "Medium", hard: "Hard" };
+    let totalMs = 0, totalHints = 0;
+    const rows = DAILY_DIFFS.map(function(diff){
       const r = results[diff];
-      if (!r) return dot[diff] + " " + (progress[diff] === "complete" ? "✅" : "⬜");
-      return dot[diff] + " " + (r.solved ? "✅" : "👀") + " " + formatElapsed(r.ms).replace(/^0(\d:)/, "$1") + " · 💡" + r.hints;
+      if (!r) return dot[diff] + " " + name[diff] + "  " + (progress[diff] === "complete" ? "✅" : "⬜");
+      totalMs += r.ms || 0; totalHints += r.hints || 0;
+      return dot[diff] + " " + name[diff] + "  " + (r.solved ? "✅" : "👀") + " " + shareTime(r.ms) + " · 💡" + r.hints;
     });
-    return "Phoneticle #" + dailyNumber(state.daily.date) + " 🔊\n" + lines.join("\n") + "\nhttps://phoneticle.pages.dev";
+    rows.push("⏱ " + shareTime(totalMs) + " total · 💡 " + hintsWord(totalHints));
+    return { title: "Daily Warm-Ups #" + dailyNumber(state.daily.date), day: shareDay(state.daily.date), rows: rows };
+  }
+  function shareSpecText(spec){
+    return "Phoneticle 🔊 " + spec.title + (spec.day ? " · " + spec.day : "") + "\n" +
+      spec.rows.join("\n") + "\n\n▶ Play: " + SHARE_URL;
+  }
+  function buildDailyShareText(){ return shareSpecText(dailyShareSpec()); }
+
+  /* Share card: a square image of the same spoiler-free result, so it can
+     go to Instagram/Snapchat stories as well as chats. Drawn on a canvas;
+     if anything fails we just share the text. */
+  function buildShareCard(spec){
+    return new Promise(function(resolve){
+      try {
+        const W = 1080, H = 1080, c = document.createElement("canvas");
+        c.width = W; c.height = H;
+        const g = c.getContext("2d");
+        g.fillStyle = "#0a0a0c"; g.fillRect(0, 0, W, H);
+        const glow = g.createRadialGradient(W * 0.2, 0, 0, W * 0.2, 0, W);
+        glow.addColorStop(0, "rgba(200,241,53,0.10)"); glow.addColorStop(1, "rgba(0,0,0,0)");
+        g.fillStyle = glow; g.fillRect(0, 0, W, H);
+        const grad = g.createLinearGradient(90, 0, 640, 0);
+        grad.addColorStop(0, "#c8f135"); grad.addColorStop(1, "#9b7bff");
+        g.textBaseline = "alphabetic";
+        g.font = "700 96px 'Space Grotesk', system-ui, sans-serif"; g.fillStyle = grad;
+        g.fillText("Phoneticle", 90, 200);
+        g.font = "600 34px 'Space Grotesk', system-ui, sans-serif"; g.fillStyle = "#a3a3ad";
+        g.fillText("SAY IT OUT LOUD", 94, 252);
+        g.font = "700 52px 'Space Grotesk', system-ui, sans-serif"; g.fillStyle = "#f3f3f1";
+        g.fillText(spec.title, 90, 380);
+        if (spec.day) { g.font = "500 40px Inter, system-ui, sans-serif"; g.fillStyle = "#a3a3ad"; g.fillText(spec.day, 90, 436); }
+        g.fillStyle = "#16161c"; g.strokeStyle = "#2a2a34"; g.lineWidth = 3;
+        const boxY = 490, rowH = 92, boxH = spec.rows.length * rowH + 50;
+        if (g.roundRect) { g.beginPath(); g.roundRect(70, boxY, W - 140, boxH, 36); g.fill(); g.stroke(); }
+        else { g.fillRect(70, boxY, W - 140, boxH); }
+        g.font = "600 50px Inter, system-ui, sans-serif"; g.fillStyle = "#f3f3f1";
+        spec.rows.forEach(function(r, i){ g.fillText(r, 110, boxY + 85 + i * rowH); });
+        g.font = "700 44px 'Space Grotesk', system-ui, sans-serif"; g.fillStyle = "#c8f135";
+        g.fillText("▶ phoneticle.pages.dev", 90, H - 90);
+        c.toBlob(function(b){ resolve(b); }, "image/png");
+      } catch (e) { resolve(null); }
+    });
+  }
+  // Native share sheet (iMessage, WhatsApp, Snapchat, Instagram...) with the
+  // card image when the phone supports sharing files; text otherwise; copy
+  // to clipboard as the last resort.
+  function shareResult(spec, setMsg, setText){
+    const text = shareSpecText(spec);
+    const copy = function(){
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function(){ setMsg("Copied! Paste it anywhere."); },
+          function(){ setText(text); setMsg("Copy the text below:"); });
+      } else { setText(text); setMsg("Copy the text below:"); }
+    };
+    if (!navigator.share) { copy(); return; }
+    const onErr = function(err){ if (err && err.name === "AbortError") return; copy(); };
+    const fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+    fontsReady.then(function(){ return buildShareCard(spec); }).then(function(blob){
+      let data = { text: text };
+      if (blob && typeof File === "function") {
+        const file = new File([blob], "phoneticle-result.png", { type: "image/png" });
+        if (navigator.canShare && navigator.canShare({ files: [file], text: text })) data = { files: [file], text: text };
+      }
+      return navigator.share(data).then(function(){ setMsg("Shared!"); });
+    }).catch(onErr);
   }
   // True when every tier was solved (not revealed) today.
   function dailyAllSolved(){
@@ -1990,20 +2067,9 @@
     return DAILY_DIFFS.every(function(d){ return !results[d] || results[d].solved; });
   }
   function shareDailyResults(){
-    const text = buildDailyShareText();
-    const done = function(msg){ state.daily.shareMsg = msg; render(); };
-    const copy = function(){
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function(){ done("Copied! Paste it anywhere."); },
-          function(){ state.daily.shareText = text; done("Copy the text below:"); });
-      } else { state.daily.shareText = text; done("Copy the text below:"); }
-    };
-    if (navigator.share) {
-      navigator.share({ text: text }).then(function(){ done("Shared!"); }, function(err){
-        if (err && err.name === "AbortError") return; // they closed the share sheet
-        copy();
-      });
-    } else copy();
+    shareResult(dailyShareSpec(),
+      function(msg){ state.daily.shareMsg = msg; render(); },
+      function(t){ state.daily.shareText = t; });
   }
   /* ---------- Daily streaks and stats (from this device's saved progress) ---------- */
   function dayNum(dateStr){ const p = String(dateStr).split("-").map(Number); return Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000); }
@@ -2061,7 +2127,7 @@
       '<div class="share-block">' +
         '<button class="btn btn-primary" data-action="share-daily">Share results</button>' +
         (state.daily.shareMsg ? '<div class="share-msg">' + escapeHtml(state.daily.shareMsg) + '</div>' : "") +
-        (state.daily.shareText ? '<textarea class="share-text" readonly rows="5">' + escapeHtml(state.daily.shareText) + '</textarea>' : "") +
+        (state.daily.shareText ? '<textarea class="share-text" readonly rows="7">' + escapeHtml(state.daily.shareText) + '</textarea>' : "") +
       '</div>'
     );
   }
@@ -2503,38 +2569,26 @@
     return t || SPEED_TIERS[SPEED_TIERS.length - 1];
   }
 
-  /* Share the Author's Puzzle result without spoilers: date, time,
-     hints and (for a hint-free solve) the speed rating. */
-  function buildAuthorShareText(){
+  /* Author's Puzzle result, spoiler-free: rating, full time, hints. */
+  function authorShareSpec(){
     const r = state.author.lastResult;
-    if (!r) return "";
-    const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-    const dp = String(r.date || easternDateKey()).split("-");
-    const day = dp.length === 3 ? months[+dp[1] - 1] + " " + (+dp[2]) : "";
-    const time = formatElapsed(r.ms).replace(/^0(\d:)/, "$1");
+    if (!r) return null;
     const sec = Math.max(1, Math.floor(r.ms / 1000));
-    let line;
-    if (!r.solved) line = "👀 Revealed after " + time + " · 💡" + r.assists;
-    else if (r.assists === 0) { const t = speedTierFor(sec); line = "🎉 Solved in " + time + " · no hints\n" + t.emoji + " " + t.name; }
-    else line = "🎉 Solved in " + time + " · 💡" + r.assists;
-    return "Phoneticle Author's Puzzle ✏️ " + day + "\n" + line + "\nhttps://phoneticle.pages.dev";
+    const t = speedTierFor(sec);
+    const rows = [
+      r.solved ? t.emoji + " " + t.name : "👀 Answer revealed",
+      "⏱ " + shareTime(r.ms),
+      "💡 " + (r.assists ? hintsWord(r.assists) : "No hints")
+    ];
+    return { title: "Author's Puzzle", day: shareDay(r.date || easternDateKey()), rows: rows };
   }
+  function buildAuthorShareText(){ const sp = authorShareSpec(); return sp ? shareSpecText(sp) : ""; }
   function shareAuthorResult(){
-    const text = buildAuthorShareText();
-    if (!text) return;
-    const done = function(msg){ state.author.shareMsg = msg; render(); };
-    const copy = function(){
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function(){ done("Copied! Paste it anywhere."); },
-          function(){ state.author.shareText = text; done("Copy the text below:"); });
-      } else { state.author.shareText = text; done("Copy the text below:"); }
-    };
-    if (navigator.share) {
-      navigator.share({ text: text }).then(function(){ done("Shared!"); }, function(err){
-        if (err && err.name === "AbortError") return;
-        copy();
-      });
-    } else copy();
+    const sp = authorShareSpec();
+    if (!sp) return;
+    shareResult(sp,
+      function(msg){ state.author.shareMsg = msg; render(); },
+      function(t){ state.author.shareText = t; });
   }
   function renderAuthorShareBlock(){
     if (!state.author.lastResult) return "";
@@ -2542,7 +2596,7 @@
       '<div class="share-block">' +
         '<button class="btn btn-primary" data-action="share-author">Share result</button>' +
         (state.author.shareMsg ? '<div class="share-msg">' + escapeHtml(state.author.shareMsg) + '</div>' : "") +
-        (state.author.shareText ? '<textarea class="share-text" readonly rows="4">' + escapeHtml(state.author.shareText) + '</textarea>' : "") +
+        (state.author.shareText ? '<textarea class="share-text" readonly rows="6">' + escapeHtml(state.author.shareText) + '</textarea>' : "") +
       '</div>'
     );
   }
