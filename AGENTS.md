@@ -46,7 +46,12 @@ lowercasing and stripping everything except a-z and 0-9; near-misses get a
   set changes at midnight Eastern for everyone, however late GitHub runs
   the job. If the archive doesn't cover today (or can't be loaded), the app
   falls back to `puzzles.json`. Daily progress, streaks and stats use the
-  Eastern date too.
+  Eastern date too. **Everything daily turns over at 12:00 AM Eastern
+  (America/New_York, EST/EDT)**: Warm-Ups, Author's Puzzle `date` go-live
+  (was the player's local date until Dec 17, 2026), streaks, the "Come back
+  at 12 AM Eastern" text (was computed from 05:00 UTC, so it said 1 AM in
+  summer), and an open tab refreshes its content after midnight Eastern
+  (`checkDayRollover`).
 - **Backup job:** a GitHub Actions cron (`.github/workflows/daily-puzzles.yml`,
   05:00 UTC, but GitHub often starts it hours late) runs
   `activate-daily-puzzle.js`. It does the same date math, writes

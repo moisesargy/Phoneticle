@@ -238,6 +238,66 @@
         "Obama",
         "President Obama"
       ]
+    },
+    {
+      "answer": "Mark Zuckerberg",
+      "category": "Tech Founder",
+      "difficulty": "hard",
+      "date": "2026-12-17",
+      "clues": [
+        {
+          "type": "image",
+          "content": "images/marble-minus-bull.svg",
+          "wide": true,
+          "alt": "Marble minus bull",
+          "sound": "MAR"
+        },
+        {
+          "type": "big",
+          "content": "K",
+          "sound": "K"
+        },
+        {
+          "type": "text",
+          "content": "Ndamukong ___",
+          "sound": "SUH"
+        },
+        {
+          "type": "text",
+          "content": "___ your enthusiasm",
+          "sound": "CURB"
+        },
+        {
+          "type": "text",
+          "content": "Sound of frustration, especially in written form",
+          "sound": "URGH"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        },
+        {
+          "label": "Reveal clue 5 sound",
+          "ci": 4
+        }
+      ],
+      "alternates": [
+        "Zuckerberg"
+      ]
     }
   ]
 }

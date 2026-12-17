@@ -467,6 +467,8 @@
   .clue-emoji{font-size:42px;line-height:1;}
   .clue-image{display:block;width:128px;height:auto;border-radius:8px;}
   .clue-box:has(.clue-image){max-width:160px;}
+  .clue-image.wide{width:200px;}
+  .clue-box:has(.clue-image.wide){max-width:232px;}
   .clue-text{font-size:13px;font-style:italic;color:var(--text);line-height:1.35;}
   .clue-struck-wrap{display:flex;flex-direction:column;align-items:center;gap:3px;}
   .clue-struck{
@@ -2076,17 +2078,9 @@
      UTIL
   ========================================================= */
 
-  function getDailyResetTimeEastern(){
-    // Puzzles regenerate at 05:00 UTC daily — show that moment in US Eastern
-    // time, letting Intl handle the EST/EDT (daylight saving) offset.
-    const now = new Date();
-    const resetUtc = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 5, 0, 0));
-    return new Intl.DateTimeFormat("en-US", {
-      timeZone: "America/New_York",
-      hour: "numeric",
-      hour12: true
-    }).format(resetUtc);
-  }
+  // Everything daily (Warm-Ups, Author's Puzzle go-live, streaks) turns
+  // over at 12:00 AM Eastern, EST or EDT alike (easternDateKey).
+  function getDailyResetTimeEastern(){ return "12 AM"; }
 
   function escapeHtml(str){
     return String(str == null ? "" : str)
@@ -2364,7 +2358,9 @@
     } catch (parseErr) {
       throw new Error("author-puzzles-archive.json is not valid JSON: " + parseErr.message);
     }
-    const today = getTodayKey();
+    // Go-live dates are Eastern, like the Daily: a dated puzzle appears at
+    // 12:00 AM Eastern for everyone, wherever they are.
+    const today = easternDateKey();
     // An entry may carry an optional "date" (YYYY-MM-DD) = the day it goes live.
     const days = ((data && Array.isArray(data.days)) ? data.days : []).filter(function(p){
       return !p.date || p.date <= today;
@@ -2516,6 +2512,9 @@
   // earlier load), jump straight into it; "authorSelect" only stays on
   // screen for the loading/error/empty states.
   async function ensureAuthorLoaded(force){
+    // A new Author's Puzzle can go live at midnight Eastern while the tab is
+    // open: reload the list once the Eastern date has changed.
+    if (state.author.loadedFor && state.author.loadedFor !== easternDateKey()) force = true;
     if (!force && (state.author.status === "ready" || state.author.status === "empty")) {
       if (state.author.status === "ready" && state.author.puzzle && state.screen === "authorSelect") {
         startAuthorPuzzle();
@@ -2529,6 +2528,7 @@
 
     try {
       const list = await fetchAuthorPuzzle();
+      state.author.loadedFor = easternDateKey();
       state.author.puzzles = list;
       if (list.length) {
         state.author.puzzle = list[list.length - 1];
@@ -2661,19 +2661,54 @@
     startPuzzleTimer();
   }
 
-  function advanceAfterSolve(){
-    const src = state.puzzleSource;
-    if (!src) { goHome(); return; }
-
+  // Save a finished puzzle (solved or revealed) the moment it's finished,
+  // not when the player taps Next: going Home from the "Solved!" box must
+  // still count it. Safe to call more than once per puzzle.
+  function recordCompletion(){
+    const src = state.puzzleSource, play = state.play;
+    if (!src || !play || play._recorded || !(play.solved || play.revealedAnswer)) return;
+    play._recorded = true;
     if (src.mode === "classic") {
       const progress = loadClassicProgress();
-      const unlockedBefore = classicPackStatus(progress).filter(function(p){ return p.unlocked; }).length;
+      play._unlockedBefore = classicPackStatus(progress).filter(function(p){ return p.unlocked; }).length;
       // Keyed by answer, not level number — level numbers shift whenever
       // levels are reordered/added, which would otherwise silently point
       // old saved progress at the wrong puzzle.
-      const solvedId = state.play.puzzle.answer;
+      const solvedId = play.puzzle.answer;
       if (progress.completed.indexOf(solvedId) === -1) progress.completed.push(solvedId);
       saveClassicProgress(progress);
+    } else if (src.mode === "daily") {
+      const idx = DAILY_DIFFS.indexOf(src.difficulty);
+      const progress = state.daily.progress || loadDailyProgress(state.daily.date);
+      // Keep a spoiler-free result per tier for the share text.
+      progress.results = progress.results || {};
+      progress.results[src.difficulty] = {
+        solved: !!play.solved,
+        ms: play.elapsedMs || 0,
+        hints: hintTapCount(play) + (play.categoryRevealed ? 1 : 0)
+      };
+      progress[src.difficulty] = "complete";
+      const next = DAILY_DIFFS[idx + 1];
+      if (next && progress[next] === "locked") progress[next] = "active";
+      state.daily.progress = progress;
+      saveDailyProgress(state.daily.date, progress);
+    } else if (src.mode === "author") {
+      const progress = { status: "complete" };
+      state.author.progress = progress;
+      saveAuthorProgress(state.author.key, progress);
+    }
+  }
+
+  function advanceAfterSolve(){
+    const src = state.puzzleSource;
+    if (!src) { goHome(); return; }
+    recordCompletion();
+
+    if (src.mode === "classic") {
+      const progress = loadClassicProgress();
+      const unlockedBefore = state.play && typeof state.play._unlockedBefore === "number"
+        ? state.play._unlockedBefore
+        : classicPackStatus(progress).filter(function(p){ return p.unlocked; }).length;
 
       const packsNow = classicPackStatus(progress);
       const unlockedAfter = packsNow.filter(function(p){ return p.unlocked; }).length;
@@ -2703,34 +2738,15 @@
       }
     } else if (src.mode === "daily") {
       const idx = DAILY_DIFFS.indexOf(src.difficulty);
-      const progress = state.daily.progress || loadDailyProgress(state.daily.date);
-      // Keep a spoiler-free result per tier for the share text.
-      if (state.play) {
-        progress.results = progress.results || {};
-        progress.results[src.difficulty] = {
-          solved: !!state.play.solved,
-          ms: state.play.elapsedMs || 0,
-          hints: hintTapCount(state.play) + (state.play.categoryRevealed ? 1 : 0)
-        };
-      }
-      progress[src.difficulty] = "complete";
       const next = DAILY_DIFFS[idx + 1];
       if (next) {
-        if (progress[next] === "locked") progress[next] = "active";
-        state.daily.progress = progress;
-        saveDailyProgress(state.daily.date, progress);
         startDailyPuzzle(next);
       } else {
-        state.daily.progress = progress;
-        saveDailyProgress(state.daily.date, progress);
         state.screen = "dailyComplete";
         state.play = null;
         render();
       }
     } else if (src.mode === "author") {
-      const progress = { status: "complete" };
-      state.author.progress = progress;
-      saveAuthorProgress(state.author.key, progress);
       state.screen = "authorComplete";
       state.play = null;
       render();
@@ -2759,6 +2775,7 @@
       if (state.puzzleSource && state.puzzleSource.mode === "author" && authorAssistCount(play) === 0) loadAuthorStats(play);
       statsBump("solve", state.puzzleSource && state.puzzleSource.mode);
       statsPuzzleEvent(play, "solve");
+      recordCompletion();
       play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
     } else if (isCloseGuess(guess, answer)) {
       play.feedback = { type: "close", msg: "So close! Check your spelling." };
@@ -2777,6 +2794,7 @@
     play.elapsedMs = Date.now() - play.startTime;
     statsBump("reveal", state.puzzleSource && state.puzzleSource.mode);
     statsPuzzleEvent(play, "reveal");
+    recordCompletion();
     play.showCompletionModal = true;
     play.puzzle.clues.forEach(function(_, i){ play.revealedClueIdx.add(i); });
     render();
@@ -3157,7 +3175,7 @@
     if (clue.type === "emoji") {
       inner = '<div class="clue-emoji">' + escapeHtml(clue.content) + '</div>';
     } else if (clue.type === "image") {
-      inner = '<img class="clue-image" src="' + escapeHtml(clue.content) + '" alt="' + escapeHtml(clue.alt || "Picture clue") + '" draggable="false">';
+      inner = '<img class="clue-image' + (clue.wide ? ' wide' : '') + '" src="' + escapeHtml(clue.content) + '" alt="' + escapeHtml(clue.alt || "Picture clue") + '" draggable="false">';
     } else if (clue.type === "struck") {
       inner =
         '<div class="clue-struck-wrap">' +
@@ -3175,7 +3193,10 @@
     } else if (clue.type === "math") {
       inner = '<div class="clue-math">' + escapeHtml(clue.content) + '<span class="clue-math-eq">&nbsp;=&nbsp;?</span></div>';
     } else {
-      inner = '<div class="clue-text">&ldquo;' + escapeHtml(clue.content) + '&rdquo;</div>';
+      // The tile adds its own curly quotes, so drop quote marks that wrap
+      // the whole clue in the data ("What ___ it rains?" showed doubled).
+      const clueText = String(clue.content).replace(/^\s*["'\u201C\u2018](.*)["'\u201D\u2019]\s*$/, "$1");
+      inner = '<div class="clue-text">&ldquo;' + escapeHtml(clueText) + '&rdquo;</div>';
     }
 
     const soundTag = revealed
@@ -3644,6 +3665,24 @@
     });
     window.addEventListener("pagehide", statsFlush);
   })();
+
+  /* ---------- Midnight Eastern rollover ----------
+     If the tab stays open past 12:00 AM Eastern, refresh the day's
+     content the next time the player isn't mid-puzzle. */
+  let lastEasternDay = easternDateKey();
+  function checkDayRollover(){
+    const today = easternDateKey();
+    if (today === lastEasternDay) return;
+    lastEasternDay = today;
+    if (state.screen === "puzzle") return;
+    if (state.daily.status === "ready") ensureDailyLoaded(false);
+    if (state.author.status === "ready" || state.author.status === "empty") {
+      if (state.screen === "authorSelect" || state.screen === "authorArchive") ensureAuthorLoaded(true);
+    }
+    render();
+  }
+  setInterval(checkDayRollover, 60000);
+  document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "visible") checkDayRollover(); });
 
   /* =========================================================
      INIT

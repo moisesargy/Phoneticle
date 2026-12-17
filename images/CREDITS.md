@@ -10,3 +10,6 @@
 - `baby-bear.svg`: original drawing made for Phoneticle at the owner's
   request (mama bear, baby bear, arrow at the baby). Barack Obama Author's
   Puzzle, clue 3 (CUB).
+- `marble-minus-bull.svg`: original drawing made for Phoneticle from the
+  owner's card (marble minus bull = MAR). Mark Zuckerberg Author's Puzzle,
+  clue 1.
