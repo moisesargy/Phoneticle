@@ -2211,11 +2211,64 @@
       secondHintUsed: false,
       categoryRevealed: false,
       shake: false,
-      startTime: Date.now(),
+      // Pausable timer: accMs is time already played (restored from
+      // earlier visits today), runStart is set while the clock runs.
+      _timerKey: timerKeyFor(puzzle),
+      accMs: savedTimerMs(timerKeyFor(puzzle)),
+      runStart: Date.now(),
       elapsedMs: 0,
       showCompletionModal: false
     };
   }
+
+  /* Puzzle timer that pauses (owner, Dec 17 2026): leaving to a menu,
+     backgrounding or closing the app stops the clock, and coming back to
+     the same puzzle the same Eastern day carries on from that time. */
+  const TIMER_KEY = "phoneticle_timers";
+  function timerKeyFor(puzzle){
+    const mode = (state.puzzleSource && state.puzzleSource.mode) || "x";
+    return mode + ":" + String(puzzle && puzzle.answer || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  }
+  function loadTimers(){
+    try {
+      const t = JSON.parse(localStorage.getItem(TIMER_KEY) || "null");
+      if (t && t.date === easternDateKey() && t.ms) return t;
+    } catch (e) {}
+    return { date: easternDateKey(), ms: {} };
+  }
+  function savedTimerMs(key){
+    const v = loadTimers().ms[key];
+    return typeof v === "number" && v > 0 && v < 864e5 ? v : 0;
+  }
+  function playElapsed(play){
+    if (!play) return 0;
+    if (play.solved || play.revealedAnswer) return play.elapsedMs || 0;
+    return (play.accMs || 0) + (play.runStart ? Date.now() - play.runStart : 0);
+  }
+  function saveTimer(play){
+    if (!play || !play._timerKey) return;
+    try {
+      const t = loadTimers();
+      if (play.solved || play.revealedAnswer) delete t.ms[play._timerKey];
+      else t.ms[play._timerKey] = Math.round(playElapsed(play));
+      localStorage.setItem(TIMER_KEY, JSON.stringify(t));
+    } catch (e) {}
+  }
+  function pausePlayTimer(play){
+    if (!play) return;
+    if (play.runStart) { play.accMs = playElapsed(play); play.runStart = null; }
+    saveTimer(play);
+  }
+  function resumePlayTimer(play){
+    if (play && !play.runStart && !play.solved && !play.revealedAnswer) play.runStart = Date.now();
+  }
+  document.addEventListener("visibilitychange", function(){
+    const play = state.play;
+    if (!play) return;
+    if (document.visibilityState === "hidden") pausePlayTimer(play);
+    else if (state.screen === "puzzle") resumePlayTimer(play);
+  });
+  window.addEventListener("pagehide", function(){ pausePlayTimer(state.play); });
 
   function formatElapsed(ms){
     const totalSec = Math.max(0, Math.floor(ms / 1000));
@@ -2239,7 +2292,9 @@
         stopPuzzleTimer();
         return;
       }
-      el.textContent = formatElapsed(Date.now() - state.play.startTime);
+      const ms = playElapsed(state.play);
+      el.textContent = formatElapsed(ms);
+      if (Math.floor(ms / 1000) % 5 === 0) saveTimer(state.play);
     }, 1000);
   }
 
@@ -2776,8 +2831,10 @@
     const soundAlike = !exact && accepted.some(function(a){ return isSoundAlike(guess, a); });
 
     if (exact || soundAlike) {
+      play.elapsedMs = playElapsed(play);
       play.solved = true;
-      play.elapsedMs = Date.now() - play.startTime;
+      play.runStart = null;
+      saveTimer(play);
       play.showCompletionModal = true;
       play.feedback = { type: "right", msg: soundAlike ? "Correct! 🎉 (spelled " + play.puzzle.answer + ")" : "Correct! 🎉" };
       if (state.puzzleSource && state.puzzleSource.mode === "author" && authorAssistCount(play) === 0) loadAuthorStats(play);
@@ -2798,8 +2855,10 @@
   function revealAnswer(){
     const play = state.play;
     if (!play || play.solved || play.revealedAnswer) return;
+    play.elapsedMs = playElapsed(play);
     play.revealedAnswer = true;
-    play.elapsedMs = Date.now() - play.startTime;
+    play.runStart = null;
+    saveTimer(play);
     statsBump("reveal", state.puzzleSource && state.puzzleSource.mode);
     statsPuzzleEvent(play, "reveal");
     recordCompletion();
@@ -3262,7 +3321,7 @@
 
     const timerDisplay = (play.solved || play.revealedAnswer)
       ? formatElapsed(play.elapsedMs)
-      : formatElapsed(Date.now() - play.startTime);
+      : formatElapsed(playElapsed(play));
 
     return (
       '<div class="puzzle-header">' +
@@ -3644,7 +3703,7 @@
     const mode = play._statsMode || statsMode();
     if (!mode) return;
     play._statsMode = mode;
-    const total = outcome === "solve" || outcome === "reveal" ? (play.elapsedMs || 0) : (Date.now() - play.startTime);
+    const total = outcome === "solve" || outcome === "reveal" ? (play.elapsedMs || 0) : playElapsed(play);
     const ms = Math.max(0, total - (play._statsMs || 0));
     play._statsMs = (play._statsMs || 0) + ms;
     statsBuf.puzzles.push({ m: mode, a: play.puzzle.answer, o: outcome, ms: ms, t: total,
@@ -3655,6 +3714,7 @@
   // A puzzle the player walks away from unfinished: count its time.
   function statsLeave(){
     const play = state.play;
+    pausePlayTimer(play);
     if (play && !play._statsDone && !play.solved && !play.revealedAnswer) statsPuzzleEvent(play, "open");
   }
   function statsFlush(){
