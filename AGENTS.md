@@ -95,7 +95,7 @@ reconstruct the answer when spoken aloud.
 | `acronym` | letters with one highlighted | Highlight says which letter to read as a word. |
 | `math` | a sum | Rare. |
 | `image` | `{ content: "images/x.svg", alt, sound }` | Picture clue. See the style guide. First one is Classic level 53. |
-| `group` | `( pic − pic )`: `{ type: "group", op: "−", parts: [{type:"image",content,alt}, ...], sound }` | One sound from a little equation (Mark Zuckerberg: marble − bull = MAR). Parens and operator use the same style as the plus signs (owner, Dec 17 2026). |
+| `group` | `( pic − pic )`: `{ type: "group", op: "−", parts: [{type:"image",content,alt}, ...], sound }` | One sound from a little equation (Mark Zuckerberg: marble − bull = MAR). Brackets stretch to the height of what they hold (tall around pictures, text-height around words); the operator matches the plus signs (owner, Dec 17 2026). |
 
 Difficulty: easy = 3 clues, medium = 3 (4 preferred), hard = 4+. Every puzzle
 needs 2+ clue types, no duplicate clues, and no answer reused anywhere

@@ -471,8 +471,16 @@
   .clue-box:has(.clue-image.wide){max-width:232px;}
   /* Group clue: ( picture − picture ) read as one sound, like a little
      equation. Parens and the operator use the same style as the plus. */
-  .clue-group{display:flex;flex-direction:column;align-items:center;gap:6px;}
-  .clue-group-row{display:flex;align-items:center;gap:4px;}
+  .clue-group{position:relative;display:flex;flex-direction:column;align-items:center;}
+  .clue-group-row{display:flex;align-items:stretch;gap:4px;}
+  .clue-group-row > .clue-plus{align-self:center;}
+  /* Brackets stretch to the height of what they hold: tall around
+     pictures, text-height around words. Same colour as the plus. */
+  .clue-paren{width:13px;flex:0 0 13px;display:flex;color:var(--text-faint);}
+  .clue-paren svg{width:100%;height:100%;display:block;}
+  /* The sound tag sits on the bottom edge so revealing doesn't change
+     the group's height (keeps the next "+" lined up). */
+  .clue-group > .clue-sound-tag{position:absolute;bottom:-9px;left:50%;transform:translateX(-50%);margin:0;background:#191f10;white-space:nowrap;}
   .clue-group .clue-box{min-width:0;min-height:0;padding:8px;}
   .clue-group .clue-image{width:92px;}
   .clue-group .clue-box:has(.clue-image){max-width:none;}
@@ -3237,6 +3245,11 @@
      RENDER — Puzzle screen
   ========================================================= */
 
+  function parenHtml(side){
+    const d = side === "(" ? "M10 1 Q2 50 10 99" : "M3 1 Q11 50 3 99";
+    return '<div class="clue-paren" aria-hidden="true"><svg viewBox="0 0 13 100" preserveAspectRatio="none">' +
+      '<path d="' + d + '" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></div>';
+  }
   function clueBoxHtml(clue, idx, revealed){
     if (clue.type === "group") {
       // e.g. ( marble − bull ) = MAR. The parens and operator are styled
@@ -3248,7 +3261,7 @@
       return (
         '<div class="clue-group' + (revealed ? " is-revealed" : "") + '">' +
           '<div class="clue-group-row">' +
-            '<div class="clue-plus">(</div>' + parts.join(op) + '<div class="clue-plus">)</div>' +
+            parenHtml("(") + parts.join(op) + parenHtml(")") +
           '</div>' +
           (revealed ? '<div class="clue-sound-tag">' + escapeHtml(clue.sound) + '</div>' : "") +
         '</div>'
