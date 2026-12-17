@@ -10,13 +10,13 @@
 - `baby-bear.svg`: original drawing made for Phoneticle at the owner's
   request (mama bear, baby bear, arrow at the baby). Barack Obama Author's
   Puzzle, clue 3 (CUB).
-- `marble-minus-bull.webp`: composite of two cropped Wikimedia Commons photos
-  for the owner's card (marble minus bull = MAR), Mark Zuckerberg Author's
-  Puzzle, clue 1. Marble: "7dbpc315432-marble.jpg" by wjlonien, CC BY-SA 3.0
+- `marble.webp`, `bull.webp`: cropped Wikimedia Commons photos for the
+  owner's card (marble minus bull = MAR), Mark Zuckerberg Author's Puzzle,
+  clue 1. Marble: "7dbpc315432-marble.jpg" by wjlonien, CC BY-SA 3.0
   (https://commons.wikimedia.org/wiki/File:7dbpc315432-marble.jpg). Bull:
   "Toro De Lidia En Colombia.JPG" by Sanmolinan, CC BY-SA 3.0
   (https://commons.wikimedia.org/wiki/File:Toro_De_Lidia_En_Colombia.JPG).
-  This composite is shared under CC BY-SA 3.0.
+  The crops are shared under CC BY-SA 3.0.
 - `no-pig-sign.svg`: original drawing made for Phoneticle from the owner's
   card (a "no PIG" sign = CON). Abraham Lincoln Author's Puzzle, clue 5.
 - `tow-truck.svg`, `knee.svg`, `purse.svg`, `no-moon-sign.svg`: original

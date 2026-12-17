@@ -63,6 +63,18 @@ function check(entry, all) {
   p.clues.forEach((c, i) => {
     const n = 'clue ' + (i + 1) + ' (' + c.type + ' "' + c.content + '" -> ' + c.sound + ')';
     const content = String(c.content);
+    // Group clue: ( picture op picture ) for one sound, e.g. marble − bull = MAR.
+    if (c.type === 'group') {
+      if (!Array.isArray(c.parts) || c.parts.length < 2) errors.push(n + ': a group needs 2+ parts');
+      else c.parts.forEach((pt, j) => {
+        if (!pt.content) errors.push(n + ': part ' + (j + 1) + ' has no content');
+        if (pt.type === 'image') {
+          if (!fs.existsSync(path.join(ROOT, pt.content))) errors.push(n + ': part ' + (j + 1) + ' file is missing: ' + pt.content);
+          if (!pt.alt) errors.push(n + ': part ' + (j + 1) + ' needs alt text');
+        }
+      });
+    }
+    if (c.type === 'image' && c.content && !fs.existsSync(path.join(ROOT, c.content))) errors.push(n + ': picture file is missing: ' + c.content);
     if (c.type === 'big' && !letterNameOk(c)) errors.push(n + ': a letter tile must sound like the letter (its name or its plain sound)');
     // TILES (6) / CLUES (9): no answer words
     if (answerWords.includes(norm(c.sound))) errors.push(n + ': tile repeats the answer\'s own word "' + c.sound + '"');
@@ -177,7 +189,9 @@ function main() {
   };
   all.forEach(entry => {
     let { errors, warnings } = check(entry, all);
-    if (entry.author) { warnings = errors.map(e => 'owner-written, ask before changing: ' + e).concat(warnings); errors = []; }
+    // Owner-written content is only flagged, but a missing picture file is
+    // an app bug players would see, so it stays an error.
+    if (entry.author) { const tech = errors.filter(e => /file is missing|needs alt text|group needs/.test(e)); warnings = errors.filter(e => !tech.includes(e)).map(e => 'owner-written, ask before changing: ' + e).concat(warnings); errors = tech; }
     nErr += errors.length; nWarn += warnings.length;
     report(entry.where, entry.p.answer, errors, warnings);
   });

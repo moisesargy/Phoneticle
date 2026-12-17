@@ -469,6 +469,14 @@
   .clue-box:has(.clue-image){max-width:160px;}
   .clue-image.wide{width:200px;}
   .clue-box:has(.clue-image.wide){max-width:232px;}
+  /* Group clue: ( picture − picture ) read as one sound, like a little
+     equation. Parens and the operator use the same style as the plus. */
+  .clue-group{display:flex;flex-direction:column;align-items:center;gap:6px;}
+  .clue-group-row{display:flex;align-items:center;gap:4px;}
+  .clue-group .clue-box{min-width:0;min-height:0;padding:8px;}
+  .clue-group .clue-image{width:92px;}
+  .clue-group .clue-box:has(.clue-image){max-width:none;}
+  .clue-group.is-revealed .clue-box{border-color:rgba(200,241,53,0.4);background:#191f10;}
   .clue-text{font-size:13px;font-style:italic;color:var(--text);line-height:1.35;}
   .clue-struck-wrap{display:flex;flex-direction:column;align-items:center;gap:3px;}
   .clue-struck{
@@ -3171,6 +3179,22 @@
   ========================================================= */
 
   function clueBoxHtml(clue, idx, revealed){
+    if (clue.type === "group") {
+      // e.g. ( marble − bull ) = MAR. The parens and operator are styled
+      // exactly like the plus signs between clues.
+      const op = '<div class="clue-plus">' + escapeHtml(clue.op || "\u2212") + '</div>';
+      const parts = (clue.parts || []).map(function(part){
+        return clueBoxHtml(Object.assign({}, part, { sound: "" }), idx, false);
+      });
+      return (
+        '<div class="clue-group' + (revealed ? " is-revealed" : "") + '">' +
+          '<div class="clue-group-row">' +
+            '<div class="clue-plus">(</div>' + parts.join(op) + '<div class="clue-plus">)</div>' +
+          '</div>' +
+          (revealed ? '<div class="clue-sound-tag">' + escapeHtml(clue.sound) + '</div>' : "") +
+        '</div>'
+      );
+    }
     let inner = "";
     if (clue.type === "emoji") {
       inner = '<div class="clue-emoji">' + escapeHtml(clue.content) + '</div>';

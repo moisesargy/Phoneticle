@@ -246,9 +246,20 @@
       "date": "2026-12-17",
       "clues": [
         {
-          "type": "image",
-          "content": "images/marble-minus-bull.webp",
-          "wide": true,
+          "type": "group",
+          "op": "\u2212",
+          "parts": [
+            {
+              "type": "image",
+              "content": "images/marble.webp",
+              "alt": "A glass marble"
+            },
+            {
+              "type": "image",
+              "content": "images/bull.webp",
+              "alt": "A bull"
+            }
+          ],
           "alt": "Marble minus bull",
           "sound": "MAR"
         },
