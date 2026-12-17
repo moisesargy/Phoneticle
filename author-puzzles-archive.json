@@ -510,6 +510,85 @@
       ]
     },
     {
+      "answer": "XXXTentacion",
+      "category": "Musician",
+      "difficulty": "hard",
+      "date": "2026-12-22",
+      "clues": [
+        {
+          "type": "text",
+          "content": "Girl you are no longer dating",
+          "sound": "X"
+        },
+        {
+          "type": "text",
+          "content": "What Twitter is called now",
+          "sound": "X"
+        },
+        {
+          "type": "text",
+          "content": "The piece that starts in Tic-Tac-Toe",
+          "sound": "X"
+        },
+        {
+          "type": "image",
+          "content": "images/tent.svg",
+          "alt": "A camping tent",
+          "sound": "TENT"
+        },
+        {
+          "type": "big",
+          "content": "A",
+          "sound": "A"
+        },
+        {
+          "type": "text",
+          "content": "Yes in Spanish",
+          "sound": "SI"
+        },
+        {
+          "type": "image",
+          "content": "images/no-off-sign.svg",
+          "alt": "The word OFF in a red no sign",
+          "sound": "ON"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        },
+        {
+          "label": "Reveal clue 5 sound",
+          "ci": 4
+        },
+        {
+          "label": "Reveal clue 6 sound",
+          "ci": 5
+        },
+        {
+          "label": "Reveal clue 7 sound",
+          "ci": 6
+        }
+      ],
+      "alternates": [
+        "XXX Tentacion",
+        "X Tentacion"
+      ]
+    },
+    {
       "answer": "Hotel California",
       "category": "Song",
       "difficulty": "hard",

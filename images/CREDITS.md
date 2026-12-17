@@ -19,3 +19,5 @@
   `no-moon-sign.svg`: original drawings made for Phoneticle from the owner's
   cards (Tombstone TOW; Hotel California ORE and NEE; Percy Jackson PURSE
   and SUN). The ore card is an original design, not the Catan artwork.
+- `tent.svg`, `no-off-sign.svg`: original drawings made for Phoneticle from the
+  owner's card (XXXTentacion TENT and ON).
