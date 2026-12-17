@@ -611,8 +611,8 @@
         },
         {
           "type": "image",
-          "content": "images/ore-card.svg",
-          "alt": "A board-game resource card showing grey ore rocks",
+          "content": "images/catan-ore-card.webp",
+          "alt": "The CATAN ore resource card",
           "sound": "ORE"
         },
         {
