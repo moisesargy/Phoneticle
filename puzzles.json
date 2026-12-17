@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T15:41:42.493Z",
-  "archiveIndex": 27,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T11:19:17.612Z",
+  "archiveIndex": 28,
   "easy": {
-    "answer": "Spotify",
-    "category": "App",
+    "answer": "Manatee",
+    "category": "Animal",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "text",
-        "content": "Small mark or stain",
-        "sound": "SPOT"
+        "type": "emoji",
+        "content": "👨",
+        "sound": "MAN"
       },
       {
-        "type": "text",
-        "content": "\"What ___ it rains?\"",
-        "sound": "IF"
+        "type": "big",
+        "content": "A",
+        "sound": "A"
       },
       {
         "type": "emoji",
-        "content": "👁️",
-        "sound": "EYE"
+        "content": "🍵",
+        "sound": "TEA"
       }
     ],
     "hints": [
@@ -39,20 +39,62 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Every December it tells you too much about yourself.",
-        "text2": "'Wrapped' arrives every December."
+        "text": "Sailors' mermaids were probably this.",
+        "text2": "Sailors once mistook it for a mermaid."
       }
     ]
   },
   "medium": {
-    "answer": "Kaleidoscope",
-    "category": "Toy",
+    "answer": "Cilantro",
+    "category": "Food",
     "difficulty": "medium",
     "clues": [
       {
         "type": "text",
-        "content": "Crash into each other",
-        "sound": "COLLIDE"
+        "content": "Ledge under a window",
+        "sound": "SILL"
+      },
+      {
+        "type": "emoji",
+        "content": "🐜",
+        "sound": "ANT"
+      },
+      {
+        "type": "emoji",
+        "content": "🚣",
+        "sound": "ROW"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "Half the world hates it, and genes may be why.",
+        "text2": "To some people it tastes like soap."
+      }
+    ]
+  },
+  "hard": {
+    "answer": "Cinco de Mayo",
+    "category": "Holiday",
+    "difficulty": "hard",
+    "clues": [
+      {
+        "type": "text",
+        "content": "Kitchen ___ for dirty dishes",
+        "sound": "SINK"
       },
       {
         "type": "emoji",
@@ -60,56 +102,19 @@
         "sound": "OH"
       },
       {
-        "type": "text",
-        "content": "Rifle ___ for aiming",
-        "sound": "SCOPE"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "Mirrors and beads in a tube, never the same twice.",
-        "text2": "Turn the tube and the pattern changes."
-      }
-    ]
-  },
-  "hard": {
-    "answer": "Celine Dion",
-    "category": "Celebrity",
-    "difficulty": "hard",
-    "clues": [
-      {
-        "type": "text",
-        "content": "Simon ___s",
-        "sound": "SAY"
+        "type": "struck",
+        "content": "NIGHT",
+        "sound": "DAY"
       },
       {
         "type": "text",
-        "content": "Not fat; thin and fit",
-        "sound": "LEAN"
+        "content": "\"Oh ___ gosh!\"",
+        "sound": "MY"
       },
       {
         "type": "big",
-        "content": "D",
-        "sound": "DEE"
-      },
-      {
-        "type": "struck",
-        "content": "OFF",
-        "sound": "ON"
+        "content": "O",
+        "sound": "OH"
       }
     ],
     "hints": [
@@ -130,10 +135,14 @@
         "ci": 3
       },
       {
+        "label": "Reveal clue 5 sound",
+        "ci": 4
+      },
+      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Her heart went on, and on.",
-        "text2": "Her heart will go on."
+        "text": "A battle in Puebla started this party.",
+        "text2": "Not Mexico's Independence Day, though many think so."
       }
     ]
   }
