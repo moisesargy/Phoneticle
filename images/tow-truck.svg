@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" role="img" aria-label="A tow truck towing a car behind it">
+  <!-- Original drawing for Phoneticle (owner's card): a car being towed = TOW. -->
+  <rect x="2" y="2" width="256" height="146" rx="22" fill="#e8f1fb"/>
+  <rect x="2" y="118" width="256" height="28" fill="#9aa7b4"/>
+  <path d="M2 118 H258" stroke="#6b7785" stroke-width="3"/>
+  <g stroke="#1f2a36" stroke-width="3" stroke-linejoin="round">
+    <!-- tow truck, driving left; cab on the left, bed and boom on the right -->
+    <path d="M22 110 V78 L38 58 H66 V110 Z" fill="#f4b400"/>
+    <path d="M30 78 L42 64 H60 V78 Z" fill="#bfe3ff"/>
+    <rect x="66" y="74" width="60" height="36" rx="4" fill="#f4b400"/>
+    <rect x="48" y="50" width="12" height="7" rx="2" fill="#ff8a00"/>
+    <path d="M110 74 L138 46" fill="none" stroke-width="6" stroke-linecap="round"/>
+    <path d="M138 46 L150 84" fill="none" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <!-- car being towed behind, front lifted -->
+    <g transform="rotate(-10 200 100)">
+      <path d="M150 106 L156 88 Q160 78 172 78 H210 Q222 78 228 88 L236 98 Q246 100 246 108 V112 H150 Z" fill="#d93c3c"/>
+      <path d="M166 88 L171 82 H190 V92 H164 Z" fill="#bfe3ff"/>
+      <path d="M196 82 H210 Q217 82 220 88 L222 92 H196 Z" fill="#bfe3ff"/>
+    </g>
+    <circle cx="40" cy="112" r="11" fill="#2b2b2b"/><circle cx="108" cy="112" r="11" fill="#2b2b2b"/>
+    <circle cx="226" cy="110" r="11" fill="#2b2b2b"/>
+  </g>
+  <path d="M126 100 L152 92" stroke="#1f2a36" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="40" cy="112" r="4" fill="#bbb"/><circle cx="108" cy="112" r="4" fill="#bbb"/><circle cx="226" cy="110" r="4" fill="#bbb"/>
+</svg>

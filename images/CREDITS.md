@@ -15,3 +15,7 @@
   clue 1.
 - `no-pig-sign.svg`: original drawing made for Phoneticle from the owner's
   card (a "no PIG" sign = CON). Abraham Lincoln Author's Puzzle, clue 5.
+- `tow-truck.svg`, `ore-card.svg`, `knee.svg`, `purse.svg`,
+  `no-moon-sign.svg`: original drawings made for Phoneticle from the owner's
+  cards (Tombstone TOW; Hotel California ORE and NEE; Percy Jackson PURSE
+  and SUN). The ore card is an original design, not the Catan artwork.

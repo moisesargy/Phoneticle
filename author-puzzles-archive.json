@@ -359,6 +359,269 @@
         "Abe Lincoln",
         "Honest Abe"
       ]
+    },
+    {
+      "answer": "Tombstone",
+      "category": "Object",
+      "difficulty": "hard",
+      "date": "2026-12-19",
+      "clues": [
+        {
+          "type": "big",
+          "content": "T",
+          "sound": "T"
+        },
+        {
+          "type": "text",
+          "content": "Where a baby is for 9 months",
+          "sound": "WOMB"
+        },
+        {
+          "type": "text",
+          "content": "Soccer position that usually wears 9 and scores goals, abbreviation",
+          "sound": "ST"
+        },
+        {
+          "type": "image",
+          "content": "images/tow-truck.svg",
+          "wide": true,
+          "alt": "A tow truck towing a car",
+          "sound": "TOW"
+        },
+        {
+          "type": "text",
+          "content": "Element symbol for nitrogen",
+          "sound": "N"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        },
+        {
+          "label": "Reveal clue 5 sound",
+          "ci": 4
+        }
+      ]
+    },
+    {
+      "answer": "Liechtenstein",
+      "category": "Country",
+      "difficulty": "hard",
+      "date": "2026-12-20",
+      "clues": [
+        {
+          "type": "text",
+          "content": "What a tongue does",
+          "sound": "LICK"
+        },
+        {
+          "type": "emoji",
+          "content": "🔟",
+          "sound": "TEN"
+        },
+        {
+          "type": "text",
+          "content": "Pig's home",
+          "sound": "STY"
+        },
+        {
+          "type": "big",
+          "content": "N",
+          "sound": "N"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ]
+    },
+    {
+      "answer": "Angry Birds",
+      "category": "Video Game",
+      "difficulty": "hard",
+      "date": "2026-12-21",
+      "clues": [
+        {
+          "type": "text",
+          "content": "The last airbender",
+          "sound": "AANG"
+        },
+        {
+          "type": "text",
+          "content": "🍺, spelled backwards",
+          "sound": "REEB"
+        },
+        {
+          "type": "text",
+          "content": "Emergency Room, for short",
+          "sound": "ER"
+        },
+        {
+          "type": "text",
+          "content": "Portable Nintendo device, before the Switch",
+          "sound": "DS"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ]
+    },
+    {
+      "answer": "Hotel California",
+      "category": "Song",
+      "difficulty": "hard",
+      "date": "2026-12-23",
+      "clues": [
+        {
+          "type": "text",
+          "content": "What Santa says, but only one",
+          "sound": "HO"
+        },
+        {
+          "type": "text",
+          "content": "Show and ___",
+          "sound": "TELL"
+        },
+        {
+          "type": "text",
+          "content": "Wiz ___ minus A",
+          "sound": "KHALIF"
+        },
+        {
+          "type": "image",
+          "content": "images/ore-card.svg",
+          "alt": "A board-game resource card showing grey ore rocks",
+          "sound": "ORE"
+        },
+        {
+          "type": "image",
+          "content": "images/knee.svg",
+          "alt": "A bent leg with an arrow pointing at the knee",
+          "sound": "NEE"
+        },
+        {
+          "type": "big",
+          "content": "A",
+          "sound": "A"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        },
+        {
+          "label": "Reveal clue 5 sound",
+          "ci": 4
+        },
+        {
+          "label": "Reveal clue 6 sound",
+          "ci": 5
+        }
+      ]
+    },
+    {
+      "answer": "Percy Jackson",
+      "category": "Book Character",
+      "difficulty": "hard",
+      "date": "2026-12-24",
+      "clues": [
+        {
+          "type": "image",
+          "content": "images/purse.svg",
+          "alt": "A woman's handbag",
+          "sound": "PURSE"
+        },
+        {
+          "type": "big",
+          "content": "C",
+          "sound": "SEE"
+        },
+        {
+          "type": "text",
+          "content": "Tool used to lift a car",
+          "sound": "JACK"
+        },
+        {
+          "type": "image",
+          "content": "images/no-moon-sign.svg",
+          "alt": "The word MOON in a red no sign",
+          "sound": "SUN"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ]
     }
   ]
 }

@@ -5787,29 +5787,29 @@
         ]
       },
       "hard": {
-        "answer": "Percy Jackson",
-        "category": "Book Character",
+        "answer": "Monte Carlo",
+        "category": "City",
         "difficulty": "hard",
         "clues": [
           {
             "type": "text",
-            "content": "What a happy cat does",
-            "sound": "PURR"
+            "content": "Groan in pain",
+            "sound": "MOAN"
           },
           {
             "type": "big",
-            "content": "C",
-            "sound": "C"
-          },
-          {
-            "type": "text",
-            "content": "A tool used to lift up a car",
-            "sound": "JACK"
+            "content": "T",
+            "sound": "T"
           },
           {
             "type": "emoji",
-            "content": "☀️",
-            "sound": "SUN"
+            "content": "🚗",
+            "sound": "CAR"
+          },
+          {
+            "type": "struck",
+            "content": "HIGH",
+            "sound": "LOW"
           }
         ],
         "hints": [
@@ -5832,8 +5832,8 @@
           {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Camp Half-Blood's son of the sea god.",
-            "text2": "A demigod who lives at Camp Half-Blood."
+            "text": "Race cars roar through its streets every spring, past a famous casino.",
+            "text2": "The glamorous city on the coast of Monaco."
           }
         ]
       }

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A woman's handbag">
+  <!-- Original drawing for Phoneticle (owner's card): a purse = PURSE. -->
+  <rect x="4" y="4" width="192" height="192" rx="26" fill="#fbeef2"/>
+  <path d="M68 86 C68 40 132 40 132 86" fill="none" stroke="#7a2f45" stroke-width="10" stroke-linecap="round"/>
+  <path d="M40 86 H160 L148 168 Q146 176 138 176 H62 Q54 176 52 168 Z" fill="#d9466a" stroke="#7a2f45" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M46 108 H154" stroke="#7a2f45" stroke-width="4"/>
+  <rect x="88" y="100" width="24" height="18" rx="4" fill="#f4c542" stroke="#7a2f45" stroke-width="3"/>
+  <path d="M60 96 Q100 90 140 96" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.5"/>
+</svg>
