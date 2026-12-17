@@ -145,6 +145,7 @@
     cursor:pointer;
     transition:background .15s,color .15s,border-color .15s;
   }
+  .icon-btn,.hint-btn{min-height:44px;}
   .icon-btn:hover{background:var(--elev-2);color:var(--text);border-color:#39394a;}
 
   /* ---------- Buttons ---------- */
@@ -203,6 +204,7 @@
     margin:0 0 8px;
     letter-spacing:-0.01em;
   }
+  .hero-cta{margin-top:14px;font-size:14px;font-weight:700;color:var(--accent);}
   .hero p{
     color:var(--text-dim);
     font-size:15px;
@@ -744,10 +746,10 @@
   }
   .modal-close{
     position:absolute;
-    top:14px;
-    right:14px;
-    width:30px;
-    height:30px;
+    top:8px;
+    right:8px;
+    width:44px;
+    height:44px;
     border-radius:50%;
     border:1px solid var(--border);
     background:var(--elev-2);
@@ -2967,6 +2969,7 @@
       '<div class="card hero hero-clickable" data-action="go-author">' +
         '<h1>&#9998; Author\'s Daily Puzzle</h1>' +
         '<p>A hand-made puzzle from Phoneticle\'s creator. Sound out the clues, say them out loud, and guess the answer.</p>' +
+        '<div class="hero-cta">Play today\'s puzzle &rarr;</div>' +
       '</div>' +
       '<div class="mode-grid">' +
         '<div class="mode-card" data-action="go-classic">' +
@@ -2979,6 +2982,11 @@
           '<span class="glyph">🔤</span>' +
           '<h3>Daily Warm-Ups</h3>' +
           '<p>3 quick puzzles every day: easy, medium and hard. New ones at midnight Eastern.</p>' +
+          '<div class="progress-mini purple">' + (function(){
+            const dp = loadDailyProgress(easternDateKey());
+            const n = DAILY_DIFFS.filter(function(d){ return dp[d] === "complete"; }).length;
+            return n === 3 ? "All 3 done today &#10003;" : n ? n + " / 3 done today &middot; keep going &rarr;" : "Play today\'s 3 &rarr;";
+          })() + '</div>' +
         '</div>' +
       '</div>' +
       '<div class="footer-note">Progress is saved automatically in this browser.</div>'
@@ -3575,18 +3583,20 @@
           '<li><b style="color:var(--text);">Big letters</b> — an abbreviation or fragment, said out loud.</li>' +
           '<li><b style="color:var(--purple);">Highlighted letter</b> — say what the marked letter stands for in that word or acronym.</li>' +
           '<li><b style="color:var(--green);">Math</b> — solve the equation, say the number out loud.</li>' +
+          '<li><b style="color:var(--text);">Pictures</b> — say what you see in the photo or drawing.</li>' +
+          '<li><b style="color:var(--text);">( Brackets )</b> — work out what\'s inside first, like a sum: (marble &minus; bull) leaves MAR.</li>' +
         '</ul>' +
         '<b style="font-size:13px;">Tools while you play</b>' +
         '<ul style="color:var(--text-dim);font-size:13.5px;line-height:1.8;padding-left:20px;margin:8px 0 20px;">' +
           '<li>👁 Reveal the category if you want a nudge.</li>' +
           '<li>Hints reveal one clue\'s sound at a time, give a text tip, or reveal everything — each use is tracked in your hint count.</li>' +
-          '<li>&#9201; Every puzzle is timed, and you\'ll see your time and hints used when you finish.</li>' +
+          '<li>&#9201; Every puzzle is timed, and you\'ll see your time and hints used when you finish. The clock pauses whenever you leave the puzzle.</li>' +
           '<li>Skip / Reveal answer if you\'re stuck — no penalty, just move on.</li>' +
         '</ul>' +
         '<b style="font-size:13px;">Modes</b>' +
         '<ul style="color:var(--text-dim);font-size:13.5px;line-height:1.8;padding-left:20px;margin:8px 0 0;">' +
-          '<li><b style="color:var(--text);">Classic</b> — ' + CLASSIC_LEVELS.length + ' handcrafted levels in 5 packs: Bronze, Silver, Gold, Platinum and Diamond. Each pack starts easier and ends with its hardest levels. Finish a pack to earn its star and unlock the next.</li>' +
           '<li><b style="color:var(--text);">Author\'s Daily Puzzle</b> — hand-made by Phoneticle\'s creator. The newest one is always waiting on the home screen.</li>' +
+          '<li><b style="color:var(--text);">Classic</b> — ' + CLASSIC_LEVELS.length + ' handcrafted levels in 5 packs: Bronze, Silver, Gold, Platinum and Diamond. Each pack starts easier and ends with its hardest levels. Finish a pack to earn its star and unlock the next.</li>' +
           '<li><b style="color:var(--text);">Daily Warm-Ups</b> — 3 fresh puzzles every day (easy, medium, hard), solved in order. Resets at midnight Eastern.</li>' +
         '</ul>' +
       '</div>'
