@@ -33,7 +33,7 @@ warm-ups as AI- or machine-generated.
 
 The app is a single-file vanilla JS SPA (`index.html`): a `state` object, a
 `render()` function, delegated click handlers using `data-action`. No
-build step. Progress lives in `localStorage`. Answers match after
+build step. Progress lives in `localStorage`. The puzzle timer pauses on leaving to a menu or backgrounding/closing the app and resumes on return that Eastern day (`phoneticle_timers`). Answers match after
 lowercasing and stripping everything except a-z and 0-9; near-misses get a
 "close" nudge.
 
