@@ -2463,7 +2463,10 @@
       mine = { ms: play.elapsedMs };
       try { localStorage.setItem(lsAuthorTimeKey(key), JSON.stringify(mine)); } catch (e) {}
     }
-    state.authorStats = { key: key, status: "loading", myMs: mine.ms, data: null };
+    // Rate the solve that just happened (same time the clock shows). The
+    // first solve's time is what the server counts (once per player), but a
+    // replay used to show that old time instead of this one.
+    state.authorStats = { key: key, status: "loading", myMs: play.elapsedMs, data: null };
     const req = firstSolve
       ? fetch(AUTHOR_TIMES_API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key: key, ms: mine.ms }) })
       : fetch(AUTHOR_TIMES_API + "?key=" + encodeURIComponent(key), { cache: "no-store" });
