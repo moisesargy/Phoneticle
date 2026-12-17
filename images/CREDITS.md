@@ -28,3 +28,5 @@
   Hotel California Author's Puzzle, clue 4 (ORE).
 - `tent.svg`, `no-off-sign.svg`: original drawings made for Phoneticle from the
   owner's card (XXXTentacion TENT and ON).
+- `apple-touch-icon.png`: original home-screen icon made for Phoneticle (the
+  logo letters "Ph" in the site gradient).
