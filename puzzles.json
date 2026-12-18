@@ -1,16 +1,100 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T11:19:17.612Z",
-  "archiveIndex": 28,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T10:51:43.057Z",
+  "archiveIndex": 29,
   "easy": {
-    "answer": "Manatee",
-    "category": "Animal",
+    "answer": "Piano",
+    "category": "Instrument",
     "difficulty": "easy",
     "clues": [
       {
         "type": "emoji",
-        "content": "👨",
-        "sound": "MAN"
+        "content": "🫛",
+        "sound": "PEA"
+      },
+      {
+        "type": "text",
+        "content": "\"I ate ___ orange\"",
+        "sound": "AN"
+      },
+      {
+        "type": "emoji",
+        "content": "⭕",
+        "sound": "OH"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "Its keys don't open anything.",
+        "text2": "88 keys."
+      }
+    ]
+  },
+  "medium": {
+    "answer": "Badminton",
+    "category": "Sport",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "type": "struck",
+        "content": "GOOD",
+        "sound": "BAD"
+      },
+      {
+        "type": "text",
+        "content": "Fresh-breath candy flavor",
+        "sound": "MINT"
+      },
+      {
+        "type": "struck",
+        "content": "OFF",
+        "sound": "ON"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "Feathers fly in this game.",
+        "text2": "The birdie is the ball."
+      }
+    ]
+  },
+  "hard": {
+    "answer": "Galileo",
+    "category": "Historical Figure",
+    "difficulty": "hard",
+    "clues": [
+      {
+        "type": "text",
+        "content": "Cowboy word for a girl",
+        "sound": "GAL"
       },
       {
         "type": "big",
@@ -18,102 +102,13 @@
         "sound": "A"
       },
       {
-        "type": "emoji",
-        "content": "🍵",
-        "sound": "TEA"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "Sailors' mermaids were probably this.",
-        "text2": "Sailors once mistook it for a mermaid."
-      }
-    ]
-  },
-  "medium": {
-    "answer": "Cilantro",
-    "category": "Food",
-    "difficulty": "medium",
-    "clues": [
-      {
         "type": "text",
-        "content": "Ledge under a window",
-        "sound": "SILL"
-      },
-      {
-        "type": "emoji",
-        "content": "🐜",
-        "sound": "ANT"
-      },
-      {
-        "type": "emoji",
-        "content": "🚣",
-        "sound": "ROW"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "Half the world hates it, and genes may be why.",
-        "text2": "To some people it tastes like soap."
-      }
-    ]
-  },
-  "hard": {
-    "answer": "Cinco de Mayo",
-    "category": "Holiday",
-    "difficulty": "hard",
-    "clues": [
-      {
-        "type": "text",
-        "content": "Kitchen ___ for dirty dishes",
-        "sound": "SINK"
+        "content": "Now I ___ me down to sleep",
+        "sound": "LAY"
       },
       {
         "type": "emoji",
         "content": "⭕",
-        "sound": "OH"
-      },
-      {
-        "type": "struck",
-        "content": "NIGHT",
-        "sound": "DAY"
-      },
-      {
-        "type": "text",
-        "content": "\"Oh ___ gosh!\"",
-        "sound": "MY"
-      },
-      {
-        "type": "big",
-        "content": "O",
         "sound": "OH"
       }
     ],
@@ -135,14 +130,10 @@
         "ci": 3
       },
       {
-        "label": "Reveal clue 5 sound",
-        "ci": 4
-      },
-      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "A battle in Puebla started this party.",
-        "text2": "Not Mexico's Independence Day, though many think so."
+        "text": "He insisted Earth moves, and was punished for it.",
+        "text2": "He got in trouble for saying Earth moves."
       }
     ]
   }
