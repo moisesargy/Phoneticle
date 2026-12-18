@@ -176,6 +176,15 @@ The owner plays every day and sends screenshots of bad puzzles. Each
 fix adds a line here: what was wrong, and the general rule it taught.
 Check new puzzles against this list.
 
+- **Abraham Lincoln (Author's Puzzle, Dec 18, 2026): the CON clue showed
+  "PIG" in a red no-sign picture; it should have been PRO crossed out.**
+  Owner: opposites always use the same format as the earlier ones, a
+  crossed-out word (`"struck"`), never a word inside a no-sign picture.
+  Fixed Lincoln (PRO -> CON) and the same mistake in XXXTentacion (OFF ->
+  ON) and Percy Jackson (MOON -> SUN); the three no-sign drawings were
+  deleted. `tools/check_puzzles.js` now errors on any no-sign picture clue,
+  in every mode.
+
 - **Quality audit (Dec 16, 2026):** "Past tense of 'get'" (GOT) and "Moved
   fast; past tense of run" (RAN) are grammar jargon; "past tense",
   "plural of" and similar are now banned in `tools/banned_clues.js`. Also

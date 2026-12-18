@@ -247,7 +247,7 @@
       "clues": [
         {
           "type": "group",
-          "op": "\u2212",
+          "op": "−",
           "parts": [
             {
               "type": "image",
@@ -337,9 +337,8 @@
           "sound": "LIN"
         },
         {
-          "type": "image",
-          "content": "images/no-pig-sign.svg",
-          "alt": "The word PIG in a red no sign",
+          "type": "struck",
+          "content": "PRO",
           "sound": "CON"
         }
       ],
@@ -558,9 +557,8 @@
           "sound": "SI"
         },
         {
-          "type": "image",
-          "content": "images/no-off-sign.svg",
-          "alt": "The word OFF in a red no sign",
+          "type": "struck",
+          "content": "OFF",
           "sound": "ON"
         }
       ],
@@ -688,9 +686,8 @@
           "sound": "JACK"
         },
         {
-          "type": "image",
-          "content": "images/no-moon-sign.svg",
-          "alt": "The word MOON in a red no sign",
+          "type": "struck",
+          "content": "MOON",
           "sound": "SUN"
         }
       ],

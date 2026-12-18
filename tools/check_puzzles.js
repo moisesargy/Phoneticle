@@ -75,6 +75,8 @@ function check(entry, all) {
       });
     }
     if (c.type === 'image' && c.content && !fs.existsSync(path.join(ROOT, c.content))) errors.push(n + ': picture file is missing: ' + c.content);
+    // Owner, Dec 18 2026: an opposite is always a crossed-out word (type "struck"), never a word in a red no-sign picture.
+    if (c.type === 'image' && (/no[-_ ]?\w*[-_ ]sign/i.test(String(c.content)) || /\bno[- ]sign\b/i.test(String(c.alt || '')))) errors.push(n + ': opposite shown as a no-sign picture: use a crossed-out word (type "struck") like the other opposites');
     if (c.type === 'big' && !letterNameOk(c)) errors.push(n + ': a letter tile must sound like the letter (its name or its plain sound)');
     // TILES (6) / CLUES (9): no answer words
     if (answerWords.includes(norm(c.sound))) errors.push(n + ': tile repeats the answer\'s own word "' + c.sound + '"');
@@ -191,7 +193,7 @@ function main() {
     let { errors, warnings } = check(entry, all);
     // Owner-written content is only flagged, but a missing picture file is
     // an app bug players would see, so it stays an error.
-    if (entry.author) { const tech = errors.filter(e => /file is missing|needs alt text|group needs/.test(e)); warnings = errors.filter(e => !tech.includes(e)).map(e => 'owner-written, ask before changing: ' + e).concat(warnings); errors = tech; }
+    if (entry.author) { const tech = errors.filter(e => /file is missing|needs alt text|group needs|no-sign picture/.test(e)); warnings = errors.filter(e => !tech.includes(e)).map(e => 'owner-written, ask before changing: ' + e).concat(warnings); errors = tech; }
     nErr += errors.length; nWarn += warnings.length;
     report(entry.where, entry.p.answer, errors, warnings);
   });

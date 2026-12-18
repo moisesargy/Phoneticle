@@ -17,16 +17,14 @@
   "Toro De Lidia En Colombia.JPG" by Sanmolinan, CC BY-SA 3.0
   (https://commons.wikimedia.org/wiki/File:Toro_De_Lidia_En_Colombia.JPG).
   The crops are shared under CC BY-SA 3.0.
-- `no-pig-sign.svg`: original drawing made for Phoneticle from the owner's
-  card (a "no PIG" sign = CON). Abraham Lincoln Author's Puzzle, clue 5.
-- `tow-truck.svg`, `knee.svg`, `purse.svg`, `no-moon-sign.svg`: original
+- `tow-truck.svg`, `knee.svg`, `purse.svg`: original
   drawings made for Phoneticle from the owner's cards (Tombstone TOW; Hotel
-  California NEE; Percy Jackson PURSE and SUN).
+  California NEE; Percy Jackson PURSE).
 - `catan-ore-card.webp`: the official CATAN (6th edition) ore resource card,
   cropped from Asmodee's product photo. CATAN is a trademark of CATAN GmbH;
   card art © CATAN GmbH / Asmodee. Used at the owner's request for the
   Hotel California Author's Puzzle, clue 4 (ORE).
-- `tent.svg`, `no-off-sign.svg`: original drawings made for Phoneticle from the
-  owner's card (XXXTentacion TENT and ON).
+- `tent.svg`: original drawing made for Phoneticle from the
+  owner's card (XXXTentacion TENT).
 - `apple-touch-icon.png`: original home-screen icon made for Phoneticle (the
   logo letters "Ph" in the site gradient).
