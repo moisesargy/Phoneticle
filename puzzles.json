@@ -1,68 +1,26 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T10:51:43.057Z",
-  "archiveIndex": 29,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:23:04.038Z",
+  "archiveIndex": 30,
   "easy": {
-    "answer": "Piano",
-    "category": "Instrument",
+    "answer": "Toronto",
+    "category": "City",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "emoji",
-        "content": "🫛",
-        "sound": "PEA"
-      },
-      {
         "type": "text",
-        "content": "\"I ate ___ orange\"",
-        "sound": "AN"
-      },
-      {
-        "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "Its keys don't open anything.",
-        "text2": "88 keys."
-      }
-    ]
-  },
-  "medium": {
-    "answer": "Badminton",
-    "category": "Sport",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "type": "struck",
-        "content": "GOOD",
-        "sound": "BAD"
-      },
-      {
-        "type": "text",
-        "content": "Fresh-breath candy flavor",
-        "sound": "MINT"
+        "content": "Band's trip from city to city",
+        "sound": "TOUR"
       },
       {
         "type": "struck",
         "content": "OFF",
         "sound": "ON"
+      },
+      {
+        "type": "text",
+        "content": "Stub your ___",
+        "sound": "TOE"
       }
     ],
     "hints": [
@@ -81,20 +39,65 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Feathers fly in this game.",
-        "text2": "The birdie is the ball."
+        "text": "Drake calls it the Six.",
+        "text2": "The CN Tower's city."
       }
     ]
   },
+  "medium": {
+    "answer": "Pokémon",
+    "category": "Game",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "type": "text",
+        "content": "Prod with a finger",
+        "sound": "POKE"
+      },
+      {
+        "type": "big",
+        "content": "K",
+        "sound": "K"
+      },
+      {
+        "type": "text",
+        "content": "Pac-___, the dot-eating video game",
+        "sound": "MAN"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "Pocket monsters, shortened.",
+        "text2": "Gotta catch 'em all."
+      }
+    ],
+    "alternates": [
+      "Pokemon"
+    ]
+  },
   "hard": {
-    "answer": "Galileo",
-    "category": "Historical Figure",
+    "answer": "Dua Lipa",
+    "category": "Celebrity",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "Cowboy word for a girl",
-        "sound": "GAL"
+        "content": "Owed, payable",
+        "sound": "DUE"
       },
       {
         "type": "big",
@@ -103,13 +106,13 @@
       },
       {
         "type": "text",
-        "content": "Now I ___ me down to sleep",
-        "sound": "LAY"
+        "content": "Look before you ___",
+        "sound": "LEAP"
       },
       {
-        "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
+        "type": "text",
+        "content": "Ma and ___",
+        "sound": "PA"
       }
     ],
     "hints": [
@@ -132,8 +135,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "He insisted Earth moves, and was punished for it.",
-        "text2": "He got in trouble for saying Earth moves."
+        "text": "Levitating up the charts.",
+        "text2": "The 'Future Nostalgia' singer."
       }
     ]
   }
