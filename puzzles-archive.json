@@ -10248,6 +10248,1376 @@
           }
         ]
       }
+    },
+    {
+      "easy": {
+        "answer": "Babysitter",
+        "category": "Job",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "👶",
+            "sound": "BABY"
+          },
+          {
+            "type": "text",
+            "content": "Take a seat",
+            "sound": "SIT"
+          },
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Parents pay by the hour for a night of uninterrupted dinner and a movie.",
+            "text2": "Someone hired to watch children while their parents are out."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Volleyball",
+        "category": "Sport",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A foolish, silly act or belief",
+            "sound": "FOLLY"
+          },
+          {
+            "type": "big",
+            "content": "B",
+            "sound": "B"
+          },
+          {
+            "type": "struck",
+            "content": "NONE",
+            "sound": "ALL"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Olympic since 1964, this sport began as a gentler alternative to basketball.",
+            "text2": "A team sport where players hit a ball over a net without it touching the ground."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Macaroni",
+        "category": "Pasta",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A laptop brand made by Apple",
+            "sound": "MAC"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "emoji",
+            "content": "🚣",
+            "sound": "ROW"
+          },
+          {
+            "type": "text",
+            "content": "The joint between your thigh and shin",
+            "sound": "KNEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Apple's laptop and a cheesy kids' dinner staple share this first syllable.",
+            "text2": "A curved pasta shape, often baked with cheese."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Bumblebee",
+        "category": "Insect",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "The part of your body you sit on",
+            "sound": "BUM"
+          },
+          {
+            "type": "emoji",
+            "content": "🐂",
+            "sound": "BULL"
+          },
+          {
+            "type": "emoji",
+            "content": "🐝",
+            "sound": "BEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Scientists once joked its body was too heavy for its wings to fly.",
+            "text2": "A round, fuzzy, black-and-yellow insect that buzzes between flowers."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Flashlight",
+        "category": "Object",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "big",
+            "content": "F",
+            "sound": "F"
+          },
+          {
+            "type": "text",
+            "content": "Eyelash, or to whip someone",
+            "sound": "LASH"
+          },
+          {
+            "type": "struck",
+            "content": "DARK",
+            "sound": "LIGHT"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Campers panic when they realize they forgot batteries for one.",
+            "text2": "A handheld device you click on to see in the dark."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Buttercream",
+        "category": "Dessert",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "The body part you plop down on",
+            "sound": "BUTT"
+          },
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
+          },
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          },
+          {
+            "type": "text",
+            "content": "500 sheets of paper",
+            "sound": "REAM"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Bakers whip this frosting until it turns light, fluffy, and spreadable.",
+            "text2": "A sweet, smooth frosting made from butter, sugar, and cream."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Jellybean",
+        "category": "Candy",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Firm up into a soft, wobbly solid",
+            "sound": "GEL"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "emoji",
+            "content": "🫘",
+            "sound": "BEAN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Ronald Reagan reportedly kept a jar of these on his Oval Office desk.",
+            "text2": "A small, colorful, chewy candy shaped like a bean."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Henhouse",
+        "category": "Farm",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A female chicken",
+            "sound": "HEN"
+          },
+          {
+            "type": "text",
+            "content": "In what manner; \"___ are you?\"",
+            "sound": "HOW"
+          },
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Foxes dream about getting inside one of these.",
+            "text2": "A small farm building where chickens sleep and lay eggs."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Buttermilk",
+        "category": "Dairy",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "The target of a joke",
+            "sound": "BUTT"
+          },
+          {
+            "type": "text",
+            "content": "To make a mistake; 'to ___ is human'",
+            "sound": "ERR"
+          },
+          {
+            "type": "big",
+            "content": "M",
+            "sound": "M"
+          },
+          {
+            "type": "text",
+            "content": "A type or kind; 'people of that ___'",
+            "sound": "ILK"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Despite the name, it's traditionally the liquid left after churning, not before.",
+            "text2": "A tangy, slightly sour milk used in biscuits and pancakes."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Taxicab",
+        "category": "Vehicle",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Money owed to the government",
+            "sound": "TAX"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "text",
+            "content": "Where a truck or train driver sits",
+            "sound": "CAB"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "In New York City, they're famously painted a bright shade of yellow.",
+            "text2": "A car you hail on the street and pay to take you somewhere."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Mousetrap",
+        "category": "Object",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐭",
+            "sound": "MOUSE"
+          },
+          {
+            "type": "big",
+            "content": "T",
+            "sound": "T"
+          },
+          {
+            "type": "text",
+            "content": "Spoken rhythmic music, a genre like hip-hop",
+            "sound": "RAP"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Cheese isn't actually the best bait; peanut butter works better.",
+            "text2": "A spring-loaded device set to catch a small rodent."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Gingerbread",
+        "category": "Dessert",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A clear liquor flavored with juniper berries",
+            "sound": "GIN"
+          },
+          {
+            "type": "big",
+            "content": "J",
+            "sound": "J"
+          },
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
+          },
+          {
+            "type": "emoji",
+            "content": "🍞",
+            "sound": "BREAD"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Shrek's cookie sidekick shares this dessert's main spice.",
+            "text2": "A spiced cookie, often shaped like a person with icing buttons."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Honeybee",
+        "category": "Insect",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Attila the ___, ancient warrior leader",
+            "sound": "HUN"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "emoji",
+            "content": "🐝",
+            "sound": "BEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Attila led one of these, long before honey was involved.",
+            "text2": "A buzzing insect that makes something sweet in a hive."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Sandbox",
+        "category": "Outdoors",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          },
+          {
+            "type": "text",
+            "content": "Peanut butter ___ jelly",
+            "sound": "AND"
+          },
+          {
+            "type": "emoji",
+            "content": "📦",
+            "sound": "BOX"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Cats in the backyard sometimes mistake these for something else entirely.",
+            "text2": "A low box filled with sand for kids to play in."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Chatterbox",
+        "category": "Person",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Have a casual conversation",
+            "sound": "CHAT"
+          },
+          {
+            "type": "text",
+            "content": "Get something wrong by mistake",
+            "sound": "ERR"
+          },
+          {
+            "type": "big",
+            "content": "B",
+            "sound": "B"
+          },
+          {
+            "type": "text",
+            "content": "A large farm animal related to cattle",
+            "sound": "OX"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Teachers often tell this type of talkative student to quiet down.",
+            "text2": "A person who talks a lot, often about unimportant things."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Doorbell",
+        "category": "Object",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "D"
+          },
+          {
+            "type": "text",
+            "content": "Either this ___ that",
+            "sound": "OR"
+          },
+          {
+            "type": "emoji",
+            "content": "🔔",
+            "sound": "BELL"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "You press it, but it's not an elevator button.",
+            "text2": "It rings when someone's at your front entrance."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Bathrobe",
+        "category": "Clothing",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🛁",
+            "sound": "BATH"
+          },
+          {
+            "type": "emoji",
+            "content": "🚣",
+            "sound": "ROW"
+          },
+          {
+            "type": "big",
+            "content": "B",
+            "sound": "B"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Hotels put one in the closet, sometimes with their logo on it.",
+            "text2": "A soft, loose robe you wear right after a bath."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Firecracker",
+        "category": "Fireworks",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🔥",
+            "sound": "FIRE"
+          },
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          },
+          {
+            "type": "text",
+            "content": "Store jars on this, like a spice ___",
+            "sound": "RACK"
+          },
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "On the Fourth of July, you light the fuse and step back fast.",
+            "text2": "A small explosive that pops and bangs, often used on holidays."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Candlelight",
+        "category": "Object",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🥫",
+            "sound": "CAN"
+          },
+          {
+            "type": "text",
+            "content": "Not sharp, or boring",
+            "sound": "DULL"
+          },
+          {
+            "type": "struck",
+            "content": "DARK",
+            "sound": "LIGHT"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Dinner by this means the power's probably out.",
+            "text2": "A thin wax stick burns to give a soft glow for dinner."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Teacup",
+        "category": "Object",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🍵",
+            "sound": "TEA"
+          },
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          },
+          {
+            "type": "struck",
+            "content": "DOWN",
+            "sound": "UP"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "The Mad Hatter never seemed to run out of refills for one.",
+            "text2": "A small cup you sip a hot, steeped drink from."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Cinderella",
+        "category": "Fairy Tale",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Did something wrong, breaking a moral rule",
+            "sound": "SINNED"
+          },
+          {
+            "type": "text",
+            "content": "Be mistaken about something",
+            "sound": "ERR"
+          },
+          {
+            "type": "big",
+            "content": "L",
+            "sound": "L"
+          },
+          {
+            "type": "text",
+            "content": "A grade better than a B",
+            "sound": "A"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Her animal sidekicks are a mouse duo named Jaq and Gus.",
+            "text2": "A princess who loses a glass slipper at the ball before midnight."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Toothbrush",
+        "category": "Object",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🦷",
+            "sound": "TOOTH"
+          },
+          {
+            "type": "big",
+            "content": "B",
+            "sound": "B"
+          },
+          {
+            "type": "text",
+            "content": "Hurry quickly",
+            "sound": "RUSH"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "You use it twice a day, but never swallow the result.",
+            "text2": "A small brush for cleaning your teeth before bed."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Pigtail",
+        "category": "Hairstyle",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🐷",
+            "sound": "PIG"
+          },
+          {
+            "type": "big",
+            "content": "T",
+            "sound": "T"
+          },
+          {
+            "type": "text",
+            "content": "A type of beer, lighter than a stout",
+            "sound": "ALE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Many breweries brew a pale version of this English drink.",
+            "text2": "A hairstyle where hair is tied into bunches on the sides."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Summertime",
+        "category": "Season",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "The total when you add numbers together",
+            "sound": "SUM"
+          },
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
+          },
+          {
+            "type": "emoji",
+            "content": "👔",
+            "sound": "TIE"
+          },
+          {
+            "type": "big",
+            "content": "M",
+            "sound": "M"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "School's out, the pool's open, and sunscreen becomes mandatory.",
+            "text2": "The warmest season, usually June through August."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Campfire",
+        "category": "Outdoors",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "big",
+            "content": "K",
+            "sound": "K"
+          },
+          {
+            "type": "text",
+            "content": "A unit of electrical current, as in amperage",
+            "sound": "AMP"
+          },
+          {
+            "type": "emoji",
+            "content": "🔥",
+            "sound": "FIRE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "S'mores need one of these, but so does a scary story.",
+            "text2": "A burning pile of wood you sit around while telling stories."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Windmill",
+        "category": "Building",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Moving air that can power a turbine",
+            "sound": "WIND"
+          },
+          {
+            "type": "big",
+            "content": "M",
+            "sound": "M"
+          },
+          {
+            "type": "text",
+            "content": "Sick, as in \"feeling quite ___\"",
+            "sound": "ILL"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Don Quixote famously battled these, mistaking them for giants.",
+            "text2": "A tower with spinning blades that uses wind to grind grain or make power."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Spider-Man",
+        "category": "Superhero",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          },
+          {
+            "type": "emoji",
+            "content": "🥧",
+            "sound": "PIE"
+          },
+          {
+            "type": "text",
+            "content": "A loving term, as in \"___ Diary\"",
+            "sound": "DEAR"
+          },
+          {
+            "type": "text",
+            "content": "Director Michael ___, or singer Aimee ___",
+            "sound": "MANN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Bitten by a radioactive arachnid, not born with cosmic rays like his team-up buddies.",
+            "text2": "A superhero who shoots webs and climbs walls after a lab accident."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Hourglass",
+        "category": "Object",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Sixty minutes",
+            "sound": "HOUR"
+          },
+          {
+            "type": "big",
+            "content": "G",
+            "sound": "G"
+          },
+          {
+            "type": "text",
+            "content": "A young woman, especially in Scotland or Ireland",
+            "sound": "LASS"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Time was once measured by falling sand, not ticking gears.",
+            "text2": "A sand timer shaped like a figure 8, pinched in the middle."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Eggplant",
+        "category": "Vegetable",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🥚",
+            "sound": "EGG"
+          },
+          {
+            "type": "text",
+            "content": "A detailed scheme for how to do something",
+            "sound": "PLAN"
+          },
+          {
+            "type": "big",
+            "content": "T",
+            "sound": "T"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Despite its name, it's botanically a fruit, not a vegetable, and usually purple.",
+            "text2": "A purple vegetable also called aubergine, often used in parmigiana."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Iron Man",
+        "category": "Superhero",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "👁️",
+            "sound": "EYE"
+          },
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
+          },
+          {
+            "type": "big",
+            "content": "N",
+            "sound": "N"
+          },
+          {
+            "type": "text",
+            "content": "Director Michael's surname, as in Heat",
+            "sound": "MANN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Before the suit, he was a billionaire weapons manufacturer who had a change of heart.",
+            "text2": "A genius billionaire who built a high-tech suit of armor to fight crime."
+          }
+        ]
+      }
     }
   ]
 }
