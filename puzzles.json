@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T10:23:04.038Z",
-  "archiveIndex": 30,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T10:29:21.974Z",
+  "archiveIndex": 31,
   "easy": {
-    "answer": "Toronto",
-    "category": "City",
+    "answer": "Carousel",
+    "category": "Ride",
     "difficulty": "easy",
     "clues": [
       {
         "type": "text",
-        "content": "Band's trip from city to city",
-        "sound": "TOUR"
+        "content": "Tender loving ___",
+        "sound": "CARE"
+      },
+      {
+        "type": "big",
+        "content": "A",
+        "sound": "A"
       },
       {
         "type": "struck",
-        "content": "OFF",
-        "sound": "ON"
-      },
-      {
-        "type": "text",
-        "content": "Stub your ___",
-        "sound": "TOE"
+        "content": "BUY",
+        "sound": "SELL"
       }
     ],
     "hints": [
@@ -39,20 +39,62 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Drake calls it the Six.",
-        "text2": "The CN Tower's city."
+        "text": "You ride a horse that never gets anywhere.",
+        "text2": "The horses go up and down but never leave."
       }
     ]
   },
   "medium": {
-    "answer": "Pokémon",
-    "category": "Game",
+    "answer": "Spartacus",
+    "category": "Historical Figure",
     "difficulty": "medium",
     "clues": [
       {
         "type": "text",
-        "content": "Prod with a finger",
-        "sound": "POKE"
+        "content": "Practice-fight, like boxers",
+        "sound": "SPAR"
+      },
+      {
+        "type": "big",
+        "content": "T",
+        "sound": "T"
+      },
+      {
+        "type": "text",
+        "content": "___ word (a swear)",
+        "sound": "CUSS"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "When asked who he was, everyone answered.",
+        "text2": "His whole army claimed to be him."
+      }
+    ]
+  },
+  "hard": {
+    "answer": "Ukulele",
+    "category": "Instrument",
+    "difficulty": "hard",
+    "clues": [
+      {
+        "type": "struck",
+        "content": "ME",
+        "sound": "YOU"
       },
       {
         "type": "big",
@@ -61,58 +103,13 @@
       },
       {
         "type": "text",
-        "content": "Pac-___, the dot-eating video game",
-        "sound": "MAN"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "Pocket monsters, shortened.",
-        "text2": "Gotta catch 'em all."
-      }
-    ],
-    "alternates": [
-      "Pokemon"
-    ]
-  },
-  "hard": {
-    "answer": "Dua Lipa",
-    "category": "Celebrity",
-    "difficulty": "hard",
-    "clues": [
-      {
-        "type": "text",
-        "content": "Owed, payable",
-        "sound": "DUE"
-      },
-      {
-        "type": "big",
-        "content": "A",
-        "sound": "A"
+        "content": "Hens ___ eggs",
+        "sound": "LAY"
       },
       {
         "type": "text",
-        "content": "Look before you ___",
-        "sound": "LEAP"
-      },
-      {
-        "type": "text",
-        "content": "Ma and ___",
-        "sound": "PA"
+        "content": "Civil War general Robert E. ___",
+        "sound": "LEE"
       }
     ],
     "hints": [
@@ -135,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Levitating up the charts.",
-        "text2": "The 'Future Nostalgia' singer."
+        "text": "Its name means 'jumping flea.'",
+        "text2": "A tiny four-string from Hawaii."
       }
     ]
   }
