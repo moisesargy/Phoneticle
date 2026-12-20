@@ -218,7 +218,10 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
   1,000 writes a day, shared with the speed chart; move to D1 if traffic
   grows).
 - **Owner's view:** https://phoneticle.pages.dev/api/stats?key=<STATS_KEY>
-  (`&days=7|30|90`, `&format=json` for raw data). Sections: by day (new vs
+  (`&days=7|30|90`, `&format=json` for raw data). The key can also be sent as an
+  `Authorization: Bearer <key>` header, so a Claude session can read the
+  report from a saved network secret for `phoneticle.pages.dev` (never paste
+  the key into a chat, prompt or file). Sections: by day (new vs
   returning, average visit), by puzzle (solve rate, hints, median solve
   time), by anonymous player (what they played, time). `STATS_KEY` is a secret the owner
   sets in the Pages project (Settings > Variables and Secrets), then

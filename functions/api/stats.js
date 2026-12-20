@@ -8,6 +8,7 @@
 //        puzzle; h = hints used.
 //   GET  /api/stats?key=<STATS_KEY>               -> HTML report
 //   GET  /api/stats?key=<STATS_KEY>&format=json   -> raw days
+//   (or send the key as "Authorization: Bearer <STATS_KEY>" instead of ?key=)
 //
 // One KV value per Eastern day ("stats:<date>" in the AUTHOR_TIMES
 // namespace) holds that day's totals, per-puzzle counts and per-browser
@@ -99,7 +100,12 @@ export async function onRequestGet(ctx) {
   const secret = ctx.env.STATS_KEY;
   if (!secret) return new Response("Stats view not set up: add a STATS_KEY secret in Cloudflare, then redeploy.", { status: 503 });
   const url = new URL(ctx.request.url);
-  if (url.searchParams.get("key") !== secret) return new Response("Forbidden", { status: 403 });
+  // The key can come as ?key=... (owner in a browser) or as an
+  // "Authorization: Bearer <key>" header (a saved credential, so Claude can
+  // read the report without the key ever appearing in a chat or URL).
+  const auth = ctx.request.headers.get("Authorization") || "";
+  const given = url.searchParams.get("key") || (auth.match(/^Bearer\s+(.+)$/i) || [])[1] || "";
+  if (given.trim() !== secret) return new Response("Forbidden", { status: 403 });
   const kv = ctx.env.AUTHOR_TIMES;
   if (!kv) return new Response("KV binding AUTHOR_TIMES missing.", { status: 503 });
   const span = Math.min(90, Math.max(1, parseInt(url.searchParams.get("days") || "30", 10) || 30));
