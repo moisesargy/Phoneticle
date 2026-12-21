@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T10:29:21.974Z",
-  "archiveIndex": 31,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T12:26:36.190Z",
+  "archiveIndex": 32,
   "easy": {
-    "answer": "Carousel",
-    "category": "Ride",
+    "answer": "Buffalo",
+    "category": "Animal",
     "difficulty": "easy",
     "clues": [
       {
         "type": "text",
-        "content": "Tender loving ___",
-        "sound": "CARE"
+        "content": "Muscular and toned",
+        "sound": "BUFF"
       },
       {
         "type": "big",
@@ -19,8 +19,8 @@
       },
       {
         "type": "struck",
-        "content": "BUY",
-        "sound": "SELL"
+        "content": "HIGH",
+        "sound": "LOW"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "You ride a horse that never gets anywhere.",
-        "text2": "The horses go up and down but never leave."
+        "text": "Spicy wings are named after this city.",
+        "text2": "A New York city and a style of wings share its name."
       }
     ]
   },
   "medium": {
-    "answer": "Spartacus",
-    "category": "Historical Figure",
+    "answer": "Anaconda",
+    "category": "Animal",
     "difficulty": "medium",
     "clues": [
       {
         "type": "text",
-        "content": "Practice-fight, like boxers",
-        "sound": "SPAR"
+        "content": "Elsa's sister in Frozen",
+        "sound": "ANNA"
       },
       {
-        "type": "big",
-        "content": "T",
-        "sound": "T"
+        "type": "struck",
+        "content": "PRO",
+        "sound": "CON"
       },
       {
         "type": "text",
-        "content": "___ word (a swear)",
-        "sound": "CUSS"
+        "content": "Russian word for yes",
+        "sound": "DA"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "When asked who he was, everyone answered.",
-        "text2": "His whole army claimed to be him."
+        "text": "It hugs too hard.",
+        "text2": "A squeezer, not a biter."
       }
     ]
   },
   "hard": {
-    "answer": "Ukulele",
-    "category": "Instrument",
+    "answer": "Macchiato",
+    "category": "Food",
     "difficulty": "hard",
     "clues": [
       {
-        "type": "struck",
-        "content": "ME",
-        "sound": "YOU"
+        "type": "text",
+        "content": "Make fun of",
+        "sound": "MOCK"
+      },
+      {
+        "type": "emoji",
+        "content": "🔑",
+        "sound": "KEY"
       },
       {
         "type": "big",
-        "content": "K",
-        "sound": "K"
+        "content": "A",
+        "sound": "AH"
       },
       {
         "type": "text",
-        "content": "Hens ___ eggs",
-        "sound": "LAY"
-      },
-      {
-        "type": "text",
-        "content": "Civil War general Robert E. ___",
-        "sound": "LEE"
+        "content": "Little piggy on your foot",
+        "sound": "TOE"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Its name means 'jumping flea.'",
-        "text2": "A tiny four-string from Hawaii."
+        "text": "Its Italian name means 'stained.'",
+        "text2": "Espresso with just a splash."
       }
     ]
   }
