@@ -2515,6 +2515,39 @@
 
   function authorKeyFor(puzzle){ return normalizeAnswer(puzzle.answer); }
 
+  // Where the Author's Puzzle stands for today's Eastern date:
+  //   "today":   the newest live entry is dated today
+  //   "soon":    the list loaded but nothing is dated today (queue ran out)
+  //   "neutral": still loading, failed to load, or the newest entry has no
+  //              date, so we can't say it's today's
+  function authorDayState(){
+    const st = state.author.status;
+    if (st === "empty") return "soon";
+    if (st !== "ready") return "neutral";
+    const list = state.author.puzzles || [];
+    const p = list[list.length - 1];
+    if (!p || !p.date) return "neutral";
+    return p.date === easternDateKey() ? "today" : "soon";
+  }
+  function authorHasToday(){ return authorDayState() === "today"; }
+  // The Author's Puzzle entry point: today's puzzle if there is one,
+  // otherwise the past-puzzles list (never the last one dressed up as today's).
+  function openAuthorCurrent(){
+    if (authorHasToday()) { startAuthorPuzzle(); return; }
+    state.screen = "authorArchive";
+    state.play = null;
+    render();
+  }
+  // Home needs the list to know whether today has a puzzle. Load it in the
+  // background on first view and again after midnight Eastern.
+  function queueAuthorHomeLoad(){
+    const st = state.author.status;
+    const stale = state.author.loadedFor && state.author.loadedFor !== easternDateKey();
+    if (st === "idle" || (stale && st !== "loading")) {
+      setTimeout(function(){ if (state.screen === "home") ensureAuthorLoaded(false); }, 0);
+    }
+  }
+
   /* ---------- Author's Puzzle: how your time compares ----------
      Hint-free solves are sent once per puzzle to /api/author-times (a
      Cloudflare Pages Function backed by KV). Players who used any hint,
@@ -2715,7 +2748,7 @@
     if (state.author.loadedFor && state.author.loadedFor !== easternDateKey()) force = true;
     if (!force && (state.author.status === "ready" || state.author.status === "empty")) {
       if (state.author.status === "ready" && state.author.puzzle && state.screen === "authorSelect") {
-        startAuthorPuzzle();
+        openAuthorCurrent();
       }
       return;
     }
@@ -2743,7 +2776,7 @@
     }
 
     if (state.author.status === "ready" && state.author.puzzle && state.screen === "authorSelect") {
-      startAuthorPuzzle();
+      openAuthorCurrent();
     } else {
       render();
     }
@@ -3097,13 +3130,26 @@
   function renderHome(){
     const progress = loadClassicProgress();
     const classicDone = progress.completed.length;
+    queueAuthorHomeLoad();
+    // No puzzle dated today (the queue ran out): say so instead of passing
+    // off the last one as today's, and open the past puzzles.
+    // Only call it today's once the list has loaded and the newest entry is
+    // dated today (Eastern). While loading, on a failed load or an undated
+    // entry, use neutral wording and open the Author's puzzle list.
+    const authorDay = authorDayState();
 
     return (
       renderTopbar(false) +
-      '<div class="card hero hero-clickable" data-action="go-author">' +
+      '<div class="card hero hero-clickable" data-action="' + (authorDay === "today" ? 'go-author' : 'author-archive') + '">' +
         '<h1>&#9998; Author\'s Daily Puzzle</h1>' +
-        '<p>A hand-made puzzle from Phoneticle\'s creator. Sound out the clues, say them out loud, and guess the answer.</p>' +
-        '<div class="hero-cta">Play today\'s puzzle &rarr;</div>' +
+        (authorDay === "today"
+          ? '<p>A hand-made puzzle from Phoneticle\'s creator. Sound out the clues, say them out loud, and guess the answer.</p>' +
+            '<div class="hero-cta">Play today\'s puzzle &rarr;</div>'
+          : authorDay === "soon"
+          ? '<p>A new hand-made puzzle from Phoneticle\'s creator is coming soon. In the meantime, try the past ones.</p>' +
+            '<div class="hero-cta">New puzzle coming soon &middot; play past puzzles &rarr;</div>'
+          : '<p>Hand-made puzzles from Phoneticle\'s creator. Sound out the clues, say them out loud, and guess the answer.</p>' +
+            '<div class="hero-cta">See the Author\'s puzzles &rarr;</div>') +
       '</div>' +
       '<div class="mode-grid">' +
         '<div class="mode-card" data-action="go-classic">' +
@@ -3315,7 +3361,8 @@
           '<div class="level-status-icon">' + (done ? "&#10003;" : "&#9654;") + '</div>' +
         '</div>';
     }
-    return body + '<div class="diff-list">' + items + '</div>' +
+    const soon = authorDayState() === "soon" ? '<div class="empty-note">A new Author\'s Puzzle is coming soon.</div>' : '';
+    return body + soon + '<div class="diff-list">' + items + '</div>' +
       '<div class="empty-note">Every puzzle handcrafted by the author, newest first.</div>';
   }
 
