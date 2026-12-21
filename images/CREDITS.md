@@ -26,5 +26,9 @@
   Hotel California Author's Puzzle, clue 4 (ORE).
 - `tent.svg`: original drawing made for Phoneticle from the
   owner's card (XXXTentacion TENT).
+- `aang.webp`: a still of Aang from the animated series *Avatar: The Last
+  Airbender* (© Nickelodeon / Viacom). Supplied by the owner and used at the
+  owner's request for the Angry Birds Author's Puzzle (Dec 21, 2026), clue 1
+  (AANG).
 - `apple-touch-icon.png`: original home-screen icon made for Phoneticle (the
   logo letters "Ph" in the site gradient).

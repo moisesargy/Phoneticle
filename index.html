@@ -1991,7 +1991,7 @@
       const r = results[diff];
       if (!r) return dot[diff] + " " + name[diff] + "  " + (progress[diff] === "complete" ? "✅" : "⬜");
       totalMs += r.ms || 0; totalHints += r.hints || 0;
-      const tier = speedTierFor(Math.max(1, Math.floor((r.ms || 0) / 1000)), tiersFor(diff));
+      const tier = speedTierFor(Math.max(1, Math.floor((r.ms || 0) / 1000)), tiersForPuzzle(state.daily.puzzles && state.daily.puzzles[diff]));
       return dot[diff] + " " + name[diff] + "  " + (r.solved ? tier.emoji + " " + tier.name : "👀 Revealed") + " · " + shareTime(r.ms) + " · 💡" + r.hints;
     });
     rows.push("⏱ " + shareTime(totalMs) + " total · 💡 " + hintsWord(totalHints));
@@ -2602,13 +2602,25 @@
     { name: "Steady",    max: 120, emoji: "🚶" },
     { name: "Thoughtful", max: 300, emoji: "🤔" }
   ];
-  // Warm-Up speed brackets, tuned per difficulty (seconds, upper bounds).
-  // Same names and emoji as the Author's Puzzle rating.
-  const WARMUP_TIER_MAX = { easy: [15, 30, 60, 300], medium: [20, 45, 90, 300], hard: [30, 60, 120, 300] };
-  function tiersFor(diff){
-    const m = WARMUP_TIER_MAX[diff];
-    if (!m) return SPEED_TIERS;
-    return SPEED_TIERS.map(function(t, i){ return { name: t.name, emoji: t.emoji, max: m[i] }; });
+  // Speed brackets scaled to each puzzle (owner, Dec 21 2026: the fixed
+  // brackets were too generous, and easier puzzles should need faster times).
+  // Par (seconds) = 3 per clue + 2 more per text clue (reading time) + 0.5
+  // per answer letter + 0 / 3 / 6 for easy / medium / hard. A puzzle may set
+  // its own "par" to override. Lightning < 0.75 par, Quick < 1.5 par,
+  // Steady < 3 par, otherwise Thoughtful (the gauge runs to 6 par).
+  const SPEED_TIER_MULT = [0.75, 1.5, 3, 6];
+  const SPEED_DIFF_BONUS = { easy: 0, medium: 3, hard: 6 };
+  function puzzlePar(p){
+    if (!p) return 40;
+    if (p.par > 0) return p.par;
+    const clues = Array.isArray(p.clues) ? p.clues : [];
+    const text = clues.filter(function(c){ return c.type === "text"; }).length;
+    const bonus = SPEED_DIFF_BONUS[p.difficulty] != null ? SPEED_DIFF_BONUS[p.difficulty] : 3;
+    return 3 * clues.length + 2 * text + 0.5 * normalizeAnswer(p.answer).length + bonus;
+  }
+  function tiersForPuzzle(p){
+    const par = puzzlePar(p);
+    return SPEED_TIERS.map(function(t, i){ return { name: t.name, emoji: t.emoji, max: Math.max(i + 2, Math.round(par * SPEED_TIER_MULT[i])) }; });
   }
   function speedTierFor(sec, tiers){
     tiers = tiers || SPEED_TIERS;
@@ -2621,7 +2633,7 @@
     const r = state.author.lastResult;
     if (!r) return null;
     const sec = Math.max(1, Math.floor(r.ms / 1000));
-    const t = speedTierFor(sec);
+    const t = speedTierFor(sec, r.tiers);
     const rows = [
       r.solved ? t.emoji + " " + t.name : "👀 Answer revealed",
       "⏱ " + shareTime(r.ms),
@@ -2686,7 +2698,7 @@
     // Until a puzzle has enough timed solves (the server decides, see
     // RANK_MIN in functions/api/author-times.js), or if the API is down,
     // rate the player's own time instead of comparing. Never show counts.
-    if (st.status === "off" || !data.enough) return renderSpeedRating(mySec);
+    if (st.status === "off" || !data.enough) return renderSpeedRating(mySec, tiersForPuzzle(play.puzzle));
     const hist = data.hist || {};
     const n = data.n || 0;
     const avg = data.sum / n;
@@ -2901,7 +2913,8 @@
       const same = state.author.lastResult && state.author.lastResult.answer === lp.puzzle.answer;
       state.author.lastResult = {
         answer: lp.puzzle.answer, date: lp.puzzle.date || "", solved: lp.solved,
-        ms: lp.elapsedMs || 0, assists: authorAssistCount(lp)
+        ms: lp.elapsedMs || 0, assists: authorAssistCount(lp),
+        tiers: tiersForPuzzle(lp.puzzle)
       };
       if (!same) { state.author.shareMsg = ""; state.author.shareText = ""; }
     }
@@ -3648,7 +3661,7 @@
             '</div>' +
             (state.puzzleSource && state.puzzleSource.mode === "author" ? renderAuthorRank(play) + renderAuthorShareBlock() : '') +
             (state.puzzleSource && state.puzzleSource.mode === "daily" && play.solved
-              ? renderSpeedRating(Math.max(1, Math.floor((play.elapsedMs || 0) / 1000)), tiersFor(state.puzzleSource.difficulty), hintCount)
+              ? renderSpeedRating(Math.max(1, Math.floor((play.elapsedMs || 0) / 1000)), tiersForPuzzle(play.puzzle), hintCount)
               : '') +
             '<p class="modal-summary">' +
               (play.solved

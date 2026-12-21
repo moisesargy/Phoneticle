@@ -186,8 +186,14 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
   shows, once a puzzle has 25+ timed solves (`RANK_MIN` in the function),
   the player's time against everyone's (bar chart, "you", average,
   "faster than X%"). Below that, or if the API is down, it shows a solo
-  speed rating on a gauge: Lightning (<30s), Quick (<1m), Steady (<2m),
-  Thoughtful (`SPEED_TIERS`). Any hint, category reveal or answer reveal
+  speed rating on a gauge: Lightning, Quick, Steady, Thoughtful.
+- **Speed ratings are scaled per puzzle** (owner, Dec 21 2026: the fixed
+  brackets were too generous; easier puzzles must need faster times).
+  `puzzlePar()` in `index.html`: par = 3s per clue + 2s more per text clue
+  + 0.5s per answer letter + 0/3/6s for easy/medium/hard (a puzzle may set
+  its own `"par"` in seconds). Lightning < 0.75 par, Quick < 1.5 par,
+  Steady < 3 par, else Thoughtful. Used by the Author's Puzzle and Warm-Up
+  solved screens and both share texts. Any hint, category reveal or answer reveal
   means the time isn't sent and a short note shows instead.
 - **Never show a player count** (owner, Dec 2026: a new game shouldn't
   reveal how few people play). Percentages only; the API returns only
