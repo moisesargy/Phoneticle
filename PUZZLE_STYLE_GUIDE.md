@@ -176,6 +176,15 @@ The owner plays every day and sends screenshots of bad puzzles. Each
 fix adds a line here: what was wrong, and the general rule it taught.
 Check new puzzles against this list.
 
+- **Buccaneer (Warm-Up, Dec 22, 2026): "Pass the ___, shift the blame" ->
+  BUCK was a bad clue.** It only works if the player knows the idiom "pass
+  the buck", and the gloss explains the idiom, not the word. **Idiom rule:**
+  don't build a blank on a figure of speech; use a plain definition of the
+  word ("Male deer" for BUCK). Name blanks ("Bruce ___, kung fu legend") are
+  still fine. Rejected clues go in `REJECTED_CLUES` in `tools/qc_lists.js`
+  (checker error). The same puzzle's first hint, "One of Tampa's NFL team.",
+  was ungrammatical; it is now "A pirate by another name."
+
 - **Abraham Lincoln (Author's Puzzle, Dec 18, 2026): the CON clue showed
   "PIG" in a red no-sign picture; it should have been PRO crossed out.**
   Owner: opposites always use the same format as the earlier ones, a

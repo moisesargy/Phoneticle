@@ -104,4 +104,12 @@ const OPEN_BLANKS = [
   'in the _', 'big _', 'good _', 'come _', 'go _', 'get _', 'all _'
 ];
 
-module.exports = { EMOJI_WORDS, EMOJI_AMBIGUOUS, ANTONYMS, VAGUE_CATEGORIES, OPEN_BLANKS };
+// Clues the owner rejected (normalized like OPEN_BLANKS keys; matched as a
+// substring of the clue). "Pass the ___, shift the blame" (BUCK, Buccaneer,
+// Dec 22 2026): an idiom blank needs the player to know the idiom, and the
+// gloss explains the idiom, not the word. Use a plain definition instead.
+const REJECTED_CLUES = [
+  'pass the _'
+];
+
+module.exports = { EMOJI_WORDS, EMOJI_AMBIGUOUS, ANTONYMS, VAGUE_CATEGORIES, OPEN_BLANKS, REJECTED_CLUES };

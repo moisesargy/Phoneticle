@@ -51,7 +51,7 @@
     "clues": [
       {
         "type": "text",
-        "content": "Pass the ___, shift the blame",
+        "content": "Male deer",
         "sound": "BUCK"
       },
       {
@@ -81,7 +81,7 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "One of Tampa's NFL team.",
+        "text": "A pirate by another name.",
         "text2": "Tampa's football team is named after them."
       }
     ]
