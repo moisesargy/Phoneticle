@@ -1989,17 +1989,27 @@
     let totalMs = 0, totalHints = 0;
     const rows = DAILY_DIFFS.map(function(diff){
       const r = results[diff];
-      if (!r) return dot[diff] + " " + name[diff] + "  " + (progress[diff] === "complete" ? "✅" : "⬜");
+      if (!r) return dot[diff] + " " + name[diff] + " · " + (progress[diff] === "complete" ? "✅ Done" : "⬜ Not played");
       totalMs += r.ms || 0; totalHints += r.hints || 0;
       const tier = speedTierFor(Math.max(1, Math.floor((r.ms || 0) / 1000)), tiersForPuzzle(state.daily.puzzles && state.daily.puzzles[diff]));
-      return dot[diff] + " " + name[diff] + "  " + (r.solved ? tier.emoji + " " + tier.name : "👀 Revealed") + " · " + shareTime(r.ms) + " · 💡" + r.hints;
+      return dot[diff] + " " + name[diff] + " · " + (r.solved ? tier.emoji + " " + tier.name : "👀 Revealed") + " · ⏱ " + shareTime(r.ms) + " · 💡 " + (r.hints || 0);
     });
-    rows.push("⏱ " + shareTime(totalMs) + " total · 💡 " + hintsWord(totalHints));
-    return { title: "Daily Warm-Ups #" + dailyNumber(state.daily.date), day: shareDay(state.daily.date), rows: rows };
+    return {
+      title: "Daily Warm-Ups #" + dailyNumber(state.daily.date), day: shareDay(state.daily.date), rows: rows,
+      total: "⏱ " + shareTime(totalMs) + " total · 💡 " + hintsWord(totalHints)
+    };
   }
+  // One spoiler-free message for every share (owner, Dec 22 2026): header,
+  // speed rating + time + hints per puzzle, a total for the Warm-Ups, and
+  // the game link. Never the answer.
   function shareSpecText(spec){
-    return "Phoneticle 🔊 " + spec.title + (spec.day ? " · " + spec.day : "") + "\n" +
-      spec.rows.join("\n") + "\n\n▶ Play: " + SHARE_URL;
+    const lines = ["🔊 PHONETICLE · " + spec.title];
+    if (spec.day) lines.push("📅 " + spec.day);
+    lines.push("");
+    Array.prototype.push.apply(lines, spec.rows);
+    if (spec.total) lines.push("", spec.total);
+    lines.push("", "Your turn ▶ " + SHARE_URL);
+    return lines.join("\n");
   }
   function buildDailyShareText(){ return shareSpecText(dailyShareSpec()); }
 
@@ -2027,15 +2037,16 @@
         g.fillText(spec.title, 90, 380);
         if (spec.day) { g.font = "500 40px Inter, system-ui, sans-serif"; g.fillStyle = "#a3a3ad"; g.fillText(spec.day, 90, 436); }
         g.fillStyle = "#16161c"; g.strokeStyle = "#2a2a34"; g.lineWidth = 3;
-        const boxY = 490, rowH = 92, boxH = spec.rows.length * rowH + 50;
+        const cardRows = spec.total ? spec.rows.concat([spec.total]) : spec.rows;
+        const boxY = 490, rowH = 92, boxH = cardRows.length * rowH + 50;
         if (g.roundRect) { g.beginPath(); g.roundRect(70, boxY, W - 140, boxH, 36); g.fill(); g.stroke(); }
         else { g.fillRect(70, boxY, W - 140, boxH); }
         let fs = 50;
         g.font = "600 " + fs + "px Inter, system-ui, sans-serif";
-        const widest = Math.max.apply(null, spec.rows.map(function(r){ return g.measureText(r).width; }));
+        const widest = Math.max.apply(null, cardRows.map(function(r){ return g.measureText(r).width; }));
         if (widest > W - 220) { fs = Math.floor(fs * (W - 220) / widest); g.font = "600 " + fs + "px Inter, system-ui, sans-serif"; }
         g.fillStyle = "#f3f3f1";
-        spec.rows.forEach(function(r, i){ g.fillText(r, 110, boxY + 85 + i * rowH); });
+        cardRows.forEach(function(r, i){ g.fillText(r, 110, boxY + 85 + i * rowH); });
         g.font = "700 44px 'Space Grotesk', system-ui, sans-serif"; g.fillStyle = "#c8f135";
         g.fillText("▶ phoneticle.pages.dev", 90, H - 90);
         c.toBlob(function(b){ resolve(b); }, "image/png");
@@ -2635,9 +2646,7 @@
     const sec = Math.max(1, Math.floor(r.ms / 1000));
     const t = speedTierFor(sec, r.tiers);
     const rows = [
-      r.solved ? t.emoji + " " + t.name : "👀 Answer revealed",
-      "⏱ " + shareTime(r.ms),
-      "💡 " + (r.assists ? hintsWord(r.assists) : "No hints")
+      (r.solved ? t.emoji + " " + t.name : "👀 Revealed") + " · ⏱ " + shareTime(r.ms) + " · 💡 " + (r.assists ? hintsWord(r.assists) : "No hints")
     ];
     return { title: "Author's Puzzle", day: shareDay(r.date || easternDateKey()), rows: rows };
   }
