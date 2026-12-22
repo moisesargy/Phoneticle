@@ -1,16 +1,58 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T12:26:36.190Z",
-  "archiveIndex": 32,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T12:16:55.345Z",
+  "archiveIndex": 33,
   "easy": {
-    "answer": "Buffalo",
+    "answer": "Scorpion",
     "category": "Animal",
     "difficulty": "easy",
     "clues": [
       {
         "type": "text",
-        "content": "Muscular and toned",
-        "sound": "BUFF"
+        "content": "Points in a game",
+        "sound": "SCORE"
+      },
+      {
+        "type": "emoji",
+        "content": "🫛",
+        "sound": "PEA"
+      },
+      {
+        "type": "struck",
+        "content": "OFF",
+        "sound": "ON"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "It glows under a black light.",
+        "text2": "A desert creature with pincers and a stinging tail."
+      }
+    ]
+  },
+  "medium": {
+    "answer": "Buccaneer",
+    "category": "Seafarer",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "type": "text",
+        "content": "Pass the ___, shift the blame",
+        "sound": "BUCK"
       },
       {
         "type": "big",
@@ -18,9 +60,9 @@
         "sound": "A"
       },
       {
-        "type": "struck",
-        "content": "HIGH",
-        "sound": "LOW"
+        "type": "text",
+        "content": "Close by, not far",
+        "sound": "NEAR"
       }
     ],
     "hints": [
@@ -39,77 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Spicy wings are named after this city.",
-        "text2": "A New York city and a style of wings share its name."
-      }
-    ]
-  },
-  "medium": {
-    "answer": "Anaconda",
-    "category": "Animal",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "type": "text",
-        "content": "Elsa's sister in Frozen",
-        "sound": "ANNA"
-      },
-      {
-        "type": "struck",
-        "content": "PRO",
-        "sound": "CON"
-      },
-      {
-        "type": "text",
-        "content": "Russian word for yes",
-        "sound": "DA"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "It hugs too hard.",
-        "text2": "A squeezer, not a biter."
+        "text": "One of Tampa's NFL team.",
+        "text2": "Tampa's football team is named after them."
       }
     ]
   },
   "hard": {
-    "answer": "Macchiato",
-    "category": "Food",
+    "answer": "Himalayas",
+    "category": "Place",
     "difficulty": "hard",
     "clues": [
       {
-        "type": "text",
-        "content": "Make fun of",
-        "sound": "MOCK"
-      },
-      {
-        "type": "emoji",
-        "content": "🔑",
-        "sound": "KEY"
+        "type": "struck",
+        "content": "HER",
+        "sound": "HIM"
       },
       {
         "type": "big",
         "content": "A",
-        "sound": "AH"
+        "sound": "A"
       },
       {
         "type": "text",
-        "content": "Little piggy on your foot",
-        "sound": "TOE"
+        "content": "Set something down flat",
+        "sound": "LAY"
+      },
+      {
+        "type": "struck",
+        "content": "THEM",
+        "sound": "US"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Its Italian name means 'stained.'",
-        "text2": "Espresso with just a splash."
+        "text": "The roof of the world.",
+        "text2": "Everest lives here."
       }
     ]
   }
