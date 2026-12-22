@@ -233,6 +233,12 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
   sets in the Pages project (Settings > Variables and Secrets), then
   redeploys. Never show these numbers to players (see the player-count
   rule above).
+- **Key-free summary:** https://phoneticle.pages.dev/api/public-stats
+  (`?days=1..90`, default 30), `functions/api/public-stats.js`. Added at the
+  owner's request (Dec 22, 2026) after he was told the URL is findable
+  because the repo is public. JSON of daily totals only (visits, unique
+  players, new players, puzzles started/solved) from the same KV values;
+  never IDs, IPs or puzzle answers. The game never links to it.
 
 ## Search engines (SEO)
 
