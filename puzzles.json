@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T12:16:55.345Z",
-  "archiveIndex": 33,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T11:54:41.093Z",
+  "archiveIndex": 34,
   "easy": {
-    "answer": "Scorpion",
-    "category": "Animal",
+    "answer": "Poseidon",
+    "category": "Character",
     "difficulty": "easy",
     "clues": [
       {
         "type": "text",
-        "content": "Points in a game",
-        "sound": "SCORE"
+        "content": "Strike a ___ for the camera",
+        "sound": "POSE"
       },
       {
         "type": "emoji",
-        "content": "🫛",
-        "sound": "PEA"
+        "content": "👁️",
+        "sound": "EYE"
       },
       {
-        "type": "struck",
-        "content": "OFF",
-        "sound": "ON"
+        "type": "text",
+        "content": "Finished, all ___",
+        "sound": "DONE"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It glows under a black light.",
-        "text2": "A desert creature with pincers and a stinging tail."
+        "text": "He is to Neptune what Zeus is to Jupiter.",
+        "text2": "His brother runs Mount Olympus."
       }
     ]
   },
   "medium": {
-    "answer": "Buccaneer",
-    "category": "Seafarer",
+    "answer": "Artichoke",
+    "category": "Food",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "text",
-        "content": "Male deer",
-        "sound": "BUCK"
+        "type": "emoji",
+        "content": "🎨",
+        "sound": "ART"
       },
       {
         "type": "big",
-        "content": "A",
-        "sound": "A"
+        "content": "E",
+        "sound": "EE"
       },
       {
         "type": "text",
-        "content": "Close by, not far",
-        "sound": "NEAR"
+        "content": "Gag on your food",
+        "sound": "CHOKE"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "A pirate by another name.",
-        "text2": "Tampa's football team is named after them."
+        "text": "Eat the leaves, save the heart.",
+        "text2": "A green vegetable you eat leaf by leaf."
       }
     ]
   },
   "hard": {
-    "answer": "Himalayas",
-    "category": "Place",
+    "answer": "Karaoke",
+    "category": "Activity",
     "difficulty": "hard",
     "clues": [
       {
-        "type": "struck",
-        "content": "HER",
-        "sound": "HIM"
+        "type": "text",
+        "content": "Take ___ of yourself",
+        "sound": "CARE"
       },
       {
         "type": "big",
-        "content": "A",
-        "sound": "A"
+        "content": "E",
+        "sound": "EE"
       },
       {
-        "type": "text",
-        "content": "Set something down flat",
-        "sound": "LAY"
+        "type": "emoji",
+        "content": "⭕",
+        "sound": "OH"
       },
       {
-        "type": "struck",
-        "content": "THEM",
-        "sound": "US"
+        "type": "emoji",
+        "content": "🔑",
+        "sound": "KEY"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "The roof of the world.",
-        "text2": "Everest lives here."
+        "text": "Its name means 'empty orchestra.'",
+        "text2": "Grab the mic and follow the words on screen."
       }
     ]
   }
