@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T11:54:41.093Z",
-  "archiveIndex": 34,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T11:59:33.882Z",
+  "archiveIndex": 35,
   "easy": {
-    "answer": "Poseidon",
-    "category": "Character",
+    "answer": "Tokyo",
+    "category": "City",
     "difficulty": "easy",
     "clues": [
       {
         "type": "text",
-        "content": "Strike a ___ for the camera",
-        "sound": "POSE"
-      },
-      {
-        "type": "emoji",
-        "content": "👁️",
-        "sound": "EYE"
-      },
-      {
-        "type": "text",
-        "content": "Finished, all ___",
-        "sound": "DONE"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "He is to Neptune what Zeus is to Jupiter.",
-        "text2": "His brother runs Mount Olympus."
-      }
-    ]
-  },
-  "medium": {
-    "answer": "Artichoke",
-    "category": "Food",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "type": "emoji",
-        "content": "🎨",
-        "sound": "ART"
-      },
-      {
-        "type": "big",
-        "content": "E",
-        "sound": "EE"
-      },
-      {
-        "type": "text",
-        "content": "Gag on your food",
-        "sound": "CHOKE"
-      }
-    ],
-    "hints": [
-      {
-        "label": "Reveal clue 1 sound",
-        "ci": 0
-      },
-      {
-        "label": "Reveal clue 2 sound",
-        "ci": 1
-      },
-      {
-        "label": "Reveal clue 3 sound",
-        "ci": 2
-      },
-      {
-        "label": "Give me a hint",
-        "ci": -1,
-        "text": "Eat the leaves, save the heart.",
-        "text2": "A green vegetable you eat leaf by leaf."
-      }
-    ]
-  },
-  "hard": {
-    "answer": "Karaoke",
-    "category": "Activity",
-    "difficulty": "hard",
-    "clues": [
-      {
-        "type": "text",
-        "content": "Take ___ of yourself",
-        "sound": "CARE"
-      },
-      {
-        "type": "big",
-        "content": "E",
-        "sound": "EE"
-      },
-      {
-        "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
+        "content": "Tic-tac-___",
+        "sound": "TOE"
       },
       {
         "type": "emoji",
         "content": "🔑",
         "sound": "KEY"
+      },
+      {
+        "type": "emoji",
+        "content": "⭕",
+        "sound": "OH"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "It used to be called Edo.",
+        "text2": "It hosted the 2021 Olympics."
+      }
+    ]
+  },
+  "medium": {
+    "answer": "Kangaroo",
+    "category": "Animal",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "type": "emoji",
+        "content": "🥫",
+        "sound": "CAN"
+      },
+      {
+        "type": "big",
+        "content": "G",
+        "sound": "G"
+      },
+      {
+        "type": "text",
+        "content": "Tigger's little friend in Winnie the Pooh",
+        "sound": "ROO"
+      }
+    ],
+    "hints": [
+      {
+        "label": "Reveal clue 1 sound",
+        "ci": 0
+      },
+      {
+        "label": "Reveal clue 2 sound",
+        "ci": 1
+      },
+      {
+        "label": "Reveal clue 3 sound",
+        "ci": 2
+      },
+      {
+        "label": "Give me a hint",
+        "ci": -1,
+        "text": "It can't hop backward.",
+        "text2": "It carries its kid in a pocket."
+      }
+    ]
+  },
+  "hard": {
+    "answer": "Cotton Candy",
+    "category": "Food",
+    "difficulty": "hard",
+    "clues": [
+      {
+        "type": "text",
+        "content": "Snagged, like a fish on a hook",
+        "sound": "CAUGHT"
+      },
+      {
+        "type": "emoji",
+        "content": "🔟",
+        "sound": "TEN"
+      },
+      {
+        "type": "emoji",
+        "content": "🥫",
+        "sound": "CAN"
+      },
+      {
+        "type": "big",
+        "content": "D",
+        "sound": "DEE"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Its name means 'empty orchestra.'",
-        "text2": "Grab the mic and follow the words on screen."
+        "text": "A dentist helped invent the machine for it.",
+        "text2": "Pink fluff on a paper cone."
       }
     ]
   }
