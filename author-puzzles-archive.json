@@ -710,6 +710,111 @@
           "ci": 3
         }
       ]
+    },
+    {
+      "answer": "Isaac Newton",
+      "category": "Scientist",
+      "difficulty": "hard",
+      "date": "2026-12-25",
+      "clues": [
+        {
+          "type": "emoji",
+          "content": "👁️",
+          "sound": "EYE"
+        },
+        {
+          "type": "text",
+          "content": "When a defender tackles the QB behind the line of scrimmage",
+          "sound": "SACK"
+        },
+        {
+          "type": "struck",
+          "content": "OLD",
+          "sound": "NEW"
+        },
+        {
+          "type": "text",
+          "content": "2,000 pounds",
+          "sound": "TON"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ],
+      "funFact": "Fun fact: Isaac Newton was born on Christmas Day, 1642 (by the calendar England used at the time)."
+    },
+    {
+      "answer": "John F. Kennedy",
+      "category": "US President",
+      "difficulty": "hard",
+      "date": "2026-12-26",
+      "clues": [
+        {
+          "type": "image",
+          "content": "images/jaw.svg",
+          "alt": "A face with an arrow pointing at the jaw",
+          "sound": "JAW"
+        },
+        {
+          "type": "text",
+          "content": "Artist behind the famous song 'Let You Down'",
+          "sound": "NF"
+        },
+        {
+          "type": "text",
+          "content": "Male Barbie",
+          "sound": "KEN"
+        },
+        {
+          "type": "image",
+          "content": "images/ed-sheeran.webp",
+          "alt": "Singer Ed Sheeran",
+          "caption": "What's his first name?",
+          "sound": "ED"
+        },
+        {
+          "type": "big",
+          "content": "E",
+          "sound": "E"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        },
+        {
+          "label": "Reveal clue 5 sound",
+          "ci": 4
+        }
+      ]
     }
   ]
 }

@@ -7851,29 +7851,34 @@
         ]
       },
       "hard": {
-        "answer": "Isaac Newton",
-        "category": "Scientist",
+        "answer": "Thomas Edison",
+        "category": "Inventor",
         "difficulty": "hard",
         "clues": [
           {
+            "type": "text",
+            "content": "Cat who chases Jerry",
+            "sound": "TOM"
+          },
+          {
+            "type": "struck",
+            "content": "THEM",
+            "sound": "US"
+          },
+          {
+            "type": "text",
+            "content": "Singer ___ Sheeran",
+            "sound": "ED"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
             "type": "emoji",
-            "content": "👁️",
-            "sound": "EYE"
-          },
-          {
-            "type": "text",
-            "content": "Call in ___ to work",
-            "sound": "SICK"
-          },
-          {
-            "type": "text",
-            "content": "Had in your head; 'I ___ it!'",
-            "sound": "KNEW"
-          },
-          {
-            "type": "text",
-            "content": "2,000 pounds",
-            "sound": "TON"
+            "content": "☀️",
+            "sound": "SUN"
           }
         ],
         "hints": [
@@ -7894,10 +7899,14 @@
             "ci": 3
           },
           {
+            "label": "Reveal clue 5 sound",
+            "ci": 4
+          },
+          {
             "label": "Give me a hint",
             "ci": -1,
-            "text": "Legend says fruit fell on his head.",
-            "text2": "The scientist who described gravity."
+            "text": "He had a bright idea, literally.",
+            "text2": "The inventor famous for the light bulb."
           }
         ]
       }

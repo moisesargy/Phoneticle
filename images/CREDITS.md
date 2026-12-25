@@ -32,3 +32,12 @@
   (AANG).
 - `apple-touch-icon.png`: original home-screen icon made for Phoneticle (the
   logo letters "Ph" in the site gradient).
+- `jaw.svg`: original drawing made for Phoneticle from the owner's card
+  (John F. Kennedy JAW).
+- `ed-sheeran.webp`: "Ed Sheeran" by Eva Rinaldi (Sydney, Australia, Feb 26,
+  2013), cropped and resized. CC BY-SA 2.0
+  (https://creativecommons.org/licenses/by-sa/2.0/), via Wikimedia Commons:
+  https://commons.wikimedia.org/wiki/File:Ed_Sheeran_(cropped).jpg (itself
+  extracted from "Ed Sheeran (8508826576).jpg"). Used for the John F. Kennedy
+  Author's Puzzle (Dec 26, 2026), clue 4 (ED). This crop is shared under the
+  same licence.

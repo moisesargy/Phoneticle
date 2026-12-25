@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" role="img" aria-label="A face with an arrow pointing at the jaw">
+  <!-- Original drawing for Phoneticle (owner's card): a jaw = JAW. -->
+  <rect x="2" y="2" width="216" height="196" rx="24" fill="#e9f2ec"/>
+  <g stroke="#5a3424" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- neck -->
+    <path d="M86 150 L86 190 L134 190 L134 150 Z" fill="#e8b28e"/>
+    <!-- head -->
+    <path d="M60 78 C60 40 82 22 110 22 C138 22 160 40 160 78 C160 104 156 124 146 140 C136 156 124 164 110 164 C96 164 84 156 74 140 C64 124 60 104 60 78 Z" fill="#f1c19c"/>
+    <!-- hair -->
+    <path d="M58 80 C54 42 80 18 112 18 C144 18 168 40 162 80 C156 62 146 50 128 46 C112 54 88 56 66 52 C62 60 60 70 58 80 Z" fill="#6b4226"/>
+    <!-- ears -->
+    <path d="M60 86 C48 82 46 104 58 110" fill="#f1c19c"/>
+    <path d="M160 86 C172 82 174 104 162 110" fill="#f1c19c"/>
+  </g>
+  <!-- eyes, nose, mouth -->
+  <circle cx="92" cy="88" r="5" fill="#3a2418"/>
+  <circle cx="128" cy="88" r="5" fill="#3a2418"/>
+  <path d="M110 96 C106 108 104 114 112 116" fill="none" stroke="#c98b66" stroke-width="3" stroke-linecap="round"/>
+  <path d="M96 132 C104 138 116 138 124 132" fill="none" stroke="#5a3424" stroke-width="4" stroke-linecap="round"/>
+  <!-- the jaw line, in red -->
+  <path d="M68 118 C74 136 84 152 98 160 C104 163 116 163 122 160 C136 152 146 136 152 118" fill="none" stroke="#e5484d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M204 176 C196 168 186 160 168 150" fill="none" stroke="#e5484d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M156 142 L176 140 L166 160 Z" fill="#e5484d"/>
+</svg>
