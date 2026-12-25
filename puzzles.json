@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T11:59:33.882Z",
-  "archiveIndex": 35,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T11:51:14.793Z",
+  "archiveIndex": 36,
   "easy": {
-    "answer": "Tokyo",
-    "category": "City",
+    "answer": "Kansas",
+    "category": "U.S. State",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "text",
-        "content": "Tic-tac-___",
-        "sound": "TOE"
+        "type": "emoji",
+        "content": "🥫",
+        "sound": "CAN"
       },
       {
-        "type": "emoji",
-        "content": "🔑",
-        "sound": "KEY"
+        "type": "big",
+        "content": "Z",
+        "sound": "Z"
       },
       {
-        "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
+        "type": "struck",
+        "content": "THEM",
+        "sound": "US"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It used to be called Edo.",
-        "text2": "It hosted the 2021 Olympics."
+        "text": "Dorothy's not there anymore.",
+        "text2": "Dorothy's home, before the tornado."
       }
     ]
   },
   "medium": {
-    "answer": "Kangaroo",
-    "category": "Animal",
+    "answer": "Hermes",
+    "category": "Mythology",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "emoji",
-        "content": "🥫",
-        "sound": "CAN"
+        "type": "text",
+        "content": "'Give it to ___, not him' (a woman)",
+        "sound": "HER"
+      },
+      {
+        "type": "struck",
+        "content": "YOU",
+        "sound": "ME"
       },
       {
         "type": "big",
-        "content": "G",
-        "sound": "G"
-      },
-      {
-        "type": "text",
-        "content": "Tigger's little friend in Winnie the Pooh",
-        "sound": "ROO"
+        "content": "Z",
+        "sound": "Z"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It can't hop backward.",
-        "text2": "It carries its kid in a pocket."
+        "text": "The gods' delivery boy.",
+        "text2": "Winged shoes, fast deliveries."
       }
     ]
   },
   "hard": {
-    "answer": "Cotton Candy",
-    "category": "Food",
+    "answer": "Humpty Dumpty",
+    "category": "Nursery Rhyme",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "Snagged, like a fish on a hook",
-        "sound": "CAUGHT"
-      },
-      {
-        "type": "emoji",
-        "content": "🔟",
-        "sound": "TEN"
-      },
-      {
-        "type": "emoji",
-        "content": "🥫",
-        "sound": "CAN"
+        "content": "A camel's back bump",
+        "sound": "HUMP"
       },
       {
         "type": "big",
-        "content": "D",
-        "sound": "DEE"
+        "content": "T",
+        "sound": "T"
+      },
+      {
+        "type": "text",
+        "content": "Throw out, like old junk",
+        "sound": "DUMP"
+      },
+      {
+        "type": "emoji",
+        "content": "🍵",
+        "sound": "TEA"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "A dentist helped invent the machine for it.",
-        "text2": "Pink fluff on a paper cone."
+        "text": "An egg with a balance problem.",
+        "text2": "All the king's horses couldn't help."
       }
     ]
   }
