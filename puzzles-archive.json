@@ -10257,6 +10257,1448 @@
           }
         ]
       }
+    },
+    {
+      "easy": {
+        "answer": "Marigold",
+        "category": "Flower",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A female horse",
+            "sound": "MARE"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "emoji",
+            "content": "🥇",
+            "sound": "GOLD"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Named for the Virgin Mary, not a precious metal.",
+            "text2": "A yellow-orange flower that blooms all summer long."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Keanu",
+        "category": "Actor",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🔑",
+            "sound": "KEY"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "struck",
+            "content": "OLD",
+            "sound": "NEW"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He played a hacker who learns kung fu in minutes.",
+            "text2": "Star of The Matrix and John Wick."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Samuel Jackson",
+        "category": "Actor",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Patriotic mascot 'Uncle ___'",
+            "sound": "SAM"
+          },
+          {
+            "type": "text",
+            "content": "A Christmas-season word, as in a ___ log",
+            "sound": "YULE"
+          },
+          {
+            "type": "text",
+            "content": "What you use to lift a car",
+            "sound": "JACK"
+          },
+          {
+            "type": "emoji",
+            "content": "☀️",
+            "sound": "SUN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He wants to know if you have read the Bible.",
+            "text2": "Famous for his \"Royale with Cheese\" speech in Pulp Fiction."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Caribou",
+        "category": "Animal",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To look after someone, like a nurse",
+            "sound": "CARE"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "What you shout to scare a friend",
+            "sound": "BOO"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "This animal's other name is reindeer.",
+            "text2": "A large, antlered animal that roams the Arctic tundra."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Jim Parsons",
+        "category": "Actor",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Where you go to lift weights",
+            "sound": "GYM"
+          },
+          {
+            "type": "text",
+            "content": "The usual score for a hole in golf",
+            "sound": "PAR"
+          },
+          {
+            "type": "emoji",
+            "content": "☀️",
+            "sound": "SUN"
+          },
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He spent years explaining physics jokes nobody laughed at.",
+            "text2": "Played Sheldon Cooper on The Big Bang Theory."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Reese Witherspoon",
+        "category": "Actress",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A peanut butter and chocolate candy, ___'s Pieces",
+            "sound": "REECE"
+          },
+          {
+            "type": "text",
+            "content": "Coffee ___ cream and sugar",
+            "sound": "WITH"
+          },
+          {
+            "type": "struck",
+            "content": "HIM",
+            "sound": "HER"
+          },
+          {
+            "type": "emoji",
+            "content": "🥄",
+            "sound": "SPOON"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "She produced and starred in Big Little Lies.",
+            "text2": "Won an Oscar for playing June Carter Cash in Walk the Line."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Katydid",
+        "category": "Insect",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Prince William's wife, the Princess of Wales",
+            "sound": "KATE"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "text",
+            "content": "Finished a task already",
+            "sound": "DID"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "It looks like a leaf and sounds like a tiny violin.",
+            "text2": "A green insect that chirps by rubbing its wings together."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Jamie Foxx",
+        "category": "Actor",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A type of blue bird",
+            "sound": "JAY"
+          },
+          {
+            "type": "struck",
+            "content": "YOU",
+            "sound": "ME"
+          },
+          {
+            "type": "emoji",
+            "content": "🦊",
+            "sound": "FOX"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He played Ray Charles in an Oscar-winning role.",
+            "text2": "An actor and singer who also starred in Django Unchained."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Jason Bateman",
+        "category": "Actor",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A type of blue bird",
+            "sound": "JAY"
+          },
+          {
+            "type": "emoji",
+            "content": "☀️",
+            "sound": "SUN"
+          },
+          {
+            "type": "text",
+            "content": "With ___ed breath",
+            "sound": "BATE"
+          },
+          {
+            "type": "text",
+            "content": "A common surname, as in singer Aimee ___",
+            "sound": "MANN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He grew up on a sitcom before running a money-laundering business on TV.",
+            "text2": "Star of Arrested Development and Ozark."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Mockingbird",
+        "category": "Bird",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To make fun of someone",
+            "sound": "MOCK"
+          },
+          {
+            "type": "text",
+            "content": "A chess piece you must always protect",
+            "sound": "KING"
+          },
+          {
+            "type": "emoji",
+            "content": "🐦",
+            "sound": "BIRD"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Harper Lee wrote a classic novel about not killing one.",
+            "text2": "A bird famous for copying other birds' songs."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Blake Lively",
+        "category": "Actress",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "big",
+            "content": "B",
+            "sound": "B"
+          },
+          {
+            "type": "text",
+            "content": "A body of water, smaller than a sea",
+            "sound": "LAKE"
+          },
+          {
+            "type": "text",
+            "content": "Broadcast in real time, not recorded",
+            "sound": "LIVE"
+          },
+          {
+            "type": "text",
+            "content": "Spike ___, director of Do the Right Thing",
+            "sound": "LEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "She married a guy who plays a mouthy mercenary in red spandex.",
+            "text2": "Star of Gossip Girl and A Simple Favor."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Jimmy Buffett",
+        "category": "Singer",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A common boy’s name, as in comedian Carrey",
+            "sound": "JIM"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "text",
+            "content": "Very muscular and toned, like a bodybuilder",
+            "sound": "BUFF"
+          },
+          {
+            "type": "text",
+            "content": "Stephen King's horror novel about a child-eating clown",
+            "sound": "IT"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He insisted his sandwich was missing its salt shaker.",
+            "text2": "Sang 'Margaritaville' and built a chain of beach bar restaurants."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Macaroni",
+        "category": "Food",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A heavy-duty truck brand",
+            "sound": "MACK"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "emoji",
+            "content": "🚣",
+            "sound": "ROW"
+          },
+          {
+            "type": "text",
+            "content": "Where your leg bends in the middle",
+            "sound": "KNEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "A feathered hat made this word mean \"fancy\" in an old song.",
+            "text2": "A curved pasta usually baked with cheese."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Larry Bird",
+        "category": "Athlete",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Where a dragon guards its treasure",
+            "sound": "LAIR"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "text",
+            "content": "A 1960s rock band, The ___s",
+            "sound": "BYRD"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Fans called him \"The Hick from French Lick.\"",
+            "text2": "A Celtics legend famous for his rivalry with Magic Johnson."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Carrie Underwood",
+        "category": "Singer",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "What a babysitter does for a child",
+            "sound": "CARE"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "struck",
+            "content": "OVER",
+            "sound": "UNDER"
+          },
+          {
+            "type": "text",
+            "content": "Pairs with 'could' and 'should'",
+            "sound": "WOULD"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "She won a singing competition before she won any Grammys.",
+            "text2": "An American Idol winner turned country music superstar."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Keyboard",
+        "category": "Object",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🔑",
+            "sound": "KEY"
+          },
+          {
+            "type": "text",
+            "content": "An uninteresting person, a total ___",
+            "sound": "BORE"
+          },
+          {
+            "type": "big",
+            "content": "D",
+            "sound": "D"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Qwerty is its most famous arrangement.",
+            "text2": "You type on one to write an email or play a tune."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "David Letterman",
+        "category": "TV Host",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A common boy’s name, as in comedian Chappelle",
+            "sound": "DAVE"
+          },
+          {
+            "type": "text",
+            "content": "A card that proves who you are",
+            "sound": "ID"
+          },
+          {
+            "type": "emoji",
+            "content": "✉️",
+            "sound": "LETTER"
+          },
+          {
+            "type": "text",
+            "content": "A common surname, as in director Michael ___",
+            "sound": "MANN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He once dropped watermelons off a five-story building, live.",
+            "text2": "The longtime host of the Late Show, famous for his Top Ten Lists."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Eddie Murphy",
+        "category": "Actor",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A common boy’s name, as in singer Sheeran",
+            "sound": "ED"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "text",
+            "content": "A biblical gift, alongside gold and frankincense",
+            "sound": "MYRRH"
+          },
+          {
+            "type": "text",
+            "content": "A late ___ for an overdue library book",
+            "sound": "FEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He voiced a talking donkey who won't stop talking.",
+            "text2": "Starred in Coming to America and the Beverly Hills Cop films."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Ricochet",
+        "category": "Action",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "An animated mad scientist, with his grandson Morty",
+            "sound": "RICK"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "A Pretty Little Liars actress, Mitchell",
+            "sound": "SHAY"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "A skipped stone across a pond does this.",
+            "text2": "When a bullet or object bounces off a surface at an angle."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Stephen Curry",
+        "category": "Athlete",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Minecraft's default player character",
+            "sound": "STEVE"
+          },
+          {
+            "type": "struck",
+            "content": "OUT",
+            "sound": "IN"
+          },
+          {
+            "type": "text",
+            "content": "An insulting old word for a mean dog",
+            "sound": "CUR"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He turned the three-point shot into an art form.",
+            "text2": "A Golden State Warriors point guard and two-time MVP."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Naomi Campbell",
+        "category": "Model",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "struck",
+            "content": "YEA",
+            "sound": "NAY"
+          },
+          {
+            "type": "big",
+            "content": "O",
+            "sound": "O"
+          },
+          {
+            "type": "struck",
+            "content": "YOU",
+            "sound": "ME"
+          },
+          {
+            "type": "text",
+            "content": "Web___, a small device that streams live video",
+            "sound": "CAM"
+          },
+          {
+            "type": "emoji",
+            "content": "🔔",
+            "sound": "BELL"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Reveal clue 5 sound",
+            "ci": 4
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "She was once a supermodel famous for walking out of runway shows over a flight schedule.",
+            "text2": "One of the original \"supermodels\" from the 1990s."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Marzipan",
+        "category": "Candy",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "To scratch or ruin something",
+            "sound": "MAR"
+          },
+          {
+            "type": "big",
+            "content": "Z",
+            "sound": "Z"
+          },
+          {
+            "type": "text",
+            "content": "What you cook eggs in",
+            "sound": "PAN"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "German bakers sculpt it into tiny fruit shapes for cakes.",
+            "text2": "A sweet almond-paste candy popular in European baking."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Kenny Chesney",
+        "category": "Singer",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "Barbie's on-again, off-again boyfriend",
+            "sound": "KEN"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "text",
+            "content": "A board game with kings and queens",
+            "sound": "CHESS"
+          },
+          {
+            "type": "text",
+            "content": "The joint halfway down your leg",
+            "sound": "KNEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He has a whole island named after flip-flops.",
+            "text2": "A country singer known for his beach-themed songs."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Tony Romo",
+        "category": "Athlete",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "The mood in a person's voice",
+            "sound": "TONE"
+          },
+          {
+            "type": "big",
+            "content": "E",
+            "sound": "E"
+          },
+          {
+            "type": "emoji",
+            "content": "🚣",
+            "sound": "ROW"
+          },
+          {
+            "type": "text",
+            "content": "One of the Three Stooges",
+            "sound": "MOE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He went from throwing touchdowns to calling them in the booth.",
+            "text2": "A former Dallas Cowboys quarterback turned TV sports broadcaster."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Diploma",
+        "category": "Object",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "text",
+            "content": "What you scoop up with a tortilla chip",
+            "sound": "DIP"
+          },
+          {
+            "type": "struck",
+            "content": "HIGH",
+            "sound": "LOW"
+          },
+          {
+            "type": "text",
+            "content": "Pa and ___",
+            "sound": "MA"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Harvard's is written in Latin.",
+            "text2": "A certificate proving you graduated."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Blake Shelton",
+        "category": "Singer",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "big",
+            "content": "B",
+            "sound": "B"
+          },
+          {
+            "type": "text",
+            "content": "Smaller than a sea, bigger than a pond",
+            "sound": "LAKE"
+          },
+          {
+            "type": "text",
+            "content": "A crab and a snail both wear one",
+            "sound": "SHELL"
+          },
+          {
+            "type": "text",
+            "content": "A unit of weight equal to 2,000 pounds",
+            "sound": "TON"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He coached singers on a talent show before marrying one of them.",
+            "text2": "A country singer and longtime coach on The Voice."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Carson Daly",
+        "category": "TV Host",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "emoji",
+            "content": "🚗",
+            "sound": "CAR"
+          },
+          {
+            "type": "emoji",
+            "content": "☀️",
+            "sound": "SUN"
+          },
+          {
+            "type": "struck",
+            "content": "NIGHT",
+            "sound": "DAY"
+          },
+          {
+            "type": "text",
+            "content": "Martial arts legend, Bruce ___",
+            "sound": "LEE"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He counts down the ball drop every New Year’s Eve.",
+            "text2": "A TV host for Total Request Live and The Voice."
+          }
+        ]
+      }
+    },
+    {
+      "easy": {
+        "answer": "Aroma",
+        "category": "Smell",
+        "difficulty": "easy",
+        "clues": [
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "emoji",
+            "content": "🚣",
+            "sound": "ROW"
+          },
+          {
+            "type": "text",
+            "content": "What a British child might call their mother",
+            "sound": "MA"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "Coffee shops are known for having a strong one each morning.",
+            "text2": "A pleasant smell, like fresh-baked bread or brewing coffee."
+          }
+        ]
+      },
+      "medium": {
+        "answer": "Tom Hanks",
+        "category": "Actor",
+        "difficulty": "medium",
+        "clues": [
+          {
+            "type": "text",
+            "content": "A boy's name, written unusually by Radiohead's singer",
+            "sound": "THOM"
+          },
+          {
+            "type": "text",
+            "content": "A loose bundle of hair or yarn",
+            "sound": "HANK"
+          },
+          {
+            "type": "big",
+            "content": "S",
+            "sound": "S"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "He survived a deserted island with only a volleyball for company.",
+            "text2": "Starred in Forrest Gump and Cast Away."
+          }
+        ]
+      },
+      "hard": {
+        "answer": "Trisha Yearwood",
+        "category": "Singer",
+        "difficulty": "hard",
+        "clues": [
+          {
+            "type": "text",
+            "content": "WWE Hall of Famer Stratus",
+            "sound": "TRISH"
+          },
+          {
+            "type": "big",
+            "content": "A",
+            "sound": "A"
+          },
+          {
+            "type": "text",
+            "content": "365 days",
+            "sound": "YEAR"
+          },
+          {
+            "type": "text",
+            "content": "A polite way to ask, '___ you mind?'",
+            "sound": "WOULD"
+          }
+        ],
+        "hints": [
+          {
+            "label": "Reveal clue 1 sound",
+            "ci": 0
+          },
+          {
+            "label": "Reveal clue 2 sound",
+            "ci": 1
+          },
+          {
+            "label": "Reveal clue 3 sound",
+            "ci": 2
+          },
+          {
+            "label": "Reveal clue 4 sound",
+            "ci": 3
+          },
+          {
+            "label": "Give me a hint",
+            "ci": -1,
+            "text": "She hosts a cooking show and is married to a man in a cowboy hat.",
+            "text2": "A country singer married to Garth Brooks."
+          }
+        ]
+      }
     }
   ]
 }
