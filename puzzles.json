@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T11:51:14.793Z",
-  "archiveIndex": 36,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T11:20:45.567Z",
+  "archiveIndex": 37,
   "easy": {
-    "answer": "Kansas",
-    "category": "U.S. State",
+    "answer": "Papaya",
+    "category": "Food",
     "difficulty": "easy",
     "clues": [
       {
+        "type": "text",
+        "content": "Ma and ___",
+        "sound": "PA"
+      },
+      {
         "type": "emoji",
-        "content": "🥫",
-        "sound": "CAN"
+        "content": "🥧",
+        "sound": "PIE"
       },
       {
         "type": "big",
-        "content": "Z",
-        "sound": "Z"
-      },
-      {
-        "type": "struck",
-        "content": "THEM",
-        "sound": "US"
+        "content": "A",
+        "sound": "A"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Dorothy's not there anymore.",
-        "text2": "Dorothy's home, before the tornado."
+        "text": "Its seeds taste like pepper.",
+        "text2": "Orange inside, full of black seeds."
       }
     ]
   },
   "medium": {
-    "answer": "Hermes",
+    "answer": "Loki",
     "category": "Mythology",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "text",
-        "content": "'Give it to ___, not him' (a woman)",
-        "sound": "HER"
-      },
-      {
-        "type": "struck",
-        "content": "YOU",
-        "sound": "ME"
-      },
-      {
         "type": "big",
-        "content": "Z",
-        "sound": "Z"
+        "content": "L",
+        "sound": "L"
+      },
+      {
+        "type": "emoji",
+        "content": "⭕",
+        "sound": "OH"
+      },
+      {
+        "type": "emoji",
+        "content": "🔑",
+        "sound": "KEY"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "The gods' delivery boy.",
-        "text2": "Winged shoes, fast deliveries."
+        "text": "The god of mischief, in a horned helmet.",
+        "text2": "Thor's trickster brother."
       }
     ]
   },
   "hard": {
-    "answer": "Humpty Dumpty",
-    "category": "Nursery Rhyme",
+    "answer": "Tony Stark",
+    "category": "Superhero",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "A camel's back bump",
-        "sound": "HUMP"
-      },
-      {
-        "type": "big",
-        "content": "T",
-        "sound": "T"
+        "content": "The digit at the end of your foot",
+        "sound": "TOE"
       },
       {
         "type": "text",
-        "content": "Throw out, like old junk",
-        "sound": "DUMP"
+        "content": "The joint between your thigh and shin",
+        "sound": "KNEE"
       },
       {
         "type": "emoji",
-        "content": "🍵",
-        "sound": "TEA"
+        "content": "⭐",
+        "sound": "STAR"
+      },
+      {
+        "type": "big",
+        "content": "K",
+        "sound": "K"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "An egg with a balance problem.",
-        "text2": "All the king's horses couldn't help."
+        "text": "Genius, billionaire, playboy, philanthropist.",
+        "text2": "He built a suit in a cave."
       }
     ]
   }
