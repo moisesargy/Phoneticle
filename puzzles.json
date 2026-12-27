@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T11:20:45.567Z",
-  "archiveIndex": 37,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T11:29:41.359Z",
+  "archiveIndex": 38,
   "easy": {
-    "answer": "Papaya",
-    "category": "Food",
+    "answer": "Rattlesnake",
+    "category": "Animal",
     "difficulty": "easy",
     "clues": [
       {
+        "type": "emoji",
+        "content": "🐀",
+        "sound": "RAT"
+      },
+      {
         "type": "text",
-        "content": "Ma and ___",
-        "sound": "PA"
+        "content": "Spill a secret",
+        "sound": "TELL"
       },
       {
         "type": "emoji",
-        "content": "🥧",
-        "sound": "PIE"
-      },
-      {
-        "type": "big",
-        "content": "A",
-        "sound": "A"
+        "content": "🐍",
+        "sound": "SNAKE"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Its seeds taste like pepper.",
-        "text2": "Orange inside, full of black seeds."
+        "text": "It shakes before it bites.",
+        "text2": "Its tail is a warning."
       }
     ]
   },
   "medium": {
-    "answer": "Loki",
+    "answer": "Odin",
     "category": "Mythology",
     "difficulty": "medium",
     "clues": [
-      {
-        "type": "big",
-        "content": "L",
-        "sound": "L"
-      },
       {
         "type": "emoji",
         "content": "⭕",
         "sound": "OH"
       },
       {
-        "type": "emoji",
-        "content": "🔑",
-        "sound": "KEY"
+        "type": "big",
+        "content": "D",
+        "sound": "D"
+      },
+      {
+        "type": "struck",
+        "content": "OUT",
+        "sound": "IN"
       }
     ],
     "hints": [
@@ -81,35 +81,40 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "The god of mischief, in a horned helmet.",
-        "text2": "Thor's trickster brother."
+        "text": "He traded an eye for wisdom.",
+        "text2": "The one-eyed father of Thor."
       }
     ]
   },
   "hard": {
-    "answer": "Tony Stark",
-    "category": "Superhero",
+    "answer": "Albert Einstein",
+    "category": "Historical Figure",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "The digit at the end of your foot",
-        "sound": "TOE"
-      },
-      {
-        "type": "text",
-        "content": "The joint between your thigh and shin",
-        "sound": "KNEE"
+        "content": "Weird ___ Yankovic",
+        "sound": "AL"
       },
       {
         "type": "emoji",
-        "content": "⭐",
-        "sound": "STAR"
+        "content": "🐦",
+        "sound": "BIRD"
+      },
+      {
+        "type": "emoji",
+        "content": "👁️",
+        "sound": "EYE"
       },
       {
         "type": "big",
-        "content": "K",
-        "sound": "K"
+        "content": "N",
+        "sound": "N"
+      },
+      {
+        "type": "text",
+        "content": "German beer mug",
+        "sound": "STEIN"
       }
     ],
     "hints": [
@@ -130,10 +135,14 @@
         "ci": 3
       },
       {
+        "label": "Reveal clue 5 sound",
+        "ci": 4
+      },
+      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Genius, billionaire, playboy, philanthropist.",
-        "text2": "He built a suit in a cave."
+        "text": "His brain was kept in a jar after he died.",
+        "text2": "E = mc²."
       }
     ]
   }
