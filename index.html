@@ -2235,8 +2235,25 @@
   }
 
   // Accepted answers: the answer plus any listed alternates (e.g. "Bieber").
+  // Number words and digits count the same (owner, Dec 28 2026: "Fantastic 4"
+  // must solve Fantastic Four). Whole words only, so "often", "to" or "for"
+  // are never touched.
+  const NUMBER_WORDS = ["zero","one","two","three","four","five","six","seven","eight","nine","ten",
+    "eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen","twenty"];
+  function numberForm(s){
+    return normalizeAnswer(String(s || "").toLowerCase().replace(/[a-z]+/g, function(w){
+      const i = NUMBER_WORDS.indexOf(w); return i === -1 ? w : String(i);
+    }));
+  }
   function acceptedAnswers(puzzle){
     return [puzzle.answer].concat(Array.isArray(puzzle.alternates) ? puzzle.alternates : []).map(normalizeAnswer);
+  }
+  // Exact matches only: the digit forms never feed the sound-alike or
+  // "so close" checks, so "Fantastic" or "Fantastic 5" stay wrong.
+  function numberMatch(puzzle, rawGuess){
+    const g = numberForm(rawGuess);
+    return [puzzle.answer].concat(Array.isArray(puzzle.alternates) ? puzzle.alternates : [])
+      .some(function(a){ return numberForm(a) === g; });
   }
 
   function isCloseGuess(guess, answer){
@@ -3028,7 +3045,7 @@
     const answer = normalizeAnswer(play.puzzle.answer);
     if (!guess) return;
     const accepted = acceptedAnswers(play.puzzle);
-    const exact = accepted.indexOf(guess) !== -1;
+    const exact = accepted.indexOf(guess) !== -1 || numberMatch(play.puzzle, rawGuess);
     const soundAlike = !exact && accepted.some(function(a){ return isSoundAlike(guess, a); });
 
     if (exact || soundAlike) {
