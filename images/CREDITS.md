@@ -41,3 +41,7 @@
   extracted from "Ed Sheeran (8508826576).jpg"). Used for the John F. Kennedy
   Author's Puzzle (Dec 26, 2026), clue 4 (ED). This crop is shared under the
   same licence.
+- `tick.webp`: photo of a female deer (blacklegged) tick by Graham J.
+  Hickling, from the U.S. Geological Survey; public domain (U.S. government
+  work). Supplied for the owner's Fantastic Four Author's Puzzle (Dec 28,
+  2026), clue 3 (TICK).

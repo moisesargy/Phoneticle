@@ -815,6 +815,53 @@
           "ci": 4
         }
       ]
+    },
+    {
+      "answer": "Fantastic Four",
+      "category": "Superhero Team",
+      "difficulty": "hard",
+      "date": "2026-12-28",
+      "clues": [
+        {
+          "type": "text",
+          "content": "Popular orange soda brand",
+          "sound": "FANTA"
+        },
+        {
+          "type": "big",
+          "content": "S",
+          "sound": "S"
+        },
+        {
+          "type": "image",
+          "content": "images/tick.webp",
+          "alt": "A real photo of a tick",
+          "sound": "TICK"
+        },
+        {
+          "type": "text",
+          "content": "How many faces on Mount Rushmore",
+          "sound": "FOUR"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ]
     }
   ]
 }
