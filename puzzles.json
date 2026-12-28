@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T11:29:41.359Z",
-  "archiveIndex": 38,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T13:46:13.267Z",
+  "archiveIndex": 39,
   "easy": {
-    "answer": "Rattlesnake",
-    "category": "Animal",
+    "answer": "Missouri",
+    "category": "U.S. State",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "emoji",
-        "content": "🐀",
-        "sound": "RAT"
+        "type": "text",
+        "content": "Not hit; ___ the target",
+        "sound": "MISS"
       },
       {
         "type": "text",
-        "content": "Spill a secret",
-        "sound": "TELL"
+        "content": "Certainly; \"for ___!\"",
+        "sound": "SURE"
       },
       {
-        "type": "emoji",
-        "content": "🐍",
-        "sound": "SNAKE"
+        "type": "big",
+        "content": "E",
+        "sound": "EE"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "It shakes before it bites.",
-        "text2": "Its tail is a warning."
+        "text": "Prove it to its people: 'Show me.'",
+        "text2": "The Show-Me State."
       }
     ]
   },
   "medium": {
-    "answer": "Odin",
-    "category": "Mythology",
+    "answer": "Tuxedo",
+    "category": "Clothing",
     "difficulty": "medium",
     "clues": [
+      {
+        "type": "text",
+        "content": "To push loose fabric neatly into place",
+        "sound": "TUCK"
+      },
+      {
+        "type": "text",
+        "content": "What you plant to grow a flower",
+        "sound": "SEED"
+      },
       {
         "type": "emoji",
         "content": "⭕",
         "sound": "OH"
-      },
-      {
-        "type": "big",
-        "content": "D",
-        "sound": "D"
-      },
-      {
-        "type": "struck",
-        "content": "OUT",
-        "sound": "IN"
       }
     ],
     "hints": [
@@ -81,40 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "He traded an eye for wisdom.",
-        "text2": "The one-eyed father of Thor."
+        "text": "A penguin's natural outfit.",
+        "text2": "Black tie required."
       }
     ]
   },
   "hard": {
-    "answer": "Albert Einstein",
-    "category": "Historical Figure",
+    "answer": "Gordon Ramsay",
+    "category": "Celebrity",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "Weird ___ Yankovic",
-        "sound": "AL"
-      },
-      {
-        "type": "emoji",
-        "content": "🐦",
-        "sound": "BIRD"
-      },
-      {
-        "type": "emoji",
-        "content": "👁️",
-        "sound": "EYE"
-      },
-      {
-        "type": "big",
-        "content": "N",
-        "sound": "N"
+        "content": "Blood and guts in a horror movie",
+        "sound": "GORE"
       },
       {
         "type": "text",
-        "content": "German beer mug",
-        "sound": "STEIN"
+        "content": "Cooked enough, like a steak",
+        "sound": "DONE"
+      },
+      {
+        "type": "emoji",
+        "content": "🐏",
+        "sound": "RAM"
+      },
+      {
+        "type": "text",
+        "content": "Use your eyes",
+        "sound": "SEE"
       }
     ],
     "hints": [
@@ -135,14 +130,10 @@
         "ci": 3
       },
       {
-        "label": "Reveal clue 5 sound",
-        "ci": 4
-      },
-      {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "His brain was kept in a jar after he died.",
-        "text2": "E = mc²."
+        "text": "Kitchen Nightmares' loudest guest.",
+        "text2": "It's RAW!"
       }
     ]
   }
