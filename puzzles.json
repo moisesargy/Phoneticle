@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T13:46:13.267Z",
-  "archiveIndex": 39,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T13:11:33.694Z",
+  "archiveIndex": 40,
   "easy": {
-    "answer": "Missouri",
-    "category": "U.S. State",
+    "answer": "Candlestick",
+    "category": "Object",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "text",
-        "content": "Not hit; ___ the target",
-        "sound": "MISS"
+        "type": "emoji",
+        "content": "🥫",
+        "sound": "CAN"
+      },
+      {
+        "type": "struck",
+        "content": "SHARP",
+        "sound": "DULL"
       },
       {
         "type": "text",
-        "content": "Certainly; \"for ___!\"",
-        "sound": "SURE"
-      },
-      {
-        "type": "big",
-        "content": "E",
-        "sound": "EE"
+        "content": "Hockey ___ for hitting the puck",
+        "sound": "STICK"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Prove it to its people: 'Show me.'",
-        "text2": "The Show-Me State."
+        "text": "One of the six weapons in Clue.",
+        "text2": "Colonel Mustard, in the library, with the..."
       }
     ]
   },
   "medium": {
-    "answer": "Tuxedo",
-    "category": "Clothing",
+    "answer": "Jim Carrey",
+    "category": "Actor",
     "difficulty": "medium",
     "clues": [
       {
         "type": "text",
-        "content": "To push loose fabric neatly into place",
-        "sound": "TUCK"
+        "content": "A place with weights, used for working out",
+        "sound": "GYM"
       },
       {
         "type": "text",
-        "content": "What you plant to grow a flower",
-        "sound": "SEED"
+        "content": "To worry about or look after someone",
+        "sound": "CARE"
       },
       {
-        "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
+        "type": "big",
+        "content": "E",
+        "sound": "E"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "A penguin's natural outfit.",
-        "text2": "Black tie required."
+        "text": "The Grinch, in live action.",
+        "text2": "Ace Ventura himself."
       }
     ]
   },
   "hard": {
-    "answer": "Gordon Ramsay",
-    "category": "Celebrity",
+    "answer": "Triceratops",
+    "category": "Dinosaur",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "Blood and guts in a horror movie",
-        "sound": "GORE"
+        "content": "To attempt something",
+        "sound": "TRY"
       },
       {
         "type": "text",
-        "content": "Cooked enough, like a steak",
-        "sound": "DONE"
+        "content": "A polite way to address a man",
+        "sound": "SIR"
       },
       {
-        "type": "emoji",
-        "content": "🐏",
-        "sound": "RAM"
+        "type": "big",
+        "content": "A",
+        "sound": "A"
       },
       {
         "type": "text",
-        "content": "Use your eyes",
-        "sound": "SEE"
+        "content": "The very best; number one",
+        "sound": "TOPS"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Kitchen Nightmares' loudest guest.",
-        "text2": "It's RAW!"
+        "text": "A face with three spears and a shield.",
+        "text2": "Three horns and a frill."
       }
     ]
   }
