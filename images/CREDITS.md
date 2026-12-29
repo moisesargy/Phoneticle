@@ -45,3 +45,6 @@
   Hickling, from the U.S. Geological Survey; public domain (U.S. government
   work). Supplied for the owner's Fantastic Four Author's Puzzle (Dec 28,
   2026), clue 3 (TICK).
+- `iran-flag.webp`: the flag of Iran, rendered from Wikimedia Commons'
+  public-domain `Flag_of_Iran.svg`. Used for the owner's Tyrannosaurus Rex
+  Author's Puzzle (Dec 29, 2026), clue 2 (IRAN).

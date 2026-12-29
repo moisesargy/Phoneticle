@@ -862,6 +862,86 @@
           "ci": 3
         }
       ]
+    },
+    {
+      "answer": "Tyrannosaurus Rex",
+      "alternates": [
+        "Tyrannosaurus",
+        "T Rex",
+        "T-Rex",
+        "T. Rex",
+        "Trex",
+        "Tyranosaurus Rex",
+        "Tyrannosorus Rex",
+        "Tyranosorus Rex",
+        "Tyrannasaurus Rex",
+        "Tiranosaurus Rex",
+        "Tyrannosaurus Recks",
+        "Tyranosaurus",
+        "Tyrannosaurus Rx",
+        "Tirannosaurus Rex",
+        "Tyrannosaurs Rex",
+        "Tyrannosaurous Rex",
+        "Tyranasaurus Rex",
+        "Tyrannasorus Rex",
+        "T Rex dinosaur"
+      ],
+      "category": "Dinosaur",
+      "difficulty": "hard",
+      "date": "2026-12-29",
+      "clues": [
+        {
+          "type": "text",
+          "content": "Not a win, but not a loss",
+          "sound": "TIE"
+        },
+        {
+          "type": "image",
+          "content": "images/iran-flag.webp",
+          "alt": "The flag of Iran",
+          "wide": true,
+          "sound": "IRAN"
+        },
+        {
+          "type": "group",
+          "op": "−",
+          "parts": [
+            {
+              "type": "text",
+              "content": "Dictionary for synonyms"
+            },
+            {
+              "type": "text",
+              "content": "TH"
+            }
+          ],
+          "sound": "ESAURUS"
+        },
+        {
+          "type": "text",
+          "content": "Abbreviation for recommendations",
+          "sound": "RECS"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ],
+      "fuzzy": 2
     }
   ]
 }

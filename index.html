@@ -3047,14 +3047,19 @@
     const accepted = acceptedAnswers(play.puzzle);
     const exact = accepted.indexOf(guess) !== -1 || numberMatch(play.puzzle, rawGuess);
     const soundAlike = !exact && accepted.some(function(a){ return isSoundAlike(guess, a); });
+    // A puzzle may set "fuzzy": N to accept small typos outright (owner, Dec 29
+    // 2026, Tyrannosaurus Rex: "be friendly with the spelling"). Only for
+    // answers of 6+ letters, so short ones can't be guessed by typos.
+    const fuzzyN = Number(play.puzzle.fuzzy) || 0;
+    const fuzzy = !exact && !soundAlike && fuzzyN > 0 && accepted.some(function(a){ return a.length >= 6 && editDistance(guess, a) <= fuzzyN; });
 
-    if (exact || soundAlike) {
+    if (exact || soundAlike || fuzzy) {
       play.elapsedMs = playElapsed(play);
       play.solved = true;
       play.runStart = null;
       saveTimer(play);
       play.showCompletionModal = true;
-      play.feedback = { type: "right", msg: soundAlike ? "Correct! 🎉 (spelled " + play.puzzle.answer + ")" : "Correct! 🎉" };
+      play.feedback = { type: "right", msg: (soundAlike || fuzzy) ? "Correct! 🎉 (spelled " + play.puzzle.answer + ")" : "Correct! 🎉" };
       if (state.puzzleSource && state.puzzleSource.mode === "author" && authorAssistCount(play) === 0) loadAuthorStats(play);
       statsBump("solve", state.puzzleSource && state.puzzleSource.mode);
       statsPuzzleEvent(play, "solve");
