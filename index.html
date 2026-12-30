@@ -3049,9 +3049,11 @@
     const soundAlike = !exact && accepted.some(function(a){ return isSoundAlike(guess, a); });
     // A puzzle may set "fuzzy": N to accept small typos outright (owner, Dec 29
     // 2026, Tyrannosaurus Rex: "be friendly with the spelling"). Only for
-    // answers of 6+ letters, so short ones can't be guessed by typos.
+    // answers of 6+ letters, so short ones can't be guessed by typos. Measured
+    // against the main answer only, so a short alternate ("Elizabeth II")
+    // can't let a part of the answer ("Elizabeth") through.
     const fuzzyN = Number(play.puzzle.fuzzy) || 0;
-    const fuzzy = !exact && !soundAlike && fuzzyN > 0 && accepted.some(function(a){ return a.length >= 6 && editDistance(guess, a) <= fuzzyN; });
+    const fuzzy = !exact && !soundAlike && fuzzyN > 0 && (function(a){ return a.length >= 6 && editDistance(guess, a) <= fuzzyN; })(normalizeAnswer(play.puzzle.answer));
 
     if (exact || soundAlike || fuzzy) {
       play.elapsedMs = playElapsed(play);

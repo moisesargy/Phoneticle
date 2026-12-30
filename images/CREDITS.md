@@ -48,3 +48,6 @@
 - `iran-flag.webp`: the flag of Iran, rendered from Wikimedia Commons'
   public-domain `Flag_of_Iran.svg`. Used for the owner's Tyrannosaurus Rex
   Author's Puzzle (Dec 29, 2026), clue 2 (IRAN).
+- `kiwi.webp`: "Kaleidoscope Kiwi A Slice of Nature's Artistry" by Raju C
+  Reddy, Wikimedia Commons, CC0. Used for the owner's Queen Elizabeth
+  Author's Puzzle (Dec 30, 2026), clue 1 (KIWI).

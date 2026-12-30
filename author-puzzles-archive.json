@@ -942,6 +942,63 @@
         }
       ],
       "fuzzy": 2
+    },
+    {
+      "answer": "Queen Elizabeth",
+      "alternates": [
+        "Queen Elizabeth II",
+        "Queen Elizabeth 2",
+        "Queen Elizabeth the Second",
+        "Queen Elisabeth",
+        "Queen Elizibeth",
+        "Queen Elizebeth",
+        "Queen Elisabeth II"
+      ],
+      "fuzzy": 2,
+      "category": "Royalty",
+      "difficulty": "hard",
+      "date": "2026-12-30",
+      "clues": [
+        {
+          "type": "image",
+          "content": "images/kiwi.webp",
+          "alt": "A sliced kiwi fruit",
+          "sound": "KIWI"
+        },
+        {
+          "type": "text",
+          "content": "British slang for zero",
+          "sound": "NIL"
+        },
+        {
+          "type": "text",
+          "content": "Denzel __ _ famous actor",
+          "sound": "IS A"
+        },
+        {
+          "type": "text",
+          "content": "Morty's mom in Rick and Morty (her first name)",
+          "sound": "BETH"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        }
+      ]
     }
   ]
 }

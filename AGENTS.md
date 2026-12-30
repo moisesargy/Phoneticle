@@ -101,8 +101,8 @@ Optional fields (Dec 2026): an `image` clue may have a `"caption"` (a short
 line shown under the picture, e.g. Ed Sheeran "What's his first name?"), and
 any puzzle may have a `"funFact"` shown on its Solved screen (Isaac Newton,
 Dec 25: born on Christmas Day). A puzzle may also list `"alternates"` (other accepted
-spellings) and set `"fuzzy": N` to accept typos within N letters of the answer
-or an alternate (6+ letters only; Tyrannosaurus Rex, Dec 29, uses 2). Number
+spellings) and set `"fuzzy": N` to accept typos within N letters of the main
+answer (6+ letters only; Tyrannosaurus Rex, Dec 29, uses 2). Number
 words and digits always count the same ("Fantastic 4").
 
 Difficulty: easy = 3 clues, medium = 3 (4 preferred), hard = 4+. Every puzzle
