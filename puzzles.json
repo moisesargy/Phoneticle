@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T13:11:33.694Z",
-  "archiveIndex": 40,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:24:20.055Z",
+  "archiveIndex": 41,
   "easy": {
-    "answer": "Candlestick",
-    "category": "Object",
+    "answer": "Scarecrow",
+    "category": "Character",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "emoji",
-        "content": "🥫",
-        "sound": "CAN"
-      },
-      {
-        "type": "struck",
-        "content": "SHARP",
-        "sound": "DULL"
-      },
-      {
         "type": "text",
-        "content": "Hockey ___ for hitting the puck",
-        "sound": "STICK"
+        "content": "To give someone a sudden fright",
+        "sound": "SCARE"
+      },
+      {
+        "type": "big",
+        "content": "K",
+        "sound": "K"
+      },
+      {
+        "type": "emoji",
+        "content": "🚣",
+        "sound": "ROW"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "One of the six weapons in Clue.",
-        "text2": "Colonel Mustard, in the library, with the..."
+        "text": "He wanted a brain.",
+        "text2": "He asked the Wizard for a brain."
       }
     ]
   },
   "medium": {
-    "answer": "Jim Carrey",
-    "category": "Actor",
+    "answer": "Perseus",
+    "category": "Mythology",
     "difficulty": "medium",
     "clues": [
       {
         "type": "text",
-        "content": "A place with weights, used for working out",
-        "sound": "GYM"
-      },
-      {
-        "type": "text",
-        "content": "To worry about or look after someone",
-        "sound": "CARE"
+        "content": "A bag a woman carries her things in",
+        "sound": "PURSE"
       },
       {
         "type": "big",
         "content": "E",
         "sound": "E"
+      },
+      {
+        "type": "struck",
+        "content": "THEM",
+        "sound": "US"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "The Grinch, in live action.",
-        "text2": "Ace Ventura himself."
+        "text": "He beat Medusa using a mirror.",
+        "text2": "The Greek hero who cut off Medusa's head."
       }
     ]
   },
   "hard": {
-    "answer": "Triceratops",
-    "category": "Dinosaur",
+    "answer": "Monte Carlo",
+    "category": "City",
     "difficulty": "hard",
     "clues": [
       {
         "type": "text",
-        "content": "To attempt something",
-        "sound": "TRY"
-      },
-      {
-        "type": "text",
-        "content": "A polite way to address a man",
-        "sound": "SIR"
+        "content": "Groan in pain",
+        "sound": "MOAN"
       },
       {
         "type": "big",
-        "content": "A",
-        "sound": "A"
+        "content": "T",
+        "sound": "T"
       },
       {
-        "type": "text",
-        "content": "The very best; number one",
-        "sound": "TOPS"
+        "type": "emoji",
+        "content": "🚗",
+        "sound": "CAR"
+      },
+      {
+        "type": "struck",
+        "content": "HIGH",
+        "sound": "LOW"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "A face with three spears and a shield.",
-        "text2": "Three horns and a frill."
+        "text": "Race cars roar through its streets every spring, past a famous casino.",
+        "text2": "The glamorous city on the coast of Monaco."
       }
     ]
   }
