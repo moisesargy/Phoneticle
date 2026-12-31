@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:24:20.055Z",
-  "archiveIndex": 41,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T12:46:59.519Z",
+  "archiveIndex": 42,
   "easy": {
-    "answer": "Scarecrow",
-    "category": "Character",
+    "answer": "Hades",
+    "category": "Mythology",
     "difficulty": "easy",
     "clues": [
       {
         "type": "text",
-        "content": "To give someone a sudden fright",
-        "sound": "SCARE"
+        "content": "Dried grass fed to farm animals",
+        "sound": "HAY"
       },
       {
         "type": "big",
-        "content": "K",
-        "sound": "K"
+        "content": "D",
+        "sound": "D"
       },
       {
-        "type": "emoji",
-        "content": "🚣",
-        "sound": "ROW"
+        "type": "text",
+        "content": "Comfort; freedom from difficulty",
+        "sound": "EASE"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "He wanted a brain.",
-        "text2": "He asked the Wizard for a brain."
+        "text": "His front door has a three-headed guard dog.",
+        "text2": "He runs the underworld."
       }
     ]
   },
   "medium": {
-    "answer": "Perseus",
-    "category": "Mythology",
+    "answer": "Bruce Wayne",
+    "category": "Character",
     "difficulty": "medium",
     "clues": [
       {
         "type": "text",
-        "content": "A bag a woman carries her things in",
-        "sound": "PURSE"
+        "content": "To steep coffee grounds in hot water",
+        "sound": "BREW"
       },
       {
         "type": "big",
-        "content": "E",
-        "sound": "E"
+        "content": "S",
+        "sound": "S"
       },
       {
-        "type": "struck",
-        "content": "THEM",
-        "sound": "US"
+        "type": "text",
+        "content": "To gradually decrease, like the moon's phases",
+        "sound": "WANE"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "He beat Medusa using a mirror.",
-        "text2": "The Greek hero who cut off Medusa's head."
+        "text": "His parents' murder turned him into a bat.",
+        "text2": "By night he wears a cape."
       }
     ]
   },
   "hard": {
-    "answer": "Monte Carlo",
-    "category": "City",
+    "answer": "Bugs Bunny",
+    "category": "Cartoon Character",
     "difficulty": "hard",
     "clues": [
       {
-        "type": "text",
-        "content": "Groan in pain",
-        "sound": "MOAN"
+        "type": "emoji",
+        "content": "🐛",
+        "sound": "BUG"
       },
       {
         "type": "big",
-        "content": "T",
-        "sound": "T"
+        "content": "S",
+        "sound": "S"
       },
       {
-        "type": "emoji",
-        "content": "🚗",
-        "sound": "CAR"
+        "type": "text",
+        "content": "A soft bread roll, often used for burgers",
+        "sound": "BUN"
       },
       {
-        "type": "struck",
-        "content": "HIGH",
-        "sound": "LOW"
+        "type": "text",
+        "content": "Bends when you walk; between shin and thigh",
+        "sound": "KNEE"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Race cars roar through its streets every spring, past a famous casino.",
-        "text2": "The glamorous city on the coast of Monaco."
+        "text": "A carrot-chomping wise guy.",
+        "text2": "What's up, Doc?"
       }
     ]
   }
