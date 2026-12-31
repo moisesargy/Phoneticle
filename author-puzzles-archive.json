@@ -999,6 +999,74 @@
           "ci": 3
         }
       ]
+    },
+    {
+      "answer": "Miami Dolphins",
+      "alternates": [
+        "Miami Dolphin",
+        "Dolphins",
+        "Dolphin",
+        "Miami Dolfins",
+        "Miama Dolphins",
+        "Miami Dolphines",
+        "Myami Dolphins"
+      ],
+      "fuzzy": 2,
+      "category": "NFL Team",
+      "difficulty": "hard",
+      "date": "2026-12-31",
+      "clues": [
+        {
+          "type": "image",
+          "content": "images/omg-arrow-m.svg",
+          "alt": "The letters O M G with a red arrow pointing at the M",
+          "sound": "MY",
+          "wide": true
+        },
+        {
+          "type": "text",
+          "content": "Opposite of PM",
+          "sound": "AM"
+        },
+        {
+          "type": "big",
+          "content": "E",
+          "sound": "E"
+        },
+        {
+          "type": "text",
+          "content": "What Barbie is",
+          "sound": "DOLL"
+        },
+        {
+          "type": "image",
+          "content": "images/fins.webp",
+          "alt": "A real photo of a pair of swim fins",
+          "sound": "FINS"
+        }
+      ],
+      "hints": [
+        {
+          "label": "Reveal clue 1 sound",
+          "ci": 0
+        },
+        {
+          "label": "Reveal clue 2 sound",
+          "ci": 1
+        },
+        {
+          "label": "Reveal clue 3 sound",
+          "ci": 2
+        },
+        {
+          "label": "Reveal clue 4 sound",
+          "ci": 3
+        },
+        {
+          "label": "Reveal clue 5 sound",
+          "ci": 4
+        }
+      ]
     }
   ]
 }

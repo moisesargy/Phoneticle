@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="The letters O M G with a red arrow pointing at the M">
+  <!-- Original drawing for Phoneticle (owner's card, Dec 31 2026): OMG with an arrow at the M = MY. -->
+  <rect x="2" y="2" width="236" height="146" rx="22" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="74" fill="#1d1d26" text-anchor="middle">
+    <text x="54" y="84">O</text>
+    <text x="122" y="84">M</text>
+    <text x="190" y="84">G</text>
+  </g>
+  <g fill="#e0262b" stroke="#e0262b" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="122" y1="138" x2="122" y2="112" stroke-width="8"/>
+    <polygon points="122,96 106,118 138,118" stroke-width="3"/>
+  </g>
+</svg>

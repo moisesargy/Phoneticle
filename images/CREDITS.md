@@ -51,3 +51,8 @@
 - `kiwi.webp`: "Kaleidoscope Kiwi A Slice of Nature's Artistry" by Raju C
   Reddy, Wikimedia Commons, CC0. Used for the owner's Queen Elizabeth
   Author's Puzzle (Dec 30, 2026), clue 1 (KIWI).
+- `omg-arrow-m.svg`: original drawing for Phoneticle (OMG with an arrow at
+  the M). Owner's Miami Dolphins Author's Puzzle (Dec 31, 2026), clue 1 (MY).
+- `fins.webp`: "1990s Mares Clipper diving fins" by R. Henrik Nilsson,
+  Wikimedia Commons, CC BY 4.0. Miami Dolphins Author's Puzzle (Dec 31,
+  2026), clue 5 (FINS).
