@@ -195,12 +195,19 @@ puzzle that's wrong, usually with a one-line complaint. For each one:
   the player's time against everyone's (bar chart, "you", average,
   "faster than X%"). Below that, or if the API is down, it shows a solo
   speed rating on a gauge: Lightning, Quick, Steady, Thoughtful.
-- **Speed ratings are scaled per puzzle** (owner, Dec 21 2026: the fixed
-  brackets were too generous; easier puzzles must need faster times).
-  `puzzlePar()` in `index.html`: par = 3s per clue + 2s more per text clue
-  + 0.5s per answer letter + 0/3/6s for easy/medium/hard (a puzzle may set
-  its own `"par"` in seconds). Lightning < 0.75 par, Quick < 1.5 par,
-  Steady < 3 par, else Thoughtful. Used by the Author's Puzzle and Warm-Up
+- **Speed ratings are tailored to each puzzle** (owner, Dec 21 2026: the
+  fixed brackets were too generous; Dec 30 2026: "a sliding scale depending
+  on the puzzle... consider a bunch of factors"). `puzzlePar()` /
+  `modelPar()` in `index.html` add up: a reading cost per clue by type
+  (`clueSeconds()`: picture or emoji at a glance, text by word count, extra
+  for a fill-in blank, opposite, minus group or acronym, plus caption
+  words), how loosely the sounds match the answer (consonant skeletons
+  compared, so "DEE" for D costs nothing), word-pair sounds ("IS A"),
+  answer letters and words, and a small easy/medium/hard nudge (0/2/4s).
+  Once an Author's Puzzle has enough timed solves, par blends toward the
+  players' median (`authorParData`, weight up to 80% at 100 solves). A
+  puzzle may set its own `"par"` in seconds. Lightning < 0.75 par, Quick <
+  1.5 par, Steady < 3 par, else Thoughtful. Used by the Author's Puzzle and Warm-Up
   solved screens and both share texts. Any hint, category reveal or answer reveal
   means the time isn't sent and a short note shows instead.
 - **Never show a player count** (owner, Dec 2026: a new game shouldn't

@@ -2609,6 +2609,13 @@
         if (!state.authorStats || state.authorStats.key !== key) return;
         state.authorStats.status = "ready";
         state.authorStats.data = data;
+        // Enough real solves: let them tune this puzzle's speed brackets.
+        const med = histMedian(data);
+        if (med > 0) {
+          authorParData[normalizeAnswer(play.puzzle.answer)] = { median: med, n: data.n };
+          const lr = state.author.lastResult;
+          if (lr && lr.answer === play.puzzle.answer) { lr.tiers = tiersForPuzzle(play.puzzle); state.author.shareText = ""; }
+        }
         render();
       })
       .catch(function(){
@@ -2616,6 +2623,16 @@
         state.authorStats.status = "off";
         render();
       });
+  }
+
+  // Median whole-second solve time from the times API (only sent once a
+  // puzzle has enough solves; 0 otherwise).
+  function histMedian(data){
+    if (!data || !data.enough || !data.hist || !(data.n > 0)) return 0;
+    const secs = Object.keys(data.hist).map(Number).filter(function(x){ return x > 0; }).sort(function(a, b){ return a - b; });
+    let seen = 0;
+    for (let i = 0; i < secs.length; i++) { seen += Number(data.hist[secs[i]]) || 0; if (seen >= data.n / 2) return secs[i]; }
+    return 0;
   }
 
   function fmtSecs(sec){
@@ -2632,21 +2649,69 @@
     { name: "Steady",    max: 120, emoji: "🚶" },
     { name: "Thoughtful", max: 300, emoji: "🤔" }
   ];
-  // Speed brackets scaled to each puzzle (owner, Dec 21 2026: the fixed
-  // brackets were too generous, and easier puzzles should need faster times).
-  // Par (seconds) = 3 per clue + 2 more per text clue (reading time) + 0.5
-  // per answer letter + 0 / 3 / 6 for easy / medium / hard. A puzzle may set
-  // its own "par" to override. Lightning < 0.75 par, Quick < 1.5 par,
-  // Steady < 3 par, otherwise Thoughtful (the gauge runs to 6 par).
+  // Speed brackets tailored to each puzzle (owner, Dec 21 2026: easier
+  // puzzles must need faster times; Dec 30 2026: "a sliding scale depending
+  // on the puzzle... consider a bunch of factors", not just easy/medium/hard).
+  // Par is a strong solver's time in seconds, built from:
+  //  - each clue's type (a picture or emoji is read at a glance; a text clue
+  //    costs reading time per word; a fill-in blank, an opposite, a minus
+  //    group or a highlighted acronym needs an extra step),
+  //  - how loosely the sounds match the answer ("CAR DEE BEE" lands right on
+  //    "Cardi B"; "MAR K SUH CURB URGH" only roughly makes "Zuckerberg"),
+  //    and sounds that are word pairs ("IS A"),
+  //  - answer length (letters to type, words to find),
+  //  - the difficulty label, now only a small nudge for fame/obscurity,
+  //  - real solve times: once the Author's Puzzle has enough timed solves,
+  //    par blends toward what players actually take (authorParData).
+  // A puzzle may still set its own "par". Lightning < 0.75 par, Quick < 1.5
+  // par, Steady < 3 par, otherwise Thoughtful (the gauge runs to 6 par).
   const SPEED_TIER_MULT = [0.75, 1.5, 3, 6];
-  const SPEED_DIFF_BONUS = { easy: 0, medium: 3, hard: 6 };
+  const SPEED_DIFF_NUDGE = { easy: 0, medium: 2, hard: 4 };
+  const authorParData = {}; // answer key -> { median, n } from the times API
+  function clueSeconds(c){
+    const words = function(t){ return String(t || "").trim().split(/\s+/).filter(Boolean).length; };
+    switch (c && c.type) {
+      case "emoji": return 2.5;
+      case "image": return 3.5 + (c.caption ? 1 + 0.3 * words(c.caption) : 0);
+      case "big": return 2;
+      case "text": return 2.5 + 0.45 * words(c.content) + (/_/.test(c.content || "") ? 2.5 : 0);
+      case "struck": return 5;
+      case "acronym": return 5;
+      case "math": return 5;
+      case "group": return 4 + (c.parts || []).reduce(function(a, pt){ return a + clueSeconds(pt) * 0.8; }, 0);
+      default: return 3;
+    }
+  }
+  function modelPar(p){
+    const clues = Array.isArray(p.clues) ? p.clues : [];
+    const ans = normalizeAnswer(p.answer);
+    const sounds = clues.map(function(c){ return String(c.sound || ""); });
+    // Compared by consonant skeleton (phoneticKey), so a plain sound-spelling
+    // ("DEE" for D) costs nothing; 0 when the sounds land exactly on the
+    // answer, rising as they only loosely match (a stretch to hear).
+    const skel = function(t){ return phoneticKey(t).replace(/[aeiouyhw]/g, ""); };
+    const ak = skel(ans), jk = skel(sounds.join(""));
+    const stretch = Math.min(1, editDistance(jk, ak) / Math.max(2, ak.length));
+    const pairs = sounds.filter(function(s){ return /\s/.test(s.trim()); }).length;
+    const ansWords = String(p.answer || "").trim().split(/\s+/).filter(Boolean).length;
+    let par = 1;
+    clues.forEach(function(c){ par += clueSeconds(c); });
+    par += 14 * stretch + 1.5 * pairs;
+    par += 0.35 * ans.length + 1 * Math.max(0, ansWords - 1);
+    par += SPEED_DIFF_NUDGE[p.difficulty] != null ? SPEED_DIFF_NUDGE[p.difficulty] : 2;
+    return par;
+  }
   function puzzlePar(p){
     if (!p) return 40;
     if (p.par > 0) return p.par;
-    const clues = Array.isArray(p.clues) ? p.clues : [];
-    const text = clues.filter(function(c){ return c.type === "text"; }).length;
-    const bonus = SPEED_DIFF_BONUS[p.difficulty] != null ? SPEED_DIFF_BONUS[p.difficulty] : 3;
-    return 3 * clues.length + 2 * text + 0.5 * normalizeAnswer(p.answer).length + bonus;
+    let par = modelPar(p);
+    const real = authorParData[normalizeAnswer(p.answer)];
+    if (real && real.median > 0) {
+      // Players' median should land in the middle of Quick (about 1.1 par).
+      const w = Math.min(0.8, real.n / 100);
+      par = (1 - w) * par + w * (real.median / 1.1);
+    }
+    return Math.round(par * 10) / 10;
   }
   function tiersForPuzzle(p){
     const par = puzzlePar(p);
