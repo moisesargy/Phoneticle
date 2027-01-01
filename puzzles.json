@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T12:46:59.519Z",
-  "archiveIndex": 42,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T13:17:05.285Z",
+  "archiveIndex": 43,
   "easy": {
-    "answer": "Hades",
+    "answer": "Apollo",
     "category": "Mythology",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "text",
-        "content": "Dried grass fed to farm animals",
-        "sound": "HAY"
-      },
-      {
         "type": "big",
-        "content": "D",
-        "sound": "D"
+        "content": "A",
+        "sound": "A"
       },
       {
         "type": "text",
-        "content": "Comfort; freedom from difficulty",
-        "sound": "EASE"
+        "content": "Beatle ___ McCartney",
+        "sound": "PAUL"
+      },
+      {
+        "type": "emoji",
+        "content": "⭕",
+        "sound": "OH"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "His front door has a three-headed guard dog.",
-        "text2": "He runs the underworld."
+        "text": "God of the sun, and the moon missions' namesake.",
+        "text2": "God of the sun and of music."
       }
     ]
   },
   "medium": {
-    "answer": "Bruce Wayne",
-    "category": "Character",
+    "answer": "Nightingale",
+    "category": "Animal",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "text",
-        "content": "To steep coffee grounds in hot water",
-        "sound": "BREW"
+        "type": "struck",
+        "content": "DAY",
+        "sound": "NIGHT"
       },
       {
-        "type": "big",
-        "content": "S",
-        "sound": "S"
+        "type": "struck",
+        "content": "OUT",
+        "sound": "IN"
       },
       {
         "type": "text",
-        "content": "To gradually decrease, like the moon's phases",
-        "sound": "WANE"
+        "content": "A strong, powerful windstorm",
+        "sound": "GALE"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "His parents' murder turned him into a bat.",
-        "text2": "By night he wears a cape."
+        "text": "Florence was the famous nurse with this name.",
+        "text2": "A small brown songbird that sings after dark."
       }
     ]
   },
   "hard": {
-    "answer": "Bugs Bunny",
-    "category": "Cartoon Character",
+    "answer": "Peter Pan",
+    "category": "Fairy Tale Character",
     "difficulty": "hard",
     "clues": [
       {
         "type": "emoji",
-        "content": "🐛",
-        "sound": "BUG"
+        "content": "🫛",
+        "sound": "PEA"
+      },
+      {
+        "type": "text",
+        "content": "Ripped apart",
+        "sound": "TORE"
       },
       {
         "type": "big",
-        "content": "S",
-        "sound": "S"
+        "content": "P",
+        "sound": "P"
       },
       {
         "type": "text",
-        "content": "A soft bread roll, often used for burgers",
-        "sound": "BUN"
-      },
-      {
-        "type": "text",
-        "content": "Bends when you walk; between shin and thigh",
-        "sound": "KNEE"
+        "content": "'___ apple a day...'",
+        "sound": "AN"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "A carrot-chomping wise guy.",
-        "text2": "What's up, Doc?"
+        "text": "His shadow kept running away.",
+        "text2": "He never grows up."
       }
     ]
   }
