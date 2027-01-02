@@ -1,26 +1,26 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T13:17:05.285Z",
-  "archiveIndex": 43,
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T11:49:40.033Z",
+  "archiveIndex": 44,
   "easy": {
-    "answer": "Apollo",
+    "answer": "Pandora",
     "category": "Mythology",
     "difficulty": "easy",
     "clues": [
       {
-        "type": "big",
-        "content": "A",
-        "sound": "A"
-      },
-      {
         "type": "text",
-        "content": "Beatle ___ McCartney",
-        "sound": "PAUL"
+        "content": "Frying ___",
+        "sound": "PAN"
       },
       {
         "type": "emoji",
-        "content": "⭕",
-        "sound": "OH"
+        "content": "🚪",
+        "sound": "DOOR"
+      },
+      {
+        "type": "big",
+        "content": "A",
+        "sound": "A"
       }
     ],
     "hints": [
@@ -39,30 +39,30 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "God of the sun, and the moon missions' namesake.",
-        "text2": "God of the sun and of music."
+        "text": "First woman in Greek myth; hope was the last thing out.",
+        "text2": "Don't open the box."
       }
     ]
   },
   "medium": {
-    "answer": "Nightingale",
-    "category": "Animal",
+    "answer": "Bugatti",
+    "category": "Vehicle",
     "difficulty": "medium",
     "clues": [
       {
-        "type": "struck",
-        "content": "DAY",
-        "sound": "NIGHT"
-      },
-      {
-        "type": "struck",
-        "content": "OUT",
-        "sound": "IN"
+        "type": "emoji",
+        "content": "🐛",
+        "sound": "BUG"
       },
       {
         "type": "text",
-        "content": "A strong, powerful windstorm",
-        "sound": "GALE"
+        "content": "Received, like a gift",
+        "sound": "GOT"
+      },
+      {
+        "type": "big",
+        "content": "E",
+        "sound": "E"
       }
     ],
     "hints": [
@@ -81,35 +81,35 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "Florence was the famous nurse with this name.",
-        "text2": "A small brown songbird that sings after dark."
+        "text": "A French car with a sky-high top speed.",
+        "text2": "A French supercar maker."
       }
     ]
   },
   "hard": {
-    "answer": "Peter Pan",
-    "category": "Fairy Tale Character",
+    "answer": "Dracula",
+    "category": "Monster",
     "difficulty": "hard",
     "clues": [
       {
-        "type": "emoji",
-        "content": "🫛",
-        "sound": "PEA"
-      },
-      {
-        "type": "text",
-        "content": "Ripped apart",
-        "sound": "TORE"
-      },
-      {
         "type": "big",
-        "content": "P",
-        "sound": "P"
+        "content": "D",
+        "sound": "D"
       },
       {
         "type": "text",
-        "content": "'___ apple a day...'",
-        "sound": "AN"
+        "content": "A shelf or frame used for storing things",
+        "sound": "RACK"
+      },
+      {
+        "type": "text",
+        "content": "'I love ___' (said to someone special)",
+        "sound": "YOU"
+      },
+      {
+        "type": "text",
+        "content": "Rules enforced by police and the courts",
+        "sound": "LAW"
       }
     ],
     "hints": [
@@ -132,8 +132,8 @@
       {
         "label": "Give me a hint",
         "ci": -1,
-        "text": "His shadow kept running away.",
-        "text2": "He never grows up."
+        "text": "Bram Stoker's count.",
+        "text2": "The count from Transylvania."
       }
     ]
   }
